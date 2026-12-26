@@ -199,6 +199,161 @@ Palo Alto VA — the hospital where Ed later died.
 California Death Index 1940–70 is the mother of Joseph Bize, born in France — the surname is genuinely
 French, so the New Orleans spelling may stand for Mérien, Meriant or Marionneaux.
 
+### Breakthrough, 26 December: FamilySearch's public tree API
+
+`ancestors.familysearch.org` serves published profiles as JSON with **no login**:
+
+```
+curl -s -H 'Accept: application/json' \
+  https://ancestors.familysearch.org/service/tree/tree-data/published/persons/<PID>
+```
+
+Returns name, dates, birthPlace, deathPlace, burialPlace, parent[], spouse[], children[],
+sibling[], events[] and sourceList[] (source *titles* only; record contents need a login).
+
+**Critical:** a 404 is usually **rate limiting, not absence**. Retry serially, 5 attempts,
+3-second backoff. Records that 404 under parallel load return in full on a second pass.
+The `published: false` flag inside a relative list is noise — ignore it.
+
+Finding PIDs without login: sweep the sitemap. `https://ancestors.familysearch.org/robots.txt`
+lists `sitemapIndex_ancestor_0.xml`, which indexes **4,662 shards** of about 4 MB each
+(~19 GB total, sweepable in under an hour at 24-way parallelism). Slugs carry name and years,
+so grep for `-surname-18xx`. Use a standalone script as the xargs target; `export -f` plus
+`bash -c` silently fails when backgrounded in this harness.
+
+### The Gray line — Mississippi, not Louisiana
+
+| Person | Dates | Place | PID |
+|---|---|---|---|
+| Edward Emmett Gray | 1929–2004 | b. New Orleans; Fort Rosecrans NC, San Diego | GDR7-6CS |
+| Edward Emmit Gray Jr | 1897–1967 | East Fork, Amite Co., MS; d. Pike Co.; Johnston Station Cem. | LRG1-6QN |
+| Pauline Beverly Farrand | b. 1909 | Mississippi — **no parents, 2 sources, genuine dead end** | LRG1-J5R |
+| Edward Emmitt Gray | 1837–1904 | Amite Co., MS; Woodlawn Cem., Summit | LRLV-9DZ |
+| Lula D. Hicks | 1862–1903 | b. Rapides Parish, LA; d. Pike Co., MS | L49K-WTC |
+| Matilda Gray | b. 1805 | **no sources** — oldest name in the family | PJ5P-Z4C |
+| Emma Bass | 1840–1910 | Louisiana — **zero sources** | PJ5P-6VM |
+
+**Lula was a HICKS.** Mississippi Marriages 1800–1911 (ark 1:1:V2ZN-MP8): *"Lulu D. Hicks"*
+married Frank Barkdall in Amite County, 9 May 1878, aged fifteen. Driver is a middle name.
+The tree's separate "Mr Driver" father and "Mr Hicks" second husband for Emma carry **zero
+sources between them**, and Lula is attached to Emma twice, once under each — a back-formation
+from the gravestone string "Lula Driver Hicks Barkdull".
+
+Her first husband: **Frank Barkdull Sr 1856–1893** (2H61-57K), son of **Hezekiah S. Barkdull**
+(1832 Columbiana Co., Ohio – 1871 Amite Co.) and **Elizabeth Gabriella Brown** 1835–1903.
+Six Barkdull children 1879–1890. Barkdull = anglicised German Bergtholdt, Ohio/Pennsylvania.
+
+Ed's father stayed in Mississippi — Pike County in 1950, remarried to **Frances Jearline Moak**,
+daughter **Brenda K. Grey** b. Natchez 1 June 1953. **Pauline took Ed to Jacksonville.**
+
+### The Gross line — Hungarian Jewish
+
+**Harry Francis Gross** (GD5N-43Z), b. 12 May 1896 New York City, d. 4 Feb 1977 Los Angeles.
+Parents **Samuel Gross** b. 1872 Hungary (GDR3-KLW) and **Hermina Krausz** b. 1874 Hungary
+(GDR3-GHJ), married Manhattan 2 June 1895. Her parents, in that register: **Harry Krause** and
+**Ella Grünfeld**; his: **Nachmen Gross** and **Sarah Leah Markowitz**.
+Five of his six siblings married Levine, Weisberg, Lipsky, Miller. Married Mae in **Ohio**.
+Chelten Hills, where Mae is buried, is **non-sectarian with a crematorium**, not a Jewish cemetery.
+
+### The Morgan line — Welsh, and the Slugg line — English
+
+**Mae Morgan** 1896–1957 (GD5N-DCN), b. Scranton 31 July 1896, d. 18 Feb 1957 Hospital of the
+University of Pennsylvania, bur. Chelten Hills. Children: Lois Mae b. Detroit 26 Nov 1920
+(m. Sidney Grossman, Alexandria VA, 29 Jul 1940); Doris Claire b. Philadelphia 18 Nov 1922
+(m. **Martin Gross**, 1920–1990, **Captain USN**; both at Golden Gate NC, section MA site 286);
+**Roslyn Zelda** b. **Wilkes-Barre** 8 Oct 1926; Shirley b. 1929.
+
+**Russ Morgan** 1904–1969 (G353-VKS) was **Mae's younger brother**, so Rose's uncle — the
+"Mae's uncle" reading was wrong. Siblings Thomas 1897–1944 and Ethel b. 1909.
+
+Parents: **Eleazer Morgan** b. April 1872 **Pennsylvania** (K6F5-BQB) — coal mine foreman and
+former band drummer — and **Mary Ann Slugg** 1875–1933 (K6F5-B7M), b. Monmouth, Wales.
+Eleazer's parents: **Charles J. Morgans** b. March 1844 Wales, d. 31 Oct 1900 Scranton
+(Washburn Street Cem.), and **Selena Parfitt** chr. Bedwellty, Monmouthshire — married
+Bedwellty 14 Jan 1865, emigrated 1869. Charles's parents: **unknown, swept and not found**.
+
+Selena's line: William Parfitt 1815–1869 (G353-PFM) m. **Louisa Henrietta Shore** 1817–1866 of
+**Chelwood, Somerset**; above them William Parfitt b. c.1780 + Ann Tipping, m. 1805
+Llangattock-Vibon-Avel; and John Shore 1796–1867 of Marksbury, Somerset + Elizabeth Parfiet.
+
+**Thomas Slugg** (G6KP-S32) was **English** — b. c.1845 **Westbury, Wiltshire**, chr. 16 Aug 1846
+St John and St Mary, Cardiff. Line: Samuel Slugg chr. 1822 Trowbridge → Thomas b. 1795 →
+Robert 1752–1824 → James 1726–1800 → **Richard Slugg, b. 14 Nov 1703, Westbury** — the
+deepest documented ancestor in the whole chart.
+
+**Mary James** 1848–1909 (GT6K-FN9), b. Wales, d. Scranton, bur. Washburn Street Cemetery.
+Parents **Timothy James b. 1817 at Llansanffraid-ar-Ogwr (St Bride's Minor), Glamorgan**
+(GT62-DR2) and **Sarah Aubrey** (GT6K-RYZ), b. Newcastle, **Glamorgan**.
+
+**Correction: there is no Irish marriage.** "Newcastle, County Limerick" is a geocoding error.
+Newcastle is a parish and hundred in Glamorgan beside Bridgend; the marriage is in the Glamorgan
+registers and the first child was born at Coychurch two miles away.
+
+**The Jones/James mixture is a census artefact** — the same household was enumerated James in
+1841, Jones in 1851 at Cwmdu Llangynwyd, and James again from 1871. Children were given whichever
+surname their anchor record used.
+
+### The Zuckerman marriage — found by inverting the search
+
+GGG's NYC index has no Moses Zuckerman. So: pull **all 432 grooms** matching Zuckerman by
+soundex 1915–1935, then look up **every bride**. Three married a Bessie. One is
+**"Zuckerman, Modes" — Kings County, 1 October 1921, licence 12803 — bride BESSIE ROSENBERG.**
+Modes is a clerk's Moses. **Licence 12803 of 1921, Kings County** at the NYC Municipal Archives
+names both sets of parents — the single highest-value document left on this side.
+
+Endpoints: POST to `/records-search/grooms_searchresults.php` with
+`Surname, GivenName, Surname_srchtype=exact|soundex, Year_start, Year_end, search=Search`;
+then `/records-search/bride_lookup.php` with `CertNbr, County, Year`.
+
+### DNA, and what it settled
+
+23andMe for Maxwell Richman: 99.8% European. Ashkenazi 57.3% (West Central Ukrainian,
+Belarusian); British & Irish 37.6% — English 20.3% (Yorkshire/Humberside/East Midlands),
+**Welsh 8.1% (Gwynedd)**, Irish 4.7%, Scottish 4.5%; Nordic 2.4%; **Canary Islander 2.3%**;
+Latvian 0.2%.
+
+- **Ashkenazi 57.3%** predicted a wholly Jewish Harry Gross (+6.25 expected, +7.3 observed) —
+  then the records produced one. It also narrows Max and Becky's "Russia" to Ukraine/Belarus.
+- **Canary Islander 2.3%** — my first reading put it on Lula of Rapides Parish. **Refuted.**
+  A sweep of 10,435 profiles bearing eight diagnostic Isleño surnames (Estopinal, Melerine,
+  Molero, Serpas, Marrero, Alfonso, Falcón, Núñez) finds births and deaths in St. Bernard,
+  Orleans, Ascension, Jefferson, Plaquemines — **none in Rapides before the 20th century**.
+  The Isleños stayed in the delta. The likelier corridor is Natchitoches/Sabine (Adaeseño).
+  Also: she is one of 32 slots at that depth, and the other 31 are untested.
+- **Gwynedd does not fit.** Every Welsh place is south-east. Much of the "Welsh" share is really
+  English West Country (Wiltshire, Somerset). Do not hunt in Caernarfonshire.
+- **Danish 2.1%** is the Danelaw showing through the Yorkshire English, not a branch.
+- **Irish 4.7%** is now unexplained; most plausibly the undocumented Mississippi lines.
+
+### Albert and Anita's marriage — narrowed, not solved
+
+Marshall born **28 December 1955** (family). He is **absent from the California Birth Index**
+(covers 1952+) while Miles (b. LA 14 Apr 1959) and Matthew (b. LA 7 Oct 1960) are both in it,
+mother Zuckerman — so **Marshall was born outside California**; the family says Arizona.
+Anita's obituary says married 58 years, counting back to ~1956, which **conflicts** with a
+December 1955 birth. Not in New York (all five boroughs, 1950–95, searched).
+Family lore: Albert went to Arizona **because a parent was dying** — so look for a Richman
+death in Arizona c.1954–57. Arizona opens deaths after 50 years, births after 75.
+
+### 1950 census, negatives worth keeping
+
+- Brooklyn: three Richman/Reichman households, all read from the images, **none ours**
+  (Max + Sadie; Becky Reichman 55 divorced; Max Reichman 49 with Dorothy and Stuart).
+- Los Angeles County: 207 pages; the only Max Richman is 65, Polish, divorced, alone.
+- Maricopa and Pima: nothing. (Arizona is barely indexed — weak evidence.)
+- With the 1945 phone book and the empty 1954/1957 books: **Max and Becky left Brooklyn
+  between 1945 and 1950.**
+
+### Veterans records — gravelocator.cem.va.gov
+
+POST to `/ngl/result` with `nglUP=1&cemetery=&lastNameOpt=1&lastName=X&firstNameOpt=1&firstName=Y&middleNameOpt=1&middleName=&p_birthMM=&p_birthYY=&p_deathMM=&p_deathYY=`.
+
+- **Edward E. Gray** — TSGT USAF, WWII and Korea, b. 26 Jul 1929, d. 16 Jan 2004,
+  Fort Rosecrans NC, section CBBB row 3 site 77.
+- **Doris C. Gross** — CPL US Army Air Forces, WWII, b. 18 Nov 1922, d. 21 Dec 2010,
+  Golden Gate NC, section MA site 286, with **Martin Gross, CAPT USN**.
+- Albert Richman, Moses Zuckerman, Pauline Farrand, Edward Emmit Gray Jr: **none**.
+
 ## 5. Open questions, in priority order
 
 1. **Max's naturalisation file — candidates located, not yet opened.** All in the
