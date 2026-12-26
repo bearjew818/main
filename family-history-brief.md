@@ -147,6 +147,13 @@ Keep them written down so nobody re-opens them:
 | 1950 census, Los Angeles | 380 pages, 7 spellings | No Max, Becky or Albert household. |
 | 1950 census, all 50 states | "Richman Albert", "Reichman Albert", "Richman Becky" | Nothing. Where the family was in April 1950 is still unknown. |
 | Ellis Island arrivals | Richman/Reichman/Reichmann from Russia 1910–25; 42 men named Max | Cannot be narrowed without an arrival year. Near-misses: Max Richman, Kamenets, 4 Aug 1913; Becke Reichmann, Starokonstantinov, 14 Jan 1913. |
+| **Coverage limits found the hard way** | germangenealogygroup databases | NYC **births stop at 1909**; **brides and grooms stop at 1937**; **deaths stop at 1948**. Any "no result" after those years means nothing. |
+| Zuckerman marriage sweep | All 76 Zuckerman grooms in Brooklyn 1922–1932, each bride resolved by certificate | **No Moses/Morris Zuckerman married a Bessie.** Brides included Betty Schack (Barnet, 1924) and Bessie Herschkowitz (Harry, 1926), neither the right groom. Their marriage was outside Brooklyn, or outside the index. |
+| Bernice and David Richman marriages | NYC index 1950–1995 and 1908–1937 | No Bernice Richman bride at all. Eleven David Richman grooms 1950–62, none distinguishable. |
+| Ed and Rose Gray in 1950 | Santa Clara, Sacramento, San Mateo, Duval, Orleans | Not found; OCR on the 1950 index is weak for them. |
+| Later California indexes | archive.org | **The California death index only runs to 1970**; no 1971+ file and no California marriage index is available. If Becky died after 1970 she is outside it. |
+| Pennsylvania death index | archive.org | Not available, so the family's belief that Moses and Bessie died in Pennsylvania cannot be tested from open sources. |
+| Social Security Death Master File | archive.org, 1.7 GB, US deaths 1962+ | Downloading at the end of the session; the one index that would catch **Becky, David or Bernice** if they died in or after 1962, anywhere in the country. |
 | Chronicling America / PA newspapers | Morgan, Gross, Richman | loc.gov returns 520 to everything; panewsarchive drops the connection. |
 | **EDNY naturalisation index** | Every spelling of the surname, Max and Becky, 1900–1960 | **Candidate files found** — see open question 1. |
 | 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
