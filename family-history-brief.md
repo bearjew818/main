@@ -1,0 +1,260 @@
+# Richman & Gray family history — handoff brief
+
+Paste this whole file into the next tool to continue the work. It contains the goal,
+the reference posts, every fact found so far with its source, everything already
+searched (so it is not repeated), the open questions, and the full spec plus data
+for the web app, so the app can be rebuilt exactly.
+
+---
+
+## 1. What is being made
+
+An interactive, research-backed family history page for **my own family** (not a
+business project). It should read like a published piece of genealogy: a family
+tree you can click, a map of each person's migration, a timeline, scans of the
+actual documents, a log of what has been searched, and an honest list of what is
+still unknown. Every claim carries a source and a certainty label.
+
+**Reference posts that set the bar**
+
+- Miranda Cavalie — Claude reconstructed 300 years / 1,200 people of her family,
+  including 1734 French parish records:
+  <https://x.com/miranda24io/status/2135872706910486818>
+  That post quotes **Tyler Beauchamp**, who built a 19-generation tree from
+  thousands of documents "organized across time and place" — that quoted post is
+  the main visual reference.
+- **@samspike_** — "Joining the genealogy fun", posted with a video walkthrough.
+  (Original link is in the chat; X blocks automated readers so the video was never
+  viewable to the assistant.)
+
+**Hard requirement:** do real archival research, not just web searches. Read the
+primary records. Say plainly when something is unproven.
+
+---
+
+## 2. People and facts
+
+### Confirmed by the family
+- **Me** → father **Miles Richman**, mother **Pamela Gray Richman**.
+- Miles's parents: **Albert Richman** and **Anita Zuckerman Richman**.
+- Pamela's parents: **Edward E. Gray** and **Roslyn "Rose" Gray**.
+- Albert and Anita: Brooklyn; married ~58 years; lived Arizona and Southern California.
+- Anita's maiden name **Zuckerman** (confirmed).
+- **Russ Morgan**, the bandleader, is a relative (Rose's "Uncle Russ").
+
+### Albert Richman (grandfather)
+- Born **July 6**; year remembered variously as **1931, 1932 or 1934** — unresolved and
+  it matters (see open questions).
+- Surname **may once have been Reichman**.
+- Had a sister **Bernice**.
+- Parents possibly **Max (or Maxwell) and Becca/Rebecca**.
+- Moved to **Arizona** around the time a parent was dying; likely married there (~1956).
+- Died **2019, Woodland Hills, CA**; **cremated**, no grave.
+- Obituary page exists but is **blank**: <https://www.tributearchive.com/obituaries/42000365/albert-richman>
+  (Cloudflare blocks automated readers.)
+
+### Anita Gertrude Zuckerman Richman
+- Born **Nov 14, 1929**; died **Jan 8, 2014, Woodland Hills**.
+- LAUSD secretary; in 1950 a **law-firm stenographer** in Brooklyn, age 20.
+- Parents **Moses Zuckerman** (b. ~1894 NY, taxi driver, parents from Russia) and
+  **Bessie** (b. ~1900 NY).
+- Sisters: **Helen** (21 in 1950, dental assistant) and **Beverly** (9 in 1950,
+  married name **Jerome**).
+- Source: 1950 census, Brooklyn, ED **24-3472**, lines 17–21; LA Times obituary.
+- Family believes **Moses and Bessie died in Pennsylvania**.
+
+### Edward E. Gray (grandfather)
+- Born **New Orleans ~1929**, raised **Jacksonville, FL**; died **Jan 16, 2004**, Palo Alto VA.
+- Army Air Force at **Mather Field, CA**, where he met Rose; **BS and MS in EE, Stanford**;
+  worked on the **Ranger** moon program; champion Bay Area sailor.
+- Survived by daughters **Susan Gray, Pamela Richmon [sic] and Gina Baffo**.
+- Source: Palo Alto Weekly, Feb 25 2004 <https://www.paloaltoonline.com/morgue/2004/2004_02_25.obits25ja.shtml>
+
+### Roslyn "Rose" Gray (grandmother)
+- Born **Oct 8, 1926, Scranton PA**; died **July 9, 2020**, age 93.
+- WWII-era nurse in Philadelphia; took the train west ~1947 to visit her sister Doris,
+  met Ed; later Palo Alto, then San Marino (2010).
+- Mother **Mae Morgan Gross**, pianist and church organist; father surname probably **Gross**.
+- Sisters: **Lois Mae Grossman, Doris Gross, Shirley Lieberman**.
+- Source: <https://obituaries.almanacnews.com/obituaries/memorials/roslyn-rose-gray?o=7405>
+
+### Russ Morgan (great-great-uncle)
+- Born **Apr 29, 1904, Scranton**; died **Aug 7, 1969, Las Vegas**. Welsh family.
+- Father a coal-mine foreman who drummed; mother a vaudeville pianist — **neither is named**
+  in any source found. Wikipedia: <https://en.wikipedia.org/wiki/Russ_Morgan>
+- Co-wrote "You're Nobody till Somebody Loves You"; four Top Ten songs in 1949.
+
+---
+
+## 3. Leads (unproven — label them as such)
+
+**A. Samuel & Rebecca Richman, Brooklyn — strongest**
+- 1950 census ED **24-290**: Samuel Richman, 55, proprietor, b. **Poland**; wife
+  **Rebecca**, 50, b. **Russia**; daughter **Bernice**, 21, teacher.
+- NYC marriage licence: **Samuel Richman married Beckie Markowitz, Brooklyn, 1917,
+  licence no. 13753**.
+- Matches family memory of "Becca" and sister "Bernice". **No Albert on the sheet**
+  (he would be ~18 in 1950). Father's name Samuel, not Max.
+- **Next step:** order the 1917 licence application — it names both sets of parents.
+
+**B. David & Elsie Reichman, 306 Albany Ave, Brooklyn — only if Albert was born 1934**
+- 1950 census ED **24-2681**: David, 44, grocer, b. Russia; Elsie, 38, b. Poland;
+  sons **Leonard 18** and **Avrom 15**. "Avrom" = Yiddish for Abraham, often anglicised
+  to an "A" name. Fits a 1934 birth, not a 1931 one.
+
+**C. Henry & Ida Richman** — son Albert but aged **24** in 1950; wrong age unless the
+birth year is badly off.
+
+---
+
+## 4. Research log — already searched, do not repeat
+
+| Collection | Scope | Outcome |
+|---|---|---|
+| NYC marriage index (City Clerk XLS, all 5 boroughs) | 1950–1995, every Richman/Reichman/Zuckerman spelling | **No Albert Richman × Anita Zuckerman.** Marriage was not in NYC. |
+| NYC marriage licences (germangenealogygroup.com) | Grooms Max/Maxwell/Samuel Richman/Reichman 1915–1945 | **Samuel Richman × Beckie Markowitz, Brooklyn 1917, #13753** |
+| NYC death index (germangenealogygroup.com) | All spellings 1900–**1948**, all boroughs | No matching Max or Becca. Index stops 1948. |
+| NY **State** death index (Reclaim The Records, 10.5M rows, 1880–2017) | All spellings | **Excludes NYC entirely** — useless for Brooklyn. |
+| California Death Index 1940–1970 (has parents' names) | All Richman/Reichman variants | **No Rebecca/Becky at all.** Two possible Maxes d. LA 1957 and 1960. |
+| 1950 census, Arizona | Whole state, 10 spellings | **No Richman/Reichman household in Arizona.** |
+| 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert of right age with parents Max & Becca. |
+| 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
+| 1950 census, Scranton PA | All Gross households | **No Mae Gross in Scranton in 1950.** |
+| Arizona genealogy death archive | — | **Taken offline by the state** (confirmed in a browser; page is an empty template). |
+| Find a Grave | — | Hard Cloudflare block on automated access. Albert & Anita were cremated anyway. |
+| FamilySearch / MyHeritage | — | Imperva 403 to all automated requests; need a signed-in human. |
+
+**Useful working endpoints**
+- NARA 1950 census API: `https://1950census.archives.gov/api/search?state=NY&county=Kings&name=Richman&page=1`
+  Images: take `iiifUrl`, drop `/info.json`, append `/pct:x,y,w,h/1600,/0/default.jpg`.
+  Row *n* sits at roughly `y = 18.5 + 1.33n` percent.
+- NYC vitals: POST to `https://www.germangenealogygroup.com/records-search/deaths_searchresults.php`
+  and `/records-search/NYC-marriage-licenses_searchresults.php` (plain form fields).
+- Reclaim The Records datasets live on archive.org; fetch from the item's own
+  `ia######.us.archive.org` host from `https://archive.org/metadata/<id>`.
+
+---
+
+## 5. Open questions, in priority order
+
+1. **Albert's birth year** (1931 vs 1934). Decides between leads A and B. Source: his
+   2019 death certificate or Social Security record.
+2. **Albert's parents.** LA County **informational death certificate** (no notary needed,
+   lavote.gov → VitalChek, or Registrar-Recorder, 12400 Imperial Hwy, Norwalk CA,
+   800-201-8999) names father and mother's maiden name. The funeral home that filed it
+   has the same worksheet.
+3. **Samuel & Beckie's parents** — 1917 Brooklyn licence #13753 application.
+4. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
+   family says they died in Pennsylvania.
+5. **Ed Gray's parents** — 1940 census, Jacksonville FL.
+6. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
+7. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
+8. Searches a signed-in human should run: FamilySearch 1940 census for
+   *Albert Richman/Reichman b. ~1931 Kings Co NY*; *Samuel Richman b. ~1895 Poland,
+   Brooklyn, 1930 & 1940*; MyHeritage for *Bernice Richman b. ~1929 Brooklyn*.
+9. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
+   >200 cM on the paternal side; have Dad test; upload raw data free to MyHeritage,
+   FamilyTreeDNA, GEDmatch. (Ashkenazi endogamy inflates distant matches.)
+
+---
+
+## 6. App specification
+
+Single static HTML page, no build step. Files: `index.html`, `census.jpg`,
+`samuel.jpg`, `reichman.jpg`.
+
+**Sections, in order**
+1. Header: eyebrow, title, one-paragraph lead, five stat tiles (people, sourced facts,
+   documents, still unknown, earliest record).
+2. **Tree** — horizontally scrolling, absolutely positioned cards over an SVG connector
+   path, generation labels down the left. Dashed brass border = person not yet found.
+   Clicking a card drives the rest of the page.
+3. **Person panel + map**, two columns. Panel: name, subtitle, story, then a list of
+   facts, each with a certainty chip (claret = documented, brass = family memory or
+   guess) and a linked source. Map: US states SVG, dashed arcs between that person's
+   places, labelled pins, ordered route list underneath.
+4. **Documents** — the three census crops, each with a heading, a paragraph on what it
+   proves and what it does not, and the image in a horizontally scrolling frame.
+5. **Timeline** — year / event rows; rows relevant to the selected person highlight.
+6. **Research log** — the table from section 4.
+7. **Open questions** — numbered cards.
+
+**Design tokens** (put at the top of the stylesheet)
+
+```css
+/* Archival ledger: ink on bone, oxblood for what is proven, brass for what is not. Two columns on desk, one on phone. */
+:root{
+  --bone:#f3f1ea; --panel:#fffdf7; --ink:#1b2430; --dim:#5d6672; --rule:#d9d4c7;
+  --claret:#8d2f33; --brass:#a97b1f; --indigo:#1f3b55;
+  --display:'Newsreader',Georgia,'Times New Roman',serif;
+  --body:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bone:#141a21; --panel:#1b222b; --ink:#eee9df; --dim:#a3abb6; --rule:#333c48;
+  --claret:#e2878a; --brass:#e0b457; --indigo:#9ec4e4; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bone:#141a21; --panel:#1b222b; --ink:#eee9df; --dim:#a3abb6; --rule:#333c48;
+  --claret:#e2878a; --brass:#e0b457; --indigo:#9ec4e4; color-scheme:dark;}
+
+```
+
+Type: **Newsreader** (display) + **Karla** (body) from Google Fonts. Light and dark
+palettes both defined; `:root` holds the light one.
+
+**Map data:** `geo.nat` (national outline path), `geo.m` (state borders path) and
+`geo.c` (place → [x, y] in a 975×610 viewBox), generated with `us-atlas` + `topojson`
++ `d3-geo` (albersUsa). Regenerate rather than hand-write.
+
+**Data model.** `P[id] = [name, subtitle, x, y, isUnknown, story, facts[], places[]]`
+where each fact is `[text, certaintyLabel, sourceKey]`.
+`L` = links as `[parentA, parentB, [childIds]]`. `T` = timeline `[date, text, [ids]]`.
+`S` = sources `key: [label, url?]`. `C` = place labels.
+
+```js
+const S={rose:['Rose Gray memorial, Almanac Online, 2020','https://obituaries.almanacnews.com/obituaries/memorials/roslyn-rose-gray?o=7405'],ed:['Edward Gray obituary, Palo Alto Weekly, Feb 25, 2004','https://www.paloaltoonline.com/morgue/2004/2004_02_25.obits25ja.shtml'],anita:['Anita Richman obituary, Los Angeles Times, 2014 (read as a search extract)','https://www.legacy.com/us/obituaries/latimes/name/anita-richman-obituary?id=17916230'],cong:['Congressional Record, May 25, 1999','https://www.govinfo.gov/content/pkg/CREC-1999-05-25/pdf/CREC-1999-05-25-pt1-PgE1074-3.pdf'],wiki:['Russ Morgan, Wikipedia','https://en.wikipedia.org/wiki/Russ_Morgan'],cen:['1950 U.S. Census, Brooklyn, district 24-3472, lines 17–21','https://1950census.archives.gov/search/?state=NY&county=Kings&name=Zuckerman&ed=24-3472'],bern:['1950 U.S. Census, Brooklyn, district 24-290','https://1950census.archives.gov/search/?state=NY&county=Kings&name=Richman&ed=24-290'],rec:['Searched: NYC death index to 1948; NYC marriage index 1950–1995; California Death Index 1940–1970; New York State Death Index 1880–2017; 1950 census, Arizona and Brooklyn'],fam:['Told by the family']};
+const C={scranton:'Scranton, PA',philly:'Philadelphia, PA',brooklyn:'Brooklyn, NY',nola:'New Orleans, LA',jax:'Jacksonville, FL',mather:'Mather Field, CA',loomis:'Loomis, CA',paloalto:'Palo Alto, CA',woodland:'Woodland Hills, CA',sanmarino:'San Marino, CA',vegas:'Las Vegas, NV',arizona:'Arizona'};
+// id: name, sub, x, y, gap, story, facts[text,certainty,source], places
+const P={
+mf:['Mr. Morgan','First name unknown',1280,50,1,'A coal-mine foreman who had been a musician and played drums in a local band. The family was Welsh.',[['Mine foreman and drummer; Welsh family','Documented','wiki'],['Father of Mae as well as Russ','Likely','rose']],['scranton']],
+mm:['Mrs. Morgan','Name unknown',1455,50,1,'She had been a pianist in a vaudeville act. Three generations of her family went on to play.',[['Vaudeville pianist','Documented','wiki'],['Mother of Mae as well as Russ','Likely','rose']],['scranton']],
+rp:["Albert's parents",'Possibly Max and Becca',145,185,1,'The family thinks their names may have been Max and Becca, that Albert had a sister named Bernice, and that one of them died in Arizona, which is why Albert moved there. Searched without success: every New York City death recorded up to 1948, the California death index to 1970, and the whole 1950 Arizona census. Arizona has taken its own death archive offline, so the next step is Albert’s 2019 death certificate, which names both parents.',[['Named Max and Becca','Told by family, not certain','fam'],['A parent died in Arizona in the 1950s','Told by family','fam'],['No matching death in New York City to 1948 or California to 1970','Searched','rec']],['brooklyn','arizona']],
+zp:["Moses's parents",'Born in Russia',420,50,1,'Immigrants whose names are not found yet. They had reached New York by about 1894, when Moses was born there.',[['Both born in Russia','Documented','cen'],['In New York by about 1894','Likely','cen']],[]],
+mo:['Moses Zuckerman','Born about 1894',420,185,0,'Moses was born in New York to parents from Russia. In 1950 he was 56 and drove a taxi 48 hours a week, supporting Bessie and three daughters in a Brooklyn apartment. He left school after eighth grade.',[['Taxi driver, aged 56 in 1950','Documented','cen'],['Parents born in Russia','Documented','cen'],['Father of Anita','Confirmed by family','fam']],['brooklyn']],
+be:['Bessie Zuckerman','Born about 1900',590,185,0,'Bessie was born in New York and was 50 in 1950, keeping house for Moses and their daughters Helen, Anita and Beverly.',[['Aged 50 in 1950, born in New York','Documented','cen'],['Mother of Anita','Confirmed by family','fam']],['brooklyn']],
+gp:["Ed's parents",'New Orleans, Jacksonville',870,185,1,'Not found yet. They had Ed in New Orleans and raised him in Jacksonville.',[['In New Orleans about 1929, then Jacksonville','Likely','ed']],['nola','jax']],
+gf:['Mr. Gross','First name unknown',1100,185,1,'Not found yet. His surname comes from his wife Mae and daughter Doris, who both used Gross.',[['Surname Gross','Likely','rose']],['scranton']],
+mae:['Mae Morgan Gross','Pianist and organist',1280,185,0,'An exceptional pianist who played the organ for local churches. She raised four musical daughters: Lois, Doris, Rose and Shirley.',[['Pianist and church organist','Documented','rose'],['Mother of Rose and her sisters','Documented','rose'],['Sister of Russ Morgan','Likely','rose']],['scranton']],
+russ:['Russ Morgan','1904–1969, bandleader',1455,185,0,'Rose’s Uncle Russ. He worked in the coal mines to pay for piano lessons, played trombone in the Scranton Sirens, then led his own orchestra. He co-wrote “You’re Nobody till Somebody Loves You” and put four songs in the Top Ten in 1949. His son Jack led the band after him.',[['Born Apr 29, 1904, Scranton; died Aug 7, 1969, Las Vegas','Documented','wiki'],['Grew up in Nanticoke, PA','Documented','cong'],['Uncle of Rose Gray','Documented','rose'],['This is the famous Russ Morgan','Confirmed by family','fam']],['scranton','brooklyn','vegas']],
+al:['Albert Richman','Brooklyn',230,325,0,'Albert was from Brooklyn. He and Anita were married for 58 years, lived in Arizona and Southern California, and raised three sons: Marshall, Miles and Matthew.',[['Born July 6; the year is remembered as 1931, 1932 or 1934','Told by family, not certain','fam'],['Surname may once have been Reichman','Told by family, not certain','fam'],['Died in Woodland Hills in 2019; cremated','Told by family','fam'],['From Brooklyn','Told by family','fam'],['Married to Anita for 58 years','Documented','anita'],['Lived in Arizona and Southern California','Told by family','fam']],['brooklyn','arizona','woodland']],
+an:['Anita Zuckerman Richman','1929–2014',400,325,0,'Anita Gertrude grew up in Brooklyn, the middle of Moses and Bessie Zuckerman’s three daughters. At 20 she was a stenographer at a law firm. She later worked for many years as a secretary for the Los Angeles Unified School District.',[['Born Nov 14, 1929; died Jan 8, 2014, Woodland Hills','Documented','anita'],['Law-firm stenographer in Brooklyn, 1950','Documented','cen'],['School district secretary','Documented','anita'],['Born Zuckerman','Confirmed by family','fam']],['brooklyn','arizona','woodland']],
+ed:['Edward E. Gray','About 1929–2004',930,325,0,'Ed was born in New Orleans and learned to love sailing in Jacksonville. He served in the Army Air Force at Mather Field, earned two electrical engineering degrees at Stanford, and worked on the Ranger project, which sent an unmanned spacecraft to the moon. He stood 6′3″ and won many yacht races on San Francisco Bay.',[['Born in New Orleans, raised in Jacksonville','Documented','ed'],['Died Jan 16, 2004, aged 74','Documented','ed'],['Stanford bachelor’s and master’s; Ranger project','Documented','ed'],['Met Rose about 1946–47. At 74 in 2004 he would have been only 17 or so, so one of these dates may be off','Unresolved','rose']],['nola','jax','mather','paloalto']],
+ro:['Rose Gray','1926–2020',1100,325,0,'Roslyn became a nurse during WWII and cared for patients in Philadelphia. At 20 she took a train across the country to see her sister Doris, met Ed, and never moved back. She put him through Stanford, earned a master’s in psychiatric nursing at UCSF, worked with veterans, and trekked in Nepal. Her grandchildren called her Nana.',[['Born Oct 8, 1926, Scranton; died July 9, 2020','Documented','rose'],['Nursed in Philadelphia in WWII','Documented','rose'],['The family remembers her as from Philadelphia; the memorial gives Scranton as her birthplace','Both noted','fam'],['Moved to San Marino in 2010 to be near her grandchildren','Documented','rose']],['scranton','philly','loomis','paloalto','sanmarino']],
+hel:['Helen Zuckerman','Anita’s older sister',570,325,0,'Helen was the eldest of the three Zuckerman girls. In 1950, aged 21, she worked as a dental assistant in a Brooklyn dental office, living at home with her parents and sisters.',[['Aged 21 in 1950, dental assistant','Documented','cen'],['Sister of Anita','Documented','cen']],['brooklyn']],
+bev:['Beverly Zuckerman Jerome','Anita’s younger sister',740,325,0,'Beverly was the baby of the family, nine years old when the census taker called in 1950. She outlived Anita, who named her as a surviving sister in 2014. The family remembers her married name as Jerome.',[['Aged 9 in 1950','Documented','cen'],['Survived Anita in 2014','Documented','anita'],['Married name Jerome','Told by family','fam']],['brooklyn']],
+lois:['Lois Mae Grossman','Rose’s sister',1280,325,0,'The eldest of Mae’s four musical daughters.',[['Sister of Rose','Documented','rose']],['scranton']],
+dor:['Doris Gross','Rose’s sister',1455,325,0,'Doris went out to California first. Rose took the train west in about 1947 to visit her, met Ed, and never moved back, so this family owes its California half to Doris.',[['Sister of Rose','Documented','rose'],['In California by about 1947','Likely','rose']],['scranton']],
+shi:['Shirley Lieberman','Rose’s sister',1630,325,0,'The youngest of the four Gross sisters.',[['Sister of Rose','Documented','rose']],['scranton']],
+sus:['Susan Gray','Your mother’s sister',1190,450,0,'One of Ed and Rose’s three daughters, named in Ed’s 2004 obituary.',[['Daughter of Ed and Rose','Documented','ed']],['paloalto']],
+gin:['Gina Baffo','Your mother’s sister',1365,450,0,'One of Ed and Rose’s three daughters, named in Ed’s 2004 obituary.',[['Daughter of Ed and Rose','Documented','ed']],['paloalto']],
+bn:['Bernice Richman','Albert’s sister',60,325,0,'Albert’s sister, remembered by the family. A Brooklyn household in the 1950 census fits her: Samuel Richman, 55, a proprietor born in Poland, his wife Rebecca, 50, born in Russia, and their daughter Bernice, 21, a teacher. Rebecca could be the “Becca” in the family’s memory. No Albert is listed with them, and he would have been about 18, so this is a lead and not a match.',[['Albert’s sister','Told by family','fam'],['Possibly the Bernice Richman, 21, of Brooklyn in 1950','Possible, not proven','bern']],['brooklyn']],
+mi:['Miles Richman','Your father',315,450,0,'One of Albert and Anita’s three sons, with Marshall and Matthew.',[['Son of Albert and Anita','Documented','anita']],['woodland']],
+pa:['Pamela Gray Richman','Your mother',1015,450,0,'One of Ed and Rose’s three daughters, with Susan and Gina. They all went to school in Palo Alto.',[['Daughter of Ed and Rose','Documented','rose'],['Attended Paly High School','Documented','rose']],['paloalto']],
+me:['You','Where the tree begins',665,545,0,'Four lines meet here: Richman, Zuckerman, Gray and Morgan–Gross.',[['Child of Miles and Pamela','Confirmed by family','fam']],[]]};
+const L=[['mf','mm',['mae','russ']],['rp','rp',['bn','al']],['mo','be',['an','hel','bev']],['zp','zp',['mo']],['gp','gp',['ed']],['gf','mae',['ro','lois','dor','shi']],['al','an',['mi']],['ed','ro',['pa','sus','gin']],['mi','pa',['me']]];
+const T=[['By 1894','Moses Zuckerman’s parents have come from Russia to New York',['zp','mo']],['1904','Russ Morgan is born in Scranton',['russ','mf','mm']],['1921','Russ joins the Scranton Sirens on trombone',['russ']],['1926','Rose is born in Scranton, third of four sisters',['ro','mae','gf']],['About 1929','Ed is born in New Orleans',['ed','gp']],['1929','Anita is born',['an','mo','be']],['1940s','Rose earns her nursing cap and works in Philadelphia during the war',['ro']],['About 1947','Rose takes the train to California and meets Ed',['ro','ed']],['1949','Russ has four songs in the Top Ten',['russ']],['1950','The census finds the Zuckermans at home in Brooklyn',['mo','be','an']],['Mid-1950s','Ed and Rose settle in Palo Alto and start a family',['ed','ro','pa']],['About 1955','Albert and Anita marry',['al','an']],['1960s','Ed works on the Ranger moon project (the program’s years)',['ed']],['1969','Russ dies in Las Vegas; his son Jack takes over the band',['russ']],['2004','Ed dies in Palo Alto',['ed']],['2010','Rose moves to San Marino to be near her grandchildren',['ro']],['2014','Anita dies in Woodland Hills',['an','al']],['2020','Rose dies at 93',['ro']]];
+```
+
+**Render logic:** build the connector path from `L` by drawing a horizontal line
+between each couple then dropping a line from their midpoint to each child; render one
+`<button>` per person at its x/y; `show(id)` repaints the person panel, map arcs,
+route list and timeline highlights. Default selection: `al` (Albert).
+
+---
+
+## 7. Tone rules
+
+- Never present a lead as a fact. Certainty labels are part of the content.
+- Negative results are findings and belong on the page.
+- Plain language; no filler. Family recollection always labelled as such.
