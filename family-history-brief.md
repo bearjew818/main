@@ -173,6 +173,32 @@ Keep them written down so nobody re-opens them:
 
 ---
 
+### Ed Gray's line — solved 26 December
+
+**Edward Emmett Gray, Jr** — US Social Security Numident file (FamilySearch ark 1:1:6KST-PYR5):
+born 26 July 1929, New Orleans; number applied for June 1943; died 16 January 2004;
+residence Mountain View, Santa Clara County; white.
+**Father: Edward Emmett Gray. Mother: Pauline Meriand.** An **Emmett Gray** also appears on the record,
+which suggests the name runs back a further generation.
+FamilySearch Family Tree profile: **GDR7-6CS**.
+
+**VA Nationwide Gravesite Locator** (gravelocator.cem.va.gov, POST to /ngl/result):
+- *Edward E. Gray* — TSGT US Air Force, WWII and Korea, b. 26 Jul 1929, d. 16 Jan 2004,
+  Fort Rosecrans National Cemetery, San Diego, section CBBB row 3 site 77.
+- *Doris C. Gross* — CPL US Army Air Forces, WWII, b. 18 Nov 1922, d. 21 Dec 2010,
+  Golden Gate National Cemetery, San Bruno, section MA site 286. Almost certainly Rose's sister.
+- Albert Richman: no veterans-cemetery burial. Neither Max Richman in the register is ours.
+
+**Corrections from Rose's memorial, read in full:** Russ Morgan was **Mae's** uncle, not Rose's,
+so he sits a generation further back than first recorded. Doris was living at **Loomis**, near
+Sacramento — which is how Rose met Ed, stationed at Mather Field nearby. Rose and Ed were married
+twenty years. Rose took a master's in psychiatric nursing at UCSF and worked with veterans at the
+Palo Alto VA — the hospital where Ed later died.
+
+**Pauline Meriand** is the first French line in this family. The only exact *Meriand* in the whole
+California Death Index 1940–70 is the mother of Joseph Bize, born in France — the surname is genuinely
+French, so the New Orleans spelling may stand for Mérien, Meriant or Marionneaux.
+
 ## 5. Open questions, in priority order
 
 1. **Max's naturalisation file — candidates located, not yet opened.** All in the
