@@ -135,6 +135,7 @@ Keep them written down so nobody re-opens them:
 | **1940 census, Brooklyn** | FamilySearch index, ED 24-2164 | **FOUND — Max & Becky Richman with David, Bernice and Albert (9).** |
 | 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert — he was in Korean War service. |
 | NARA AAD / catalog APIs | Military and census image endpoints | 403 to automated requests; catalog API needs a key. |
+| **EDNY naturalisation index** | Every spelling of the surname, Max and Becky, 1900–1960 | **Candidate files found** — see open question 1. |
 | 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
 | 1950 census, Scranton PA | All Gross households | **No Mae Gross in Scranton in 1950.** |
 | Arizona genealogy death archive | — | **Taken offline by the state** (confirmed in a browser; page is an empty template). |
@@ -154,19 +155,50 @@ Keep them written down so nobody re-opens them:
 
 ## 5. Open questions, in priority order
 
-1. **Max and Becky's own parents.** Both born in Russia (Max ~1894, Becky ~1900). Their
-   New York marriage, about 1920, is **not** in the indexed licence years; their
-   **naturalisation papers** and the **1920/1930 censuses** are the way in, and would give
-   their parents and their home towns.
-2. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
+1. **Max's naturalisation file — candidates located, not yet opened.** All in the
+   **U.S. District Court for the Eastern District of New York** (the federal court in
+   Brooklyn), from the germangenealogygroup.com naturalisation index:
+
+   | Person | Record | Date | No. | Vol. |
+   |---|---|---|---|---|
+   | Max Richman | Declaration | 6 May 1925 | 90570 | — |
+   | Max Richman | Petition | 1928 | 93584 | 320 |
+   | Max Richman | Petition | 1929 | 137418 | 435 |
+   | Max Richman | Petition | 1935 | 208531 | 720 |
+   | **Max Richman** | **Declaration** | **13 Nov 1941** | **321766** | — |
+   | **Max Richman** | **Petition** | **1942** | **338762** | 1221 |
+   | Max Richman | Petition | 1943 | 400026 | 1430 |
+   | **Beckie Richman** | **Declaration** | **8 Nov 1937** | **264761** | — |
+   | **Beckie Richman** | **Petition** | **1940** | **291454** | 1051 |
+   | Rebecca Richman | Declaration | 2 Oct 1941 | 318228 | — |
+   | Rebecca Richman | Petition | 1943 | 398355 | 1423 |
+
+   **Best hypothesis:** the 1937–1942 cluster. A couple still filing then had been
+   resident a long time without naturalising, which fits a family at one Brooklyn
+   address since 1935 with three American-born children. Beckie has her own file
+   because the **Cable Act of 1922** made married women naturalise in their own right.
+
+   **The one check that decides it:** the **1940 census citizenship column** (Al / Pa /
+   Na) on the household's sheet. If Max reads Al or Pa in April 1940, the 1941
+   declaration is his and the 1925/1928 records belong to another man.
+
+   **Then order it:** NARA New York City, Alexander Hamilton Custom House, One Bowling
+   Green. Cite e.g. *EDNY, Petition for Naturalization no. 338762, 1942*. The petition
+   gives his **town of birth, arrival date, ship, and the original spelling of the
+   surname**. FamilySearch has the same series digitised for signed-in users.
+
+2. **Max and Becky's own parents.** Both born in Russia (Max ~1894, Becky ~1900). Their
+   New York marriage, about 1920, is **not** in the indexed licence years; the
+   **naturalisation petitions above** and the **1920/1930 censuses** are the way in.
+3. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
    census, not in the California index to 1970. One of them died in **Arizona in the
    1950s** — that is what drew Albert there. Arizona records are now mail-order only.
-3. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
+4. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
    St. Louis fire destroyed ~80% of Army files for 1912–1960 discharges, so try the VA
    index / BIRLS rather than the burned OMPF.
-4. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
+5. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
    cousins, and good DNA-match candidates).
-5. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
+6. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
    (DGS 005458274, image 175). Worth grabbing for the page.
 6. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
    family says they died in Pennsylvania.
