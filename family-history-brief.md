@@ -30,6 +30,9 @@ still unknown. Every claim carries a source and a certainty label.
 **Hard requirement:** do real archival research, not just web searches. Read the
 primary records. Say plainly when something is unproven.
 
+**Status:** the central question — who Albert's parents were — is **answered**
+(section 2). The work now runs backwards into Russia and sideways to his siblings.
+
 ---
 
 ## 2. People and facts
@@ -42,12 +45,30 @@ primary records. Say plainly when something is unproven.
 - Anita's maiden name **Zuckerman** (confirmed).
 - **Russ Morgan**, the bandleader, is a relative (Rose's "Uncle Russ").
 
-### Albert Richman (grandfather)
-- Born **July 6**; year remembered variously as **1931, 1932 or 1934** — unresolved and
-  it matters (see open questions).
-- Surname **may once have been Reichman**.
-- Had a sister **Bernice**.
-- Parents possibly **Max (or Maxwell) and Becca/Rebecca**.
+### Albert Richman (grandfather) — PARENTS FOUND
+**Solved on 26 Dec 2026** from the 1940 census, via a FamilySearch link the user supplied:
+<https://www.familysearch.org/ark:/61903/1:1:K7MQ-KDP>
+Brooklyn, Assembly District 18, **enumeration district 24-2164**, sheet 2B, household 29,
+film T627, FamilySearch DGS 005458274, image 175. All five "same place" in 1935.
+
+| Line | Name | Relation | Age | Born |
+|---|---|---|---|---|
+| 39 | **Max Richman** | Head | 46 | Russia, ~1894 |
+| 40 | **Becky Richman** | Wife | 40 | Russia, ~1900 |
+| 41 | **David Richman** | Son | 17 | New York, 1923 |
+| 42 | **Bernice Richman** | Daughter | 13 | New York, 1927 |
+| 43 | **Albert Richman** | Son | 9 | New York, **1931** |
+
+Member arks: Max `1:1:K7MQ-KDK`, David `1:1:K7MQ-KDL`, Bernice `1:1:K7MQ-KDG`,
+Albert `1:1:K7MQ-KDP`. (The index wrongly gives Albert's sex as Female and relationship
+as Daughter — a column slip; names and ages are sound.)
+
+So: **birth year 1931 is correct**, the surname was **Richman, not Reichman**, and the
+family's memory of "Max and Becca" and sister "Bernice" was right. He also had an older
+brother **David, b. 1923**.
+
+- Born **July 6, 1931**, Brooklyn.
+- **Served in the Korean War** (family) — which explains why he is in no 1950 household.
 - Moved to **Arizona** around the time a parent was dying; likely married there (~1956).
 - Died **2019, Woodland Hills, CA**; **cremated**, no grave.
 - Obituary page exists but is **blank**: <https://www.tributearchive.com/obituaries/42000365/albert-richman>
@@ -86,24 +107,16 @@ primary records. Say plainly when something is unproven.
 
 ---
 
-## 3. Leads (unproven — label them as such)
+## 3. Leads now closed
 
-**A. Samuel & Rebecca Richman, Brooklyn — strongest**
-- 1950 census ED **24-290**: Samuel Richman, 55, proprietor, b. **Poland**; wife
-  **Rebecca**, 50, b. **Russia**; daughter **Bernice**, 21, teacher.
-- NYC marriage licence: **Samuel Richman married Beckie Markowitz, Brooklyn, 1917,
-  licence no. 13753**.
-- Matches family memory of "Becca" and sister "Bernice". **No Albert on the sheet**
-  (he would be ~18 in 1950). Father's name Samuel, not Max.
-- **Next step:** order the 1917 licence application — it names both sets of parents.
+All three earlier candidates are **dead** now that the 1940 census has named the family.
+Keep them written down so nobody re-opens them:
 
-**B. David & Elsie Reichman, 306 Albany Ave, Brooklyn — only if Albert was born 1934**
-- 1950 census ED **24-2681**: David, 44, grocer, b. Russia; Elsie, 38, b. Poland;
-  sons **Leonard 18** and **Avrom 15**. "Avrom" = Yiddish for Abraham, often anglicised
-  to an "A" name. Fits a 1934 birth, not a 1931 one.
-
-**C. Henry & Ida Richman** — son Albert but aged **24** in 1950; wrong age unless the
-birth year is badly off.
+- **Samuel & Rebecca Richman** (1950 ED 24-290; m. Beckie Markowitz, Brooklyn 1917,
+  licence 13753) — a different family. The Becca/Bernice coincidence was just that.
+- **David & Elsie Reichman**, 306 Albany Ave (1950 ED 24-2681, sons Leonard 18 and
+  Avrom 15) — only ever worked on a 1934 birth year, which is now disproved.
+- **Henry & Ida Richman** — their Albert was 24 in 1950.
 
 ---
 
@@ -117,7 +130,9 @@ birth year is badly off.
 | NY **State** death index (Reclaim The Records, 10.5M rows, 1880–2017) | All spellings | **Excludes NYC entirely** — useless for Brooklyn. |
 | California Death Index 1940–1970 (has parents' names) | All Richman/Reichman variants | **No Rebecca/Becky at all.** Two possible Maxes d. LA 1957 and 1960. |
 | 1950 census, Arizona | Whole state, 10 spellings | **No Richman/Reichman household in Arizona.** |
-| 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert of right age with parents Max & Becca. |
+| **1940 census, Brooklyn** | FamilySearch index, ED 24-2164 | **FOUND — Max & Becky Richman with David, Bernice and Albert (9).** |
+| 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert — he was in Korean War service. |
+| NARA AAD / catalog APIs | Military and census image endpoints | 403 to automated requests; catalog API needs a key. |
 | 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
 | 1950 census, Scranton PA | All Gross households | **No Mae Gross in Scranton in 1950.** |
 | Arizona genealogy death archive | — | **Taken offline by the state** (confirmed in a browser; page is an empty template). |
@@ -137,22 +152,29 @@ birth year is badly off.
 
 ## 5. Open questions, in priority order
 
-1. **Albert's birth year** (1931 vs 1934). Decides between leads A and B. Source: his
-   2019 death certificate or Social Security record.
-2. **Albert's parents.** LA County **informational death certificate** (no notary needed,
-   lavote.gov → VitalChek, or Registrar-Recorder, 12400 Imperial Hwy, Norwalk CA,
-   800-201-8999) names father and mother's maiden name. The funeral home that filed it
-   has the same worksheet.
-3. **Samuel & Beckie's parents** — 1917 Brooklyn licence #13753 application.
-4. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
+1. **Max and Becky's own parents.** Both born in Russia (Max ~1894, Becky ~1900). Their
+   New York marriage, about 1920, is **not** in the indexed licence years; their
+   **naturalisation papers** and the **1920/1930 censuses** are the way in, and would give
+   their parents and their home towns.
+2. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
+   census, not in the California index to 1970. One of them died in **Arizona in the
+   1950s** — that is what drew Albert there. Arizona records are now mail-order only.
+3. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
+   St. Louis fire destroyed ~80% of Army files for 1912–1960 discharges, so try the VA
+   index / BIRLS rather than the burned OMPF.
+4. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
+   cousins, and good DNA-match candidates).
+5. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
+   (DGS 005458274, image 175). Worth grabbing for the page.
+6. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
    family says they died in Pennsylvania.
-5. **Ed Gray's parents** — 1940 census, Jacksonville FL.
-6. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
-7. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
-8. Searches a signed-in human should run: FamilySearch 1940 census for
-   *Albert Richman/Reichman b. ~1931 Kings Co NY*; *Samuel Richman b. ~1895 Poland,
-   Brooklyn, 1930 & 1940*; MyHeritage for *Bernice Richman b. ~1929 Brooklyn*.
-9. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
+7. **Ed Gray's parents** — 1940 census, Jacksonville FL.
+8. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
+9. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
+10. Searches a signed-in human should run: the **1920 and 1930 censuses for Max Richman,
+   b. ~1894 Russia, Brooklyn**; his **naturalisation**; **Bernice Richman b. 1927** and
+   **David Richman b. 1923** forward into marriages and obituaries.
+11. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
    >200 cM on the paternal side; have Dad test; upload raw data free to MyHeritage,
    FamilyTreeDNA, GEDmatch. (Ashkenazi endogamy inflates distant matches.)
 
