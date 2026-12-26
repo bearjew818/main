@@ -69,7 +69,8 @@ So: **birth year 1931 is correct**, the surname was **Richman, not Reichman**, a
 family's memory of "Max and Becca" and sister "Bernice" was right. He also had an older
 brother **David, b. 1923**.
 
-- Born **July 6, 1931**, Brooklyn.
+- Born **July 6, 1931**, Brooklyn; the family home was probably **212 East 93rd Street**,
+  East Flatbush (1945 phone book).
 - **Served in the Korean War** (family) — which explains why he is in no 1950 household.
 - Moved to **Arizona** around the time a parent was dying; likely married there (~1956).
 - Died **2019, Woodland Hills, CA**; **cremated**, no grave.
@@ -133,6 +134,9 @@ Keep them written down so nobody re-opens them:
 | California Death Index 1940–1970 (has parents' names) | All Richman/Reichman variants | **No Rebecca/Becky at all.** Two possible Maxes d. LA 1957 and 1960. |
 | 1950 census, Arizona | Whole state, 10 spellings | **No Richman/Reichman household in Arizona.** |
 | **1940 census, Brooklyn** | FamilySearch index, ED 24-2164 | **FOUND — Max & Becky Richman with David, Bernice and Albert (9).** |
+| **Brooklyn telephone directories** | Full text of 1931, 1945, 1954, 1957 (archive.org OCR) | **FOUND — "Richman Max 212 E 93 … DIckens 6-" in 1945**, the only Max Richman in the borough. Absent from 1954 and 1957. |
+| NYC marriage index, brides | Every Max Richman / Reichman groom 1912–1930, each bride resolved by certificate via `bride_lookup.php` | **No Becky or Rebecca.** Brides were Sherman, Katz, Kopcuker, Rostolsky, Rosen, Kamenetzky, Grossman, Marote/Silverman, Schreier, Sheppard, Schrier, Braunstein, Henenfeld. **Max and Becky did not marry in NYC** — most likely married in Russia and arrived together. |
+| NYC birth index (germangenealogygroup) | Richman / Reichman births | Public index stops at **1909**; David, Bernice and Albert are out of range. |
 | 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert — he was in Korean War service. |
 | NARA AAD / catalog APIs | Military and census image endpoints | 403 to automated requests; catalog API needs a key. |
 | **EDNY naturalisation index** | Every spelling of the surname, Max and Becky, 1900–1960 | **Candidate files found** — see open question 1. |
@@ -190,25 +194,30 @@ Keep them written down so nobody re-opens them:
 2. **Max and Becky's own parents.** Both born in Russia (Max ~1894, Becky ~1900). Their
    New York marriage, about 1920, is **not** in the indexed licence years; the
    **naturalisation petitions above** and the **1920/1930 censuses** are the way in.
-3. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
+3. **212 East 93rd Street, Brooklyn** — the probable family home, from the 1945 phone book
+   (East Flatbush; DIckens 6 exchange). Worth confirming against the 1940 census sheet,
+   which should show the same street for ED 24-2164 (Assembly District 18, tract 914).
+   A city directory or the 1950 census by address would show who lived there after them.
+
+4. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
    census, not in the California index to 1970. One of them died in **Arizona in the
    1950s** — that is what drew Albert there. Arizona records are now mail-order only.
-4. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
+5. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
    St. Louis fire destroyed ~80% of Army files for 1912–1960 discharges, so try the VA
    index / BIRLS rather than the burned OMPF.
-5. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
+6. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
    cousins, and good DNA-match candidates).
-6. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
+7. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
    (DGS 005458274, image 175). Worth grabbing for the page.
 6. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
    family says they died in Pennsylvania.
-7. **Ed Gray's parents** — 1940 census, Jacksonville FL.
-8. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
-9. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
-10. Searches a signed-in human should run: the **1920 and 1930 censuses for Max Richman,
+8. **Ed Gray's parents** — 1940 census, Jacksonville FL.
+9. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
+10. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
+11. Searches a signed-in human should run: the **1920 and 1930 censuses for Max Richman,
    b. ~1894 Russia, Brooklyn**; his **naturalisation**; **Bernice Richman b. 1927** and
    **David Richman b. 1923** forward into marriages and obituaries.
-11. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
+12. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
    >200 cM on the paternal side; have Dad test; upload raw data free to MyHeritage,
    FamilyTreeDNA, GEDmatch. (Ashkenazi endogamy inflates distant matches.)
 
