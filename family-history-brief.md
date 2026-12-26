@@ -32,6 +32,8 @@ primary records. Say plainly when something is unproven.
 
 **Status:** the central question — who Albert's parents were — is **answered**
 (section 2). The work now runs backwards into Russia and sideways to his siblings.
+**Section 7 lists every source that could not be reached from the sandbox**, with the
+exact search to run in each. That is where the next tool should start.
 
 ---
 
@@ -275,7 +277,65 @@ route list and timeline highlights. Default selection: `al` (Albert).
 
 ---
 
-## 7. Tone rules
+## 7. Sources this session could not reach — run these with a browser and a login
+
+Everything below is **unsearched, not exhausted**. The assistant ran in a sandboxed
+cloud container with an allowlisted network and no accounts, so these failed for
+access reasons rather than because the records are absent. Anything with a browser,
+a login, or a few dollars can finish them. Each entry says the exact search to run and
+what it would yield.
+
+### Blocked by bot protection (the site refused automated traffic)
+
+| Source | Why it failed | Run this |
+|---|---|---|
+| **FamilySearch search** | Imperva 403 on `/search/*` and `/service/*`. Individual `ark:` record pages **do** load, so hand back ark URLs and they can be read. | **1.** 1940 census: *David Richman, b. 1923, Kings Co NY*. **2.** **WWII draft registration cards**: *David Richman b. 1923 Brooklyn* — these name the **nearest relative** (expect "Max Richman") and the street address, which then unlocks the 1950 census by location. **3.** 1950 census: *Max / Becky / David Richman*, any state. **4.** *Bernice Richman b. 1927* forward into marriage and death. **5.** 1940 census: *Edward Gray b. ~1929, Duval Co FL* — finds Ed's parents. |
+| **MyHeritage** | Imperva 403 | Same names; also their newspaper collection for Arizona obituaries. |
+| **Find a Grave** | Cloudflare 403 even from a real headless browser, no challenge widget present | Surname **Richman**, then **Reichman**, state **Arizona**, no date limit. Look for **Max** and **Becky** first — spouses are usually linked to each other and children to parents. This is the most likely place a 1950s Arizona death is recorded. |
+| **Tribute Archive** (Albert's obituary, <https://www.tributearchive.com/obituaries/42000365/albert-richman>) | Cloudflare 403 | The user reports the page is blank anyway. Worth noting **which funeral home** published it — they hold the 2019 death-certificate worksheet naming both of Albert's parents. |
+| **NARA AAD** (`aad.archives.gov`) | 403 | WWII Army enlistment file (1938–1946) for **David Richman**; Korean War era records for **Albert**. |
+| **NARA Catalog API** | Needs an `x-api-key`; the public endpoints return the SPA shell | 1940 and 1950 census **page images** by enumeration district. |
+| **web.archive.org** | The environment's allowlist tool **refuses this host outright** | <https://web.archive.org/web/20120216203842/http://www.russmorganorchestra.com/russ.html> — the band's own biography, cited by Wikipedia, and the likeliest place to find **Russ Morgan's parents' names**. |
+
+### Behind a paywall or an account, never attempted
+
+- **Ancestry.com** — holds the one record that would settle Albert's parents independently:
+  the **Social Security Applications and Claims Index**, which lists an applicant's
+  father and mother by name. Also a cleaner 1950 census index and the NYC birth index.
+- **Newspapers.com / GenealogyBank / NYS Historic Newspapers** — Arizona and Brooklyn
+  obituaries for **Max, Becky, David and Bernice Richman**.
+- **Brooklyn Daily Eagle** (Brooklyn Public Library, free) — covers to 1955; birth, marriage
+  and death notices for the Richman family.
+- **NYC Municipal Archives**, <https://a860-historicalvitalrecords.nyc.gov/search> — digitised
+  certificate images.
+- **23andMe** (the user's own account) — a child of **David Richman** is a **first cousin
+  once removed**, about 400–450 cM, far above Ashkenazi background noise. Sort DNA Relatives
+  by shared DNA; examine everyone above 300 cM on the paternal side.
+
+### Must be ordered, not searched
+
+- **Albert's 2019 death certificate**, Los Angeles County. An **informational copy** needs no
+  notary and names his father and his mother's maiden name. lavote.gov → VitalChek, or the
+  Registrar-Recorder, 12400 Imperial Highway, Norwalk CA, 800-201-8999.
+- **Albert's Social Security application (form SS-5)** from SSA — names both parents.
+- **Arizona death certificates** — the state took its free genealogy archive offline
+  (confirmed in a browser; the replacement page is an empty template). Mail order through
+  ADHS Vital Records, or county recorders: `recorder.maricopa.gov` returned 403 to automated
+  requests, `www.recorder.pima.gov` untried.
+- **Max and Becky's naturalisation papers** — both born in Russia; these give the home town.
+
+### Two things the assistant declined on purpose
+
+Noted so the next tool does not read them as technical failures:
+
+1. **Spoofing a browser user-agent** to get past Find a Grave's bot block.
+2. **Clicking a human-verification control** while not being a human. (On the page in
+   question no such control existed — the only button revealed the visitor's own IP.)
+
+A person using their own browser is doing neither of those things, so these sites are
+simply open to the user.
+
+## 8. Tone rules
 
 - Never present a lead as a fact. Certainty labels are part of the content.
 - Negative results are findings and belong on the page.
