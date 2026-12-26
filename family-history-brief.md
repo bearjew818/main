@@ -139,6 +139,15 @@ Keep them written down so nobody re-opens them:
 | NYC birth index (germangenealogygroup) | Richman / Reichman births | Public index stops at **1909**; David, Bernice and Albert are out of range. |
 | 1950 census, Brooklyn | 2,202 pages; ~270 households read visually | No Albert — he was in Korean War service. |
 | NARA AAD / catalog APIs | Military and census image endpoints | 403 to automated requests; catalog API needs a key. |
+| **California Birth Index 1905–69** | Every Richman birth with a Zuckerman mother and every Gray birth with a Gross mother, 1952–1969 (archive.org item `brth-1961`) | **FIVE CHILDREN FOUND.** Susan D. Gray 5 Nov 1956 Los Angeles; Miles S. Richman 14 Apr 1959 Los Angeles; Pamela A. Gray 4 Jun 1959 San Mateo; Matthew P. Richman 7 Oct 1960 Los Angeles; Regina E. ("Gina") Gray 12 Jun 1964 San Mateo. **Proves Anita née Zuckerman and Rose née Gross by vital record.** No Marshall → not born in California, supporting Arizona. |
+| **California Death Index 1940–70** | All Richman/Reichman born 1886–1910 abroad | **Max Richman, b. 16 Apr 1893 abroad, d. Los Angeles 26 Sep 1957, mother's maiden name DENDER.** Birth date matches the 1940 census age exactly. Candidate, unproven. No Becky in range. |
+| Dender follow-up | CDI mothers named Dender; NYC deaths, births, marriages; NY State index | No Richman–Dender marriage in NYC; only unconnected Denders. Supports Max's parents marrying in Russia. |
+| **Brooklyn telephone directories** | 1931, 1945, 1954, 1957 full text | **Richman Max, 212 E 93, DIckens 6-, in 1945** — the only one in the borough; gone by 1954. |
+| NYC marriage, bride lookups | All 13 Max Richman grooms 1912–1930, each bride resolved by certificate | No Becky. **Max and Becky married abroad.** |
+| 1950 census, Los Angeles | 380 pages, 7 spellings | No Max, Becky or Albert household. |
+| 1950 census, all 50 states | "Richman Albert", "Reichman Albert", "Richman Becky" | Nothing. Where the family was in April 1950 is still unknown. |
+| Ellis Island arrivals | Richman/Reichman/Reichmann from Russia 1910–25; 42 men named Max | Cannot be narrowed without an arrival year. Near-misses: Max Richman, Kamenets, 4 Aug 1913; Becke Reichmann, Starokonstantinov, 14 Jan 1913. |
+| Chronicling America / PA newspapers | Morgan, Gross, Richman | loc.gov returns 520 to everything; panewsarchive drops the connection. |
 | **EDNY naturalisation index** | Every spelling of the surname, Max and Becky, 1900–1960 | **Candidate files found** — see open question 1. |
 | 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
 | 1950 census, Scranton PA | All Gross households | **No Mae Gross in Scranton in 1950.** |
@@ -194,30 +203,34 @@ Keep them written down so nobody re-opens them:
 2. **Max and Becky's own parents.** Both born in Russia (Max ~1894, Becky ~1900). Their
    New York marriage, about 1920, is **not** in the indexed licence years; the
    **naturalisation petitions above** and the **1920/1930 censuses** are the way in.
-3. **212 East 93rd Street, Brooklyn** — the probable family home, from the 1945 phone book
+3. **Confirm the California death of Max Richman** (16 Apr 1893 – 26 Sep 1957, Los Angeles). The
+   certificate names his parents in full and the informant, probably Albert. If confirmed it adds
+   **DENDER** as his mother's maiden name — a fourth generation.
+
+4. **212 East 93rd Street, Brooklyn** — the probable family home, from the 1945 phone book
    (East Flatbush; DIckens 6 exchange). Worth confirming against the 1940 census sheet,
    which should show the same street for ED 24-2164 (Assembly District 18, tract 914).
    A city directory or the 1950 census by address would show who lived there after them.
 
-4. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
+5. **Where and when Max and Becky died.** Not in NYC to 1948, not in the 1950 Arizona
    census, not in the California index to 1970. One of them died in **Arizona in the
    1950s** — that is what drew Albert there. Arizona records are now mail-order only.
-5. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
+6. **Albert's Korean War service.** Discharge papers give unit and dates. Note the 1973
    St. Louis fire destroyed ~80% of Army files for 1912–1960 discharges, so try the VA
    index / BIRLS rather than the burned OMPF.
-6. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
+7. **David Richman, b. 1923** — Albert's brother; may have living descendants (close
    cousins, and good DNA-match candidates).
-7. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
+8. **The 1940 census image itself** — needs a signed-in FamilySearch account to download
    (DGS 005458274, image 175). Worth grabbing for the page.
 6. **Moses Zuckerman's parents and Bessie's maiden name** — NYC marriage record ~1920s;
    family says they died in Pennsylvania.
-8. **Ed Gray's parents** — 1940 census, Jacksonville FL.
-9. **Rose's father (Mr Gross)** — Scranton, 1930 census; four daughters.
-10. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
-11. Searches a signed-in human should run: the **1920 and 1930 censuses for Max Richman,
+9. **Ed Gray's parents** — 1940 census, Jacksonville FL.
+10. **Rose's father (Mr Gross)** — surname now SOLVED by Pamela's 1959 birth record; his given name is still unknown. — Scranton, 1930 census; four daughters.
+11. **Russ Morgan's parents** — Nanticoke PA, 1910/1920 census.
+12. Searches a signed-in human should run: the **1920 and 1930 censuses for Max Richman,
    b. ~1894 Russia, Brooklyn**; his **naturalisation**; **Bernice Richman b. 1927** and
    **David Richman b. 1923** forward into marriages and obituaries.
-12. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
+13. 23andMe: search DNA Relatives surnames for Richman/Reichman; message matches
    >200 cM on the paternal side; have Dad test; upload raw data free to MyHeritage,
    FamilyTreeDNA, GEDmatch. (Ashkenazi endogamy inflates distant matches.)
 
