@@ -97,6 +97,32 @@ cannot filter by state. Download from the item's own `iaNNNNNN.us.archive.org` h
 10. **Grade every fact** — Documented, Likely, Possible, Told by family — and attach the source
     to the fact, not the person. A page that cannot show its working is worthless.
 
+## The feedback loop — how agents learn from each other
+
+This file is the shared memory. Every researcher reads it before starting and **writes back to
+it before finishing**. That is what makes the next run faster than the last.
+
+**Before you start:** read this file and `findings.md` beside it. `findings.md` holds the live
+state — what is open, what has been ruled out, which hosts are blocked today, and which PIDs
+are already fetched. Never re-run a search `findings.md` records as exhausted.
+
+**Before you finish, append to `findings.md`:**
+- every search you ran, its coverage dates, and whether it was empty — negatives are the most
+  valuable thing you can leave behind, because they stop the next agent repeating you
+- any endpoint, parameter or quirk you worked out, so it can be promoted into this file
+- any mistake you made and how you caught it — if it cost you an hour, it will cost the next
+  agent an hour too unless you write it down
+- anything you asserted that later proved wrong, and what the evidence actually supports
+
+**Promote, don't accumulate.** When a working endpoint or a reasoning rule proves itself twice,
+move it out of `findings.md` and into this file. Keep `findings.md` current state; keep this
+file durable method. A log nobody prunes is a log nobody reads.
+
+**Running several researchers at once:** give each one a separate branch of the tree, not a
+separate task on the same branch, or they will duplicate fetches and trip the rate limiter.
+Tell each its PIDs, its surnames and its question. Have each report sourced facts with grades,
+and say plainly what was blocked and why.
+
 ## Blocked, so do not waste time
 
 Find a Grave, Ancestry, MyHeritage, FamilySearch record images and `ark:` pages (401/403),
