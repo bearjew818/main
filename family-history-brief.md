@@ -354,6 +354,38 @@ POST to `/ngl/result` with `nglUP=1&cemetery=&lastNameOpt=1&lastName=X&firstName
   Golden Gate NC, section MA site 286, with **Martin Gross, CAPT USN**.
 - Albert Richman, Moses Zuckerman, Pauline Farrand, Edward Emmit Gray Jr: **none**.
 
+### Reasoning rules — learned the hard way in this research
+
+1. **A child born before the marriage is not a contradiction.** Marshall was born
+   28 December 1955 and his parents' obituary implies a 1956 wedding. That is an ordinary
+   sequence, not conflicting evidence. Never flag a pre-marital birth as an error, and never
+   let it push you to doubt a date that is otherwise well attested.
+2. **Check the source count before believing a tree.** `sources: 0` means somebody typed it.
+   Emma Bass, "Mr Driver" and Matilda Gray all have zero. Treat them as hypotheses.
+3. **A gravestone name string gets split into invented people.** "Lula Driver Hicks Barkdull"
+   became a Driver father plus a Hicks stepfather, with the daughter attached twice. When a
+   person has two surname-only spouses and a duplicated child, suspect this.
+4. **A 404 from the FamilySearch API is usually rate limiting.** Retry serially, 5 attempts,
+   3-second backoff. The `published: false` flag in a relative list is noise.
+5. **Clerks mangle given names, so search on the other party.** "Moses Zuckerman" is absent
+   from the NYC index; "Zuckerman, Modes" is there. Found only by pulling all 432 Zuckerman
+   grooms and looking up every bride. When a name search fails, invert the search.
+6. **Absence from an OCR index is weak; absence from a transcribed index is strong.** The 1950
+   census index is machine-read handwriting — not finding someone proves little. The NYC
+   marriage index is transcribed — not finding someone there is real evidence.
+7. **Trees carry geocoding errors.** "Newcastle, County Limerick, Ireland" was Newcastle,
+   Glamorgan. A place name that puts one event far outside a family's tight geography is
+   more likely mis-mapped than true.
+8. **DNA percentages are hard; subregion labels are soft.** Gwynedd for a wholly
+   south-Wales family is a reference-panel artefact. And never attribute a small percentage to
+   one named ancestor without testing the other slots at that depth — 2.3% at five generations
+   could come from any of 32 people.
+9. **Family memory is usually right about the gist and wrong about the detail.** "Doris and her
+   husband were Air Force in San Jose" → she was Army Air Forces, he was a Navy captain, and it
+   was Santa Clara. Chase the gist; expect to correct the detail.
+10. **Negative results are results.** Record what was searched and came back empty, with its
+    coverage dates, so nobody searches it twice.
+
 ## 5. Open questions, in priority order
 
 1. **Max's naturalisation file — candidates located, not yet opened.** All in the
