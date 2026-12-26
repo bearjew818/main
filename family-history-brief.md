@@ -184,15 +184,32 @@ Keep them written down so nobody re-opens them:
 
 ## 6. App specification
 
-Single static HTML page, no build step. Files: `index.html`, `census.jpg`,
-`samuel.jpg`, `reichman.jpg`.
+Single static HTML page, no build step. Files: `index.html`, `census.jpg`.
+
+**Visual reference the user approved:** <https://family-folio-83e74.heshiebee.chatgpt.site/?view=tree>
+("Family Folio"). The current build copies its language deliberately:
+
+- Warm off-white paper ground, no dark theme.
+- **Fan chart** as the primary view: concentric generation rings over a 180° semicircle,
+  the subject as a circle at the hub.
+- One muted tint per family quarter (sand, sage, blue, rose), **amber for siblings**,
+  dashed empty wedges for people not yet found.
+- Floating white pill chrome: name badge top-left, search top-right, a view switcher
+  pill bottom-centre (Tree / Artifacts / Timeline / Places / Summary) with the active
+  item a dark filled pill, and generation, zoom and fit controls bottom-right.
+- A legend across the top: Direct line / Siblings / Still unknown.
+- Clicking a wedge slides a dossier in from the right.
+
+Fonts: **Fraunces** (display) and **Karla** (body).
 
 **Sections, in order**
 1. Header: eyebrow, title, one-paragraph lead, five stat tiles (people, sourced facts,
    documents, still unknown, earliest record).
-2. **Tree** — horizontally scrolling, absolutely positioned cards over an SVG connector
-   path, generation labels down the left. Dashed brass border = person not yet found.
-   Clicking a card drives the rest of the page.
+2. **Tree** — the fan chart described above, drawn as SVG wedge paths with a
+   pan-and-zoom camera (pointer drag, wheel zoom, fit button). Ancestors are placed by
+   **ahnentafel number** (1 = you, 2n = father, 2n+1 = mother); couple-cards for unknown
+   pairs span both slots; each ancestor's slot gives up about a third of its angle to
+   that person's siblings, drawn in amber.
 3. **Person panel + map**, two columns. Panel: name, subtitle, story, then a list of
    facts, each with a certainty chip (claret = documented, brass = family memory or
    guess) and a linked source. Map: US states SVG, dashed arcs between that person's
@@ -335,7 +352,70 @@ Noted so the next tool does not read them as technical failures:
 A person using their own browser is doing neither of those things, so these sites are
 simply open to the user.
 
-## 8. Tone rules
+## 8. Research strategy
+
+Ten working rules supplied by the user, each with how it bears on this family.
+These are the method; sections 2 to 7 are the state of play.
+
+**1. Names were Americanised on arrival.** Common for Italian, Jewish and many other
+families. Reverse-engineer the original before deciding a record does not exist.
+*Here:* **Richman is almost certainly not the original.** Max was born in Russia about
+1894, so expect **Rikhman / Reichman / Rykhman / Rychman** in Cyrillic, and whatever a
+clerk wrote down. The family independently remembered "it might have been Reichman",
+which supports this. His **naturalisation file** will carry the original spelling, and
+that spelling is the key to any Russian or Polish archive.
+
+**2. The origin of a surname points at the right archive.** A name usually comes from a
+place, and that place has its own record office.
+*Here:* **Morgan** is Welsh — which fits Nanticoke and Scranton, built by Welsh miners,
+so chapel registers and Welsh-language newspapers apply. **Gross** reads German or
+Austrian-Jewish. **Zuckerman** is Yiddish ("sugar-man"). **Gray** out of New Orleans may
+be an anglicisation in its own right.
+
+**3. Do not assume German records were destroyed in the war.** Germany recorded
+everything, and much survives. Widen to newspapers, obituaries, wills and legal
+documents — **each country privileges different paperwork**, and that tells you which
+series to request.
+*Here:* for Russian-Empire ancestors the equivalents are revision lists, metrical books
+and conscription records; for the American generations, probate, naturalisation,
+and the Brooklyn Daily Eagle — all still untouched in this research.
+
+**4. Pre-unification states had their own languages.** Italy unified only in 1861, when
+roughly 2% spoke Italian; records may be in Neapolitan, Sicilian, Piedmontese and so on.
+Budget for an agent that reads the dead regional language.
+*Here:* the equivalent problem is **Yiddish, Hebrew and Russian** for anything before
+emigration, and **Welsh** for the Morgan side. Hebrew given names will not match the
+English ones: expect Avrom for Albert, Moshe for Moses, Rivka for Becky.
+
+**5. Some jurisdictions simply lock their archives.** Treat these as a hard safe, not a
+free afternoon.
+*Here:* **Arizona pulled its free death archive offline mid-research** — confirmed in a
+browser. That is why Max and Becky's deaths are still open.
+
+**6. Keep every person, tagged by confidence.** Store someone even on a single
+sixteenth-century newspaper line calling them somebody's son. Use **Probable** and
+**Possible** rather than discarding.
+*Here:* already built into the app — every fact carries Documented, Likely, Possible, or
+Told by family, and ruled-out leads are kept in writing (section 3) so they are not
+re-opened by accident.
+
+**7. Exhaust your own country's states and provinces first**, especially in the US.
+*Here:* partly done — Max, Becky and David were searched across NY, NJ, CA, AZ, FL, PA,
+NV and CT in 1950. Not yet exhausted.
+
+**8. Use cheap subagents for keyword grunt work** on documents, not an expensive
+reasoning model.
+*Here:* exactly the shape of the heavy lifting already done — 2,202 census pages
+filtered by text, then only the survivors read by eye. Worth formalising: a cheap reader
+that returns page/line hits, an expensive one that judges them.
+
+**9. Give the agent Ancestry access if you have it.** It holds the Social Security
+Applications and Claims Index, which names an applicant's **father and mother** outright.
+
+**10. You can push into medieval records, but expect the Dark Ages to thin out.**
+Record-keeping was scarce; the line usually goes quiet there.
+
+## 9. Tone rules
 
 - Never present a lead as a fact. Certainty labels are part of the content.
 - Negative results are findings and belong on the page.
