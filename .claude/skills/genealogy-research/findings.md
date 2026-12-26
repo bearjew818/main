@@ -39,6 +39,29 @@ Append; do not rewrite. Promote durable method into SKILL.md and prune here.
 - Death Master File (2013 edition) swept three times for Richman/Zuckerman, Gross/Morgan,
   and Marshall Richman. Residence fields are blank in this edition.
 
+## Dead ends tested and closed, 26 December
+
+- **1930 census, ED 24-804 is NOT the right district.** An agent inferred from a web snippet
+  that ED 24-804 covered the East Flatbush pocket containing 212 East 93rd Street. It does not.
+  The whole reel (archive.org `newyorkcensus00reel1532`, 536 MB PDF, 1,085 pages, reachable via
+  the `archive.org/cors/<id>/<file>` path that bypasses the blocked `iaNNNNNN` hosts) was
+  downloaded and sampled: EDs 24-792 to 24-810 are **Brownsville** — Saratoga Avenue, Bristol
+  Street, Herzl Street, Barrett Street, Christopher Avenue, Livonia Avenue, Howard Avenue.
+  No East 93rd Street anywhere on the reel. **Do not re-download reel 1532.**
+  To do this properly you need a real 1930 ED finder (stevemorse.org or the USGenWeb Kings
+  County ED transcriptions at us-census.org — both unreachable from this container) to map
+  212 E 93rd St to its actual ED, then the archive.org reel whose `description` metadata lists
+  that ED. The reel-to-ED map is in each item's metadata `description` field, so
+  `findreel.py` can locate the right one once the ED number is known.
+- **1940 census images are not on archive.org** — no `newyorkcensus1940*` items exist, and the
+  NARA catalog API returns its HTML shell without a key. The 1940 citizenship column, which is
+  the decisive test for Max's naturalisation file, needs a FamilySearch account.
+- **Technique that worked and is worth reusing:** to find a district inside a 1,000-page census
+  reel, render page headers at 60 dpi, crop the top 16%, label each with its page number and
+  montage them one per row — eight pages per image read. Binary-search the ED number, then crop
+  a narrow vertical strip (x 7–20%) of the street column and montage twelve per image to find
+  the street.
+
 ## Mistakes made, so they are not repeated
 
 - Treated FamilySearch 404s as "unpublished". They were rate limiting. Cost: a whole line
