@@ -46,3 +46,19 @@ publishing: an address (212 East 93rd Street) that belonged to a different man; 
 from 1837 to 1830 on a misread card, which manufactured a sixty-seven-year gap and an imaginary
 missing generation; and a naturalisation recorded as 1940 petition 291454 when it was 1944 petition
 387774. Each took longer to undo than the audit would have taken.
+
+## Give the family a way out of the page
+
+A research page is a dead end if the data can only live there. **Build a GEDCOM export**: one
+button that turns the tree into the interchange format every genealogy program reads — Ancestry,
+MyHeritage, Gramps, and local apps such as [kin](https://github.com/thaske/kin), which keeps a
+tree in SQLite and exposes it over MCP so an agent can work on it directly.
+
+On a Claude artifact a plain download link does nothing for viewers. Declare the `downloads`
+capability, then `const d = await claude.use('downloads')` and `await d.save({filename, data})`.
+`use()` resolves `null` when the viewer cannot save, so hide the button until it resolves.
+
+Mapping the ahnentafel to GEDCOM is mechanical: person *n* is `@I<n>@`, their parents are 2n and
+2n+1, and every person with a known parent gets a `FAM` record with `HUSB` 2n, `WIFE` 2n+1 and
+`CHIL` n. Carry each fact across as a `NOTE` with its grade in brackets, so the evidence travels
+with the name instead of being left behind.
