@@ -618,3 +618,26 @@ Whoever picks this up: render p975–p985 at 150 dpi, read the vertical street n
 Blake Avenue, then find house 236. The 1930 schedule gives **year of immigration**, naturalisation
 status and **age at first marriage** — which would date Max and Becky's arrival and their marriage
 and turn the failed manifest search into a targeted one.
+
+## X-chromosome inheritance as a search filter (27 December)
+
+A male's X comes entirely from his mother; a male passes his X only to daughters. So the X skips
+every father-to-son step and its ancestral path is a small subset of the tree. For a male tester:
+
+- his X ancestors are his **mother's** X ancestors only;
+- any **man** on that path contributes his X wholly from **his own mother**, so the path jumps
+  straight past his father's whole family.
+
+Worked example from this project. A 2.3% Canary Islander component, filtered in the chromosome
+painting, showed segments on chromosomes 4, 5, 19 **and the X**. Walking the X path from the tester:
+Pamela → Ed Gray (X wholly from **Pauline Farrand**; the Gray line contributes nothing) and Rose →
+Harry Gross (X wholly from **Hermina Krausz**) and Mae Morgan → Eleazer (X wholly from **Selena
+Parfitt**) and Mary Ann Slugg → Thomas Slugg (X wholly from **Mary Ann Line**) and **Mary James**.
+
+Five candidate women, four of them Welsh or Hungarian Jewish — so the fifth carries it. That moved
+the search from "one of 32 ancestors at that depth" to one named woman, and overturned an earlier
+conclusion that had pointed at a great-great-grandmother who turns out not to be on the X path at all.
+
+**Rule: before attributing any ancestry component to a person, check whether that person is even on
+the inheritance path of the chromosome carrying it.** An X segment excludes every paternal line of
+every male in the chain.
