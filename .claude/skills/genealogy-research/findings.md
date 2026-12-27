@@ -883,3 +883,28 @@ Also recorded, Rechtman deaths in Kings County of the parental generation, none 
 Frank 62 (22 Jul 1922), Bessie 56 (8 May 1915), Gitel 67 (20 Apr 1932), Rivka 65 (28 Dec 1932),
 Rubin 77 (18 Aug 1941). And Miropolsky deaths: Samuel 74 (Queens, 12 Sep 1929), Abraham 59 (Bronx,
 23 Aug 1939).
+
+## 1910 Mississippi soundex F-653 — now actually searched, end to end (27 December)
+
+The earlier claim was unverified. It has now been done properly on reel `soundex1910ms035`
+(5,959 pages). **F-652 (Franklin) runs from about page 40 to ~1150; F-653 occupies pages
+~1155–1228; F-654 begins ~1230 and F-655 (Freeman) by 1245.** Every page of the F-653 section was
+rendered and read, given names A through W.
+
+**Control:** the section holds roughly two hundred legible F-653 households — Friend, Frantz,
+Forehand, Fryant, Furnell, Farned, Fareland, Frinley, Freeman, Fintess and others — so the film and
+the method both work.
+
+**Result: there is no Farrand, Ferrand or Farrar household in the 1910 Mississippi soundex.**
+Two near-misses were run down and excluded: *Forehand, Grannie*, 72, Choctaw County (p1185), and
+*Farned, James H.*, 72, born Alabama, Chickasaw County, with wife Eliza C and sons Robert, Lonnie,
+James (p1198) — north Mississippi, not the southwest. A *Fintess, Pauline*, 49, Black, born
+Alabama, of Biloxi (p1217) is not her either.
+
+**So Pauline's family was not enumerated in Mississippi in 1910 under any F-653 spelling.**
+
+**The lead this produces.** Her Social Security file spells the surname **Meriand** — which codes
+**M-653**, not F-653. If the 1910 enumerator heard it the way the Social Security clerk did, the
+household is filed under **M-653 and has never been looked at**. That is the next reel to pull, and
+it costs nothing to check the same way. Other unsearched possibilities: the family was outside
+Mississippi in 1910, or was missed by the enumerator.
