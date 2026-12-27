@@ -151,6 +151,27 @@ appears as "St Bride's Minor"), so search both. Phillimore's *Wiltshire Parish R
 (14 volumes) is also there and prints complete registers — a surname absent from a complete printed
 register across 265 years is a disproof, not a gap.
 
+## Before you search anything: read the log
+
+`findings.md` beside this file is the project's memory. **Read it in full before planning a single
+search**, and read its "CLOSED — DO NOT REPEAT" block before every new line of enquiry, not just at
+the start of a session. It records three things, and all three save time:
+
+- **what is answered**, with the document that answered it;
+- **what has been run to exhaustion**, with the exact spellings, filters and date ranges tried, so a
+  negative is not re-earned;
+- **what is still open**, ranked, with the route that looks most likely.
+
+A search that duplicates a closed entry is wasted work even when it succeeds, because someone has
+already paid for that answer. If a closed entry looks wrong to you, **write down why, with the
+evidence, and then redo it** — that is a correction, not a repetition.
+
+**Close the loop when you stop.** Append to `findings.md`: every question you answered and the
+document that did it; every search you ran that found nothing, with enough detail that the next
+person can see it was thorough (index, surname variants, year range, filters); and what you would
+do next. A negative recorded in detail is worth nearly as much as a find, and an undocumented
+negative is worth nothing, because the next agent will simply run it again.
+
 ## Publishing: every finding lands everywhere, every time
 
 A find is not finished when you have verified it. It is finished when **every view of the work shows

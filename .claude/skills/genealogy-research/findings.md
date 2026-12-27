@@ -641,3 +641,75 @@ conclusion that had pointed at a great-great-grandmother who turns out not to be
 **Rule: before attributing any ancestry component to a person, check whether that person is even on
 the inheritance path of the chromosome carrying it.** An X segment excludes every paternal line of
 every male in the chain.
+
+
+# ============================================================
+# CLOSED — DO NOT REPEAT. Read this block before planning any search.
+# ============================================================
+
+Each entry is a question that is **answered** or a search that has been **run to exhaustion**.
+Re-running one of these wastes a session. Add to this block whenever you close something; never
+delete from it. If you think an entry is wrong, say so in writing with the evidence rather than
+quietly redoing the work.
+
+## ANSWERED 27 December
+
+**Max's birth date, birthplace and the spelling of his name — ANSWERED.**
+His **Fourth Registration draft card, 27 April 1942** was found at the National Archives, in
+*Kings County: Rango, Philip – Reibstein, Henry (2 of 3)*, naId **500868879**, image
+`ny-2370485-4619.tif`. It reads: **MAX RECHTMAN, 236 Blake Ave, Bklyn, Kings NY; age 49; born
+October 1893; birthplace Turo, Russia**; line 7 *person who will always know your address* —
+**Rebecca Rechtman (wife), 236 Blake Ave**; employer **Sam Wolpert, 270 West 39th Street, New York
+City**. "Turo" is almost certainly **Turov** in Polesia. He was still writing **Rechtman** in 1942.
+
+**The three Max Richmans of Kings County — ALL RULED OUT.** In *Kings County: Richards – Rocca*
+(naId 500878466): image 0434 Max Richman, 296 S. 4th St, age 58; image 0444 Max Richman, 212 East
+93rd St, age 54, **born 10 May 1887 Russia**, phone DI6-7449 (this is the 212 East 93rd Street man
+an earlier audit had already rejected — now proved a different person); image 0448 Max Richman,
+597 East 9x St, age 47, **born 20 Feb 1895 in Lutsk**, wife **Jennie**, employed at the **Times
+Theatre**, 42nd & 8th. None is Albert's grandfather. Do not re-examine these.
+
+**Becky's maiden name — ANSWERED.** **Marapolsky**. Max Rechtman married **Beckie Marapolsky**,
+Kings County, **9 December 1922, certificate 15818** (German Genealogy Group groom index, bride
+looked up by certificate). Twenty-one Max *Richman* grooms had been traced to their brides with no
+match; the surname was the obstacle, not the index.
+
+## RUN TO EXHAUSTION — negative results, do not repeat
+
+**Passenger manifests for Becky.** The statueofliberty.org arrival index holds exactly **one
+Marapolsky** (Burach, 1889). Under Miropolsky / Maropolsky / Mirapolsky / Marapolski / Margolsky,
+filtered to **female, born 1895–1905, arriving 1905–1922**, there are fifteen women — Golda, Lea,
+Bassie, Chartel, Chastel, Muie, Gisi, Perl, Leie, Chaie — and **no Riwe, Rivka, Rebecca or Becky**.
+Her arrival is not in that index under any of those spellings. The index *does* support reading the
+name as **Miropolsky**, "from Miropol" in Zhytomyr; those families give Zvenyhorodka, Odessa and
+Stawody as home, matching the West Central Ukrainian DNA.
+
+**The 1930 census hunt for 236 Blake Avenue — ABANDONED, and here is why.** 1940 ED 24-2164
+descends from 1930 ED 24-787, which is Chester Street; a margin note redirects to ED 24-788 "page
+220, sheet 10A". ED 24-788 was then read on reel `newyorkcensus00reel1531`: pages 968–988 are
+**Dumont Avenue and Rockaway Avenue**, not Blake. More to the point, **the 1940 census says the
+family had been at 236 Blake since 1935, not since 1930** — so there is no reason to think they
+were there in April 1930 at all. Do not spend another session on this reel.
+
+**California death index for Rechtman and Marapolsky, 1940–70.** Nothing. One RACHTMAN (Joseph,
+b. 1887 USSR, d. 1964 Los Angeles), unrelated.
+
+**1910 Mississippi soundex F-653.** Contains no Farrand household.
+
+**Facebook.** A family photo link was supplied; facebook.com serves a login wall to any
+unauthenticated client. The host is now allowed by the environment and it still cannot be fetched.
+Ask the user to download and attach the image instead.
+
+## STILL OPEN, ranked
+
+1. **Pauline Beverly Farrand's parents** — the X-chromosome argument makes her the carrier of the
+   Canary Islander ancestry, so she is the most valuable blank in the tree. 1920 Mississippi
+   soundex F653 on archive.org is the live route.
+2. **The elder Max Rechtman**, born Turev 25 July 1879, 60 East 95th Street, Brooklyn — card
+   `ny-2370485-4617.tif`, two before Albert's grandfather's. Same rare name, same town. If kin, his
+   file names the Rechtman parents.
+3. **Marriage certificate 15818, Kings County 1922** — a 1922 New York licence names **both sets of
+   parents**. Municipal Archives. This single page would give Albert four great-grandparents.
+4. **Becky's naturalisation petition**, EDNY volume 1051 number 291454, 1940 — states ship and
+   exact arrival date, which would end the manifest search.
+5. **Turov, Polesia** — now that a town is known, look for Rechtman records there.
