@@ -1225,3 +1225,84 @@ negative, not a failed search.
 again (559660 against Zuckerman's 459660)** — or the boy was entered under a Yiddish or English
 given name rather than Moses, or the family was missed. **Next: the same block under C-265 and
 S-265, and the 1905 New York State census, which is closer to his birth than 1910.**
+
+## Moses Zuckerman b. 1 June 1896 — the 1920 soundex Z-265 run (27 December, later)
+
+Brief: he was 23 and unmarried in January 1920, so he is a **son on his father's card**, not a head.
+Reel `soundex1920ny881` (`volume`: *New York M1578 Reel 881. Z-230 Adam – Z-300 William*).
+
+### METHOD — single page images off a soundex reel, no 367 MB download
+`https://archive.org/download/<id>/page/n<N>_w1700.jpg` serves **frame N+1** (0-based in the URL,
+1-based in the viewer) as a ~2445x3046 greyscale JPEG, ~900 KB, straight from `archive.org` with
+no `iaNNNNNN` redirect and no login. This replaces the whole-PDF download in the method note above
+and is enormously faster: 250 frames instead of 367 MB.
+- **A frame is not a card.** This reel was filmed ~3 cards per frame, partly overlapping, so a
+  250-frame block is ~700 cards.
+- Working crop: x ∈ [0.17, 0.64], full height, scaled to 430 px wide, montaged **6 across × 2 down
+  = 12 frames per image**. That shows code, surname, given name, age, birthplace, and the whole
+  OTHER MEMBERS OF FAMILY table (name / relationship / age), and is legible. More than 12 per
+  montage falls below the vision downscale limit and becomes unreadable.
+- Scripts: `/tmp/claude-0/s/546360136021/scratchpad/bin/zscan.py` (contiguous range) and
+  `bin/zlist.py` (arbitrary page list). Both cache frames in `scratchpad/zk/cache/`.
+
+### Block boundaries established
+- Z-264 (Zuccarelli / Zaccarello / Zigarelli, Italian) runs to **p1706**.
+- **Z-265 begins p1708-1710** (first given names: "(N.R.)", then Aaron) and **ends ~p1955**
+  (last given names Samuel, Yetta, Zalek); **Z-300 (Zito) has begun by p1960.**
+- Filing is by the **head's given name**, alphabetically; surname ignored. Z-265 interfiles
+  Zuckerman, Zuckermann, Zukerman, Zuckersman, Zuckerhandel, Zagarino, Zogorin, Zuberman.
+
+### CANDIDATE — found at frame 1719, first card
+
+**ZUCKERMAN, ABRAHAM — head of family. NEW YORK, VOL 206, E.D. 16, SHEET 20, LINE 74.**
+W, age **54**, born **Russia**; citizenship column reads **"1894 Pa 1911"** (arrived 1894, papers
+1911). County **New York**; city **N.Y. (Manhattan)**; street **Madison**, house no. **254**.
+
+OTHER MEMBERS OF FAMILY:
+| Name | Rel. | Age | Birthplace |
+|---|---|---|---|
+| Zuckerman, Sarah | W | 50 | Russia (citizenship NR) |
+| — Moses | **S** | **23** | **New York** |
+| — Jacob | S | 19 | New York |
+| — Hanna | D | 14 | New York |
+| — Meyer | S | 7 | New York |
+
+**Why the age is an exact fit.** 1920 census day was **1 January 1920**. A man born **1 June 1896**
+is 23 years 7 months on that day and is recorded as **23**. The card says 23. Born New York. Living
+with his parents, unmarried, twenty-one months before the October 1921 Brooklyn marriage.
+
+**NOT YET A MATCH — audit pending.** This is name + age + birthplace. Moses/Moshe is among the
+commonest Ashkenazi given names and Z-265 holds several hundred households. The audit is to read
+the whole Z-265 run and count how many other Zuckerman households hold a son Moses aged 22-24 born
+New York. Recorded here before that scan so the work is not lost.
+
+## The 1950 census: a working method, and 236 Blake Avenue not yet found (27 December)
+
+**The name index is not usable for this family.** `https://1950census.archives.gov/api/search/?state=NY&county=Kings&name=Richman&page=N`
+returns 332 sheets for Richman and 141 for Rechtman; the OCR is poor and the crowd-sourced
+`transcribe` field is sparse. **No sheet anywhere holds a Max with a Rebecca/Becky, or an Albert
+Richman.** Control passes — the index plainly finds Richmans — so this is a real negative about the
+*index*, not about the family.
+
+**A method that does work, worth keeping.** The same endpoint with no `name` returns **enumeration
+district descriptions** with their boundary streets — 3,811 for Kings County at `size=200` a page.
+Filter those for a street name to get the candidate districts. Then:
+
+1. Find any sheet in a nearby district through a common-surname search; its `image` field gives a
+   path like `1950census/43290879-New_York/43290879-New_York-042346/...-0021.jpg`.
+2. **Districts occupy consecutive folders.** Fetch sheet 0003 of the neighbouring folders and read
+   the printed district number from the header — crop `pct:0,3,34,12` through the IIIF endpoint:
+   `https://1950census.archives.gov/iiif/2/<url-encoded path>/pct:L,T,W,H/1400,/0/default.jpg`.
+   This mapped **042347 = ED 24-3664, 042348 = 3665, 042349 = 3666, 042350 = 3667.**
+3. To read a district by eye, crop the address column with `pct:4,12,16,78/420,` and montage.
+
+**Result so far.** Twelve districts touch Blake Avenue at the Brownsville end. **ED 24-3664 and
+ED 24-3667 were both read and their Blake Avenue frontage is in the 400s**, as is 24-3667's
+(sheet 25 shows Blake Ave 412–416 and 465–467). So **236 Blake Avenue lies further west**, towards
+Rockaway Avenue — and of the sixty-nine districts whose description mentions Blake, only two also
+mention Rockaway, Chester, Christopher or Watkins. The western stretch is therefore inside blocks
+whose descriptions do not name Blake at all, and finding it means reading the address columns of
+the Assembly District 23 districts around Tract 902 and 898 until the 200s appear.
+
+**Worth doing:** the 1950 sheet would show the household eleven years after 1940 — whether Albert,
+then 19, was still at home, who else was living there, and Max's occupation at 56.
