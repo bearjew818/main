@@ -151,6 +151,39 @@ appears as "St Bride's Minor"), so search both. Phillimore's *Wiltshire Parish R
 (14 volumes) is also there and prints complete registers — a surname absent from a complete printed
 register across 265 years is a disproof, not a gap.
 
+## Publishing: every finding lands everywhere, every time
+
+A find is not finished when you have verified it. It is finished when **every view of the work shows
+it**. Research that lives only in a chat reply is lost; research that lives in one tab is misleading,
+because a reader looking at another tab sees the old answer still standing.
+
+**After each confirmed finding — and after each retraction — update all of these before moving on:**
+
+1. **The person's own record**: the narrative, and the facts list with its grade and source.
+2. **Every other person the finding touches.** A maiden name changes the husband's record and the
+   children's. A corrected address changes everyone in the household. A disproved link changes the
+   ancestor *and* the descendant.
+3. **The chart or tree view.** Check it actually renders differently. A chart that shows only a given
+   name and a surname will look identical after a discovery about someone's origins — if the finding
+   belongs on the chart, put it in the displayed name or the subtitle, or it is invisible.
+4. **The timeline**, if the finding has a date. Correct dates that are now known to be wrong rather
+   than leaving both.
+5. **The map or places view**, if it has a place.
+6. **The documents or artifacts view**, if a record image or index entry carries the finding — and
+   show the reasoning, not just the conclusion.
+7. **The open-questions list.** Remove what is answered; promote what the finding makes reachable.
+   A stale open-questions list is the fastest way to waste the next session.
+8. **The research log**, including the negatives and the method that worked.
+9. **The findings file beside this skill**, so the next researcher starts ahead of you.
+
+**Retractions get the same treatment as discoveries, and are more urgent.** When something published
+turns out to be wrong, correct every place it appears in the same pass. Leave the mistake visible
+where it is instructive — a wrong conclusion with the evidence that overturned it teaches more than
+a silent deletion — but never leave it standing as though it were still true.
+
+**Check your own output.** Render the page, read the labels, confirm the count changed. Do not
+report a view as updated without looking at it.
+
 ## Reasoning rules
 
 1. **A child born before the marriage is not a contradiction.** Ordinary sequence. Never treat
