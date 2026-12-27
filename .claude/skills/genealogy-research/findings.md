@@ -602,3 +602,19 @@ and the St Bride's parishes are indexed under "BRIDE'S (ST.)", not under Llansan
   crematorium ... known to contain Jewish burials or cremations") and a directory saying the site
   "began as the Philadelphia Crematorium" — I could not open either page, both hosts blocked.
   Grade the crematorium **Likely**, the non-sectarian status **Documented**.
+
+## 1930 census for 236 Blake Avenue — located, not yet read (27 December)
+
+The 1940 ED description gives 1940 ED 24-2164's predecessor as 1930 ED **24-787**. That is on
+archive.org reel `newyorkcensus00reel1531` (EDs 24-773 to 24-789), pages ~918–965 of the 1,090-page
+PDF. **But ED 24-787 does not hold Blake Avenue.** Its sheets are Chester Street, and a margin note
+on the Chester Street sheet redirects: *"Block E, Kings, in ED 24-788 on page 220, sheet 10A"*.
+
+So **236 Blake Avenue is in 1930 ED 24-788, sheet 10A, page 220**. On that reel, ED 24-788 starts
+about page 967 (sheet 6B at p970, sheet 16B at p990), so sheet 10A should sit near **p977–p980**.
+Pages 977–980 are Brownsville house numbers in the 220s–250s but the street was not confirmed.
+
+Whoever picks this up: render p975–p985 at 150 dpi, read the vertical street name in column 1, find
+Blake Avenue, then find house 236. The 1930 schedule gives **year of immigration**, naturalisation
+status and **age at first marriage** — which would date Max and Becky's arrival and their marriage
+and turn the failed manifest search into a targeted one.
