@@ -908,3 +908,34 @@ Alabama, of Biloxi (p1217) is not her either.
 household is filed under **M-653 and has never been looked at**. That is the next reel to pull, and
 it costs nothing to check the same way. Other unsearched possibilities: the family was outside
 Mississippi in 1910, or was missed by the enumerator.
+
+## Turov resolved, and the archive route for it (27 December)
+
+**Turo (Max's 1942 card) and Turev (the elder Max's) are both Turov** — Belarusian *Turaw* —
+**52.07°N, 27.74°E**, now in Zhytkavichy District, Gomel Region, Belarus; population about 2,700
+today. **Before 1918 it was in Mozyr uyezd, Minsk Governorate**, in the Polesian marshes of the
+Pale of Settlement.
+
+**This closes a loop with the DNA.** 23andMe splits this family's Ashkenazi half into
+**Belarusian** and **West Central Ukrainian**. The two surnames point at exactly those two places:
+**Rechtman → Turov, Minsk Governorate (Belarus)**, and **Miropolsky → Miropol, Volhynia (Ukraine)**.
+A draft card and a chromosome agreeing independently.
+
+**Where Turov's records live** (from the Russian/Belarusian skill in
+ItIsCuthNotCup/genealogy-agent-skills):
+
+- **NIAB**, the National Historical Archive of Belarus in Minsk, holds Minsk Governorate
+  *revizskie skazki* (revision lists), and Jewish crown-rabbi metrical books (1835–1918).
+- **Russian Revision Lists, 1795–1858** — ten of them; and the **1897 First All-Russian Census**,
+  whose survival is strongest precisely in the Litvak Lithuania/Belarus corridor, even though most
+  of the 1897 returns were destroyed nationally.
+- **LitvakSIG** indexes Minsk, Vitebsk and Mogilev revision, tax and voter lists — 2.8 million
+  records; registration needed.
+- **Routes to Roots Foundation** gives the fond/opis/delo references to cite when writing to NIAB.
+- **Radzima.net** for parish indexes.
+
+Caution from the same skill, worth remembering before reading any Turov record: **every ancestor
+had three or four names** — a Hebrew *shem hakodesh*, a Yiddish *kinnui*, a Russian official form,
+and later an American one. A man circumcised Zvi is Hirsch at home, Grigory in a revision list and
+Harry in Brooklyn. Also, Russian records before 1918 use the old orthography (ѣ, і, ъ, ѳ) and
+Julian dates: Belarus jumped 31 January → 14 February 1918.
