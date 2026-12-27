@@ -276,6 +276,13 @@ husband and may not appear under her own name at all.
   once, so the others don't walk into it. Do not switch identity, address or user-agent to get back
   in: a site saying no is asking for a different route — its own bulk download, an API, or a person.
 
+## The standing rule: audit, then publish, every time
+
+**Every new fact is audited for accuracy and then written into the artifact — all of it, every
+view — before moving on.** Not at the end of the session, not when asked: as part of finding it.
+The full protocol, including what the audit consists of and what it costs when skipped, is in
+[publishing-protocol.md](publishing-protocol.md). Read it before publishing anything.
+
 ## Before you search anything: read the log
 
 `findings.md` beside this file is the project's memory. **Read it in full before planning a single
