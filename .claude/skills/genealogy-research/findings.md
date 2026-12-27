@@ -1306,3 +1306,161 @@ the Assembly District 23 districts around Tract 902 and 898 until the 200s appea
 
 **Worth doing:** the 1950 sheet would show the household eleven years after 1940 — whether Albert,
 then 19, was still at home, who else was living there, and Max's occupation at 56.
+
+---
+
+## Pauline Farrand, part 2 — 1910 M-653 read; Louisiana opened; a much faster reel method
+
+### METHOD — STOP DOWNLOADING WHOLE REELS. Single pages work.
+
+```
+https://archive.org/download/<identifier>/page/n<N>_w1700.jpg
+```
+**N is 0-based**, so PDF page P = `n(P-1)`. Returns a ~2149x1175 greyscale JPEG of one card,
+~160 KB, in about a second, and **follows the redirect to an allowed host** — unlike
+`/download/<id>/<file>` and unlike the `_jp2.zip` member path, both of which 302 to a refused
+`iaNNNNNN` node. This was found by the Rapides agent on the 1870 population reels; **it works on
+the census soundex reels too.** It replaces the 100-242 MB whole-reel download entirely: locating
+and reading a whole soundex code block costs about 150 page fetches, ~2 minutes, instead of a
+40-minute download. Script: `/tmp/claude-0/s/546360136021/scratchpad/bin/iascan.py`
+(`<itemid> <out.png> <cols> <l,t,r,b> <firstPage> <lastPage>`, 1-based pages).
+
+**Two traps worth writing down:**
+- **The agent proxy strips `Range:` headers.** `curl -C -` silently resumes nothing — it returns
+  HTTP 200 with 0 bytes and exit code 0, which looks like "already complete". An explicit
+  `curl -r <n>-` is also ignored and re-sends the file from byte 0. So a truncated reel download
+  **cannot be resumed**; you must refetch the whole thing, or use the page endpoint above.
+- **A reel download can stop early and still exit 0.** `soundex1910ms075.pdf` stopped at
+  212,842,385 of 241,636,116 bytes with exit 0 and no error. The tell is `pdfinfo` →
+  *"Couldn't find trailer dictionary"*. **Always compare the byte count against the metadata
+  `size` before trusting a reel**, and note that the metadata `size` can itself be checked against
+  a `curl -sI` Content-Length.
+- Card layout differs between censuses: **1920** cards are `F 653 / Surname, Given / COLOR AGE
+  BIRTHPLACE / COUNTY CITY / OTHER MEMBERS OF FAMILY`; **1910** cards are the same but headed
+  `NAME OF INDIVIDUAL` or `HEAD OF FAMILY`, and the individual cards carry a **printed tick-list
+  of relationships** (son, daughter, roomer, servant...) instead of a written one. 1910 cards sit
+  at varying heights on the frame — use a generous vertical crop, `(0.10, 0.055, 0.78, 0.345)`,
+  or you will clip the name line.
+- **`iascan.py` fills the grid ACROSS rows, not down columns.** Page order in a 3-column sheet is
+  row1 = p, p+1, p+2. I misread a sheet as three sequential columns before noticing.
+
+### 1910 MISSISSIPPI SOUNDEX M-653 — READ END TO END. NEGATIVE. (Documented)
+
+Reel **`soundex1910ms075`** (`volume` = "MISSISSIPPI - T1269 - M-625 N.--N- 160"), 5,867 images.
+Block location: M-650 runs to page 4819; **M-651/M-652/M-653 are interfiled as one run by given
+name, pages 4821 (Ada) to 4870 (Willie)**; M-655/656/660 begin a fresh A-Z run at 4872; N-000
+begins ~4990. **Every page from 4785 to 4900 was fetched and read.**
+
+**All fourteen M-653 cards in the state, with colour and county:**
+Morant Beatie (Mu 29, Noxubee) · Morant Claude (B 8, Carroll) · Morand Cleaveland (B 22, Noxubee) ·
+Morant D.R. (B 44, b. Alabama, Washington) · Merumthes Ed (B 78, DeSoto) · Morant Edward (Mu 6,
+Bolivar) · Moranda Eliza (B 42, Coahoma) · Morant John J (Mu 38, b. Alabama, Warren) · Marinda
+Jones (B 68, b. N.C., Washington) · Marant Lula (Mu 14, Washington) · Morant Monroe (B 15, Carroll)
+· **Marrando Tony (W 31, b. Italy, Harrison)** · **Maranta Tony (W 48, b. Italy, Sharkey)** ·
+**Marnet Willie (W 21, Itawamba)**.
+
+- **Twelve of the fourteen are Black or Mulatto.** Pauline was enumerated White in 1930. Excluded.
+- The two white households are **Italian immigrants** — and Maranta Tony of Sharkey is plainly the
+  same man as 1920's Meranto Tony of Sharkey, Anguilla, which is an independent cross-check that
+  the two reels are indexing the same population correctly.
+- **Marnet Willie, the only white non-Italian M-653 person in Mississippi, is a lone ROOMER** —
+  full card read: "ENUMERATED WITH Stephens, Hubert", relationship box ticked **ROOMER**, no family
+  at all. He cannot be anyone's father here.
+- **Not one M-653 household is in Amite, Pike, Wilkinson or Lincoln County.**
+- **No card for anyone named Pauline**: the run reads Ollie (4858) → Orria (4859) → Phebe (4860).
+- **CONTROL PASSES.** The same sweep read ~110 legible M-650/651/652/653 cards across 25+ counties
+  — Coahoma, Quitman, Harrison, DeSoto, Hancock, Marshall, Bolivar, Clarke, Lowndes, Tishomingo,
+  Attala, Copiah, Lee, Jasper, Simpson, Chickasaw, Jones, Calhoun, Rankin, Webster, Benton,
+  Lafayette, Warren, Adams, Sharkey, Noxubee, Carroll, Washington, Itawamba. The film is legible
+  and the method finds households in quantity, so **this is a real negative, not a failed search.**
+
+**Grade: Documented.** The 1910 "Meriand = M-653" hypothesis is dead, and so is its 1920 twin.
+
+### 1920 LOUISIANA F-653 — partially searched. (Likely negative, not proven)
+
+Reel **`soundex1920la044`** ("Louisiana M1564 Reel 44. F- 652 N. - G- 163 Willie"), 101,500,215
+bytes, downloaded whole and verified. **F-652 ends at page 640; F-653/F-655 are interfiled as one
+given-name run from about page 700 to about page 2450; F-656 begins at 2500.**
+
+- **No card for anyone named Pauline.** The run reads Parker (2150) → Patron (2152) → Paul
+  (2154-2156) → **Pearl (2157)** → Pedro (2158). Pauline sorts between Paul and Pearl and is
+  absent. So she was not living in Louisiana in 1920 under an F-653/655 surname in a household
+  headed by someone of a *different* surname. **Grade: Documented** for that specific claim.
+- **Louisiana does hold real Ferrand households** — Ferrand A—, Ferrand Alc—, Ferrand Beth—,
+  Ferrand Charles, Ferrand Chris—, Ferrand Dav—, plus many Fournet and Ferrentellis, all F-653.
+  **Recorded exclusion, grade Likely:** these are **French-Creole Louisiana families** — the
+  surname cluster sits with Fournet, Ferrentellis and the Acadian-parish Ferrands, and their
+  members are Louisiana-born. **Pauline's 1930 entry says she and BOTH her parents were born in
+  Mississippi**, which is a poor fit for any of them. The single Louisiana link in the whole case
+  is her son's birth at New Orleans in July 1929, and that has an innocent explanation: McComb is
+  100 miles from New Orleans on the Illinois Central main line and her husband was a **railroad
+  brakeman**, so a New Orleans hospital birth needs no Louisiana family behind it.
+- **NOT DONE, and this is the honest gap:** the per-household sweep of those ~1,750 cards for a
+  daughter aged 10-11 named Pauline. If anyone wants to close it, the bounds are pages **700-2450**
+  of `soundex1920la044`, and with the page endpoint above it is about 1,750 fetches — perhaps
+  40 minutes and 18 image reads at 100 cards per sheet.
+
+### Where this leaves the question
+
+**Four independent soundex sections have now been read to exhaustion and Pauline is in none of
+them:** 1910 MS F-653 (the coordinator), 1920 MS F-653, 1920 MS M-653, 1910 MS M-653 (this run).
+Two of those four also prove she holds **no individual card** under the code, which rules her out
+whoever she was living with.
+
+**The inference, graded Likely:** "Farrand" is not the name under which this family was enumerated
+in Mississippi, and "Meriand" is not her maiden name either. The most economical reading of
+"Meriand" is that it is **a later married surname** — a Social Security record carries the name
+last used, she left Edward Gray, took the boy to Jacksonville and disappears from this tree, so a
+second marriage is exactly what the record would capture. If that is right, **every soundex search
+on M-653 for her parents was misdirected by construction**, which is consistent with all four
+sections coming back empty.
+
+**What would actually settle it, in order of cost:**
+1. **Philadelphia marriage licence application no. 875943** — her son Edward E. Gray × Roslyn
+   Gross, c.1949-50. The index image is read and the number is certain (see part 1). A
+   Philadelphia licence application names the groom's father and **his mother's maiden name**, so
+   this one page gives Pauline's surname as her son stated it, and that is the hinge the whole
+   search needs. Index only on the free route; the application needs Philadelphia City Hall or a
+   logged-in FamilySearch.
+2. **Pike County, Mississippi marriage records, 1927-29** — the Gray/Pauline licence. Names the
+   bride, her age and usually her parents or a consenting father. Not online on any free host.
+3. **Orleans Parish Marriage Index** via `coraweb.sos.la.gov` (public for pre-1976 marriages;
+   `www.sos.la.gov` is reachable, the search iframe's host is not).
+4. Only then more soundex: Louisiana F-653 per-household (bounds above), and **1920 MS F-650**
+   (`Farran`/`Ferran` without the final d, reel 36) and **F-660** (`Farrar`, reel 37, already in
+   hand) — both cheap now that whole-reel downloads are unnecessary.
+
+### 1920 MISSISSIPPI F-660 / F-662 (Farrar) — opened, Pauline-card test done, household sweep NOT done
+
+Same reel as F-653, **`soundex1920ms037`**, already on disk. **F-656 (Farmer/Furner) ends about
+page 2165; F-660 and F-662 are interfiled as one given-name run from about page 2168 (Aaron) to
+about page 2480; G-000 begins at 2500.** Surnames in it: **Farrar** (numerous), Frierson, Fryer,
+Friar, Frazar, Friere, Ferrar, Forwath.
+
+- **No card for anyone named Pauline.** The run reads Norman (2387-2388) → **Pallie (2389)** →
+  **Pattie (2390)** → **Peter (2391-2395)** → Porter (2396). Pauline sorts between Pattie and
+  Peter and is absent. **Grade: Documented**, for the claim that she was not living in Mississippi
+  in 1920 under an F-660/662 surname in a household headed by someone of a different surname.
+- **NOT DONE:** the per-household sweep. **Farrar is a real and common southwest-Mississippi
+  surname and this is the most promising unexamined block** — "Farrand" as a family memory of
+  "Farrar" is an easy corruption, and unlike the Louisiana Ferrands a Farrar family fits "both
+  parents born Mississippi" perfectly. Roughly 100 of the ~310 cards are Farrar. The counties seen
+  in the first 40 cards are DeSoto, Coahoma, Lafayette, Hancock, Bolivar, Harrison, Pearl River and
+  Holmes — none yet in Amite, Pike, Wilkinson or Lincoln, but that is only the A-C given names.
+- **How to finish it cheaply:** page-fetch 2168-2480 with the `/page/n<N>_w1700.jpg` endpoint,
+  crop `(0.13, 0.07, 0.68, 0.40)` so the printed COUNTY line is included, 2 columns × 20 rows;
+  read only the cards whose county is Amite, Pike, Wilkinson, Lincoln, Walthall, Franklin or
+  Marion, then open those in full and look for a daughter aged 10-11. About 8 sheets plus a
+  handful of full cards.
+
+### Summary of the state of this question after two runs
+
+| Section | Result | Grade |
+|---|---|---|
+| 1910 MS F-653 (coordinator) | no Farrand/Ferrand/Farrar household | Documented |
+| 1920 MS F-653 (pages 684-787, all read) | no Farrand household; **no Pauline card** | Documented |
+| 1920 MS M-653 (pages 5155-5356, all M-653 read) | Morant/Meranto only; **no Pauline card** | Documented |
+| 1910 MS M-653 (pages 4821-4870, all read) | 14 cards, 12 Black, 2 Italian, 1 lone roomer | Documented |
+| 1920 LA F-653/655 (pages 700-2450) | **no Pauline card**; Ferrands are French-Creole | Documented / Likely |
+| 1920 MS F-660/662 (pages 2168-2480) | **no Pauline card**; household sweep outstanding | Documented / open |
+| Francis C. Farrand of Wilkinson as her grandfather | **DISPROVED** — 8 children born, 2 living 1900, both daughters; he d. 1905; b. Louisiana | Documented |

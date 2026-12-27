@@ -391,3 +391,23 @@ and say plainly what was blocked and why.
 Find a Grave, Ancestry, MyHeritage, FamilySearch record images and `ark:` pages (401/403),
 `api.familysearch.org`, NARA AAD, Arizona genealogy and the Maricopa and Pima county recorders
 (Cloudflare), `us-census.org`, rootsweb, usgwarchives, archive.org lending books.
+
+## Fetching images without breaking the source
+
+Every archive here serves page images, and the failure modes repeat. These cost real time tonight.
+
+- **Throttle.** The 1950 census IIIF server returned empty files and HTTP 502 for six parallel
+  requests, silently: `convert` then fails with "insufficient image data". **Two or three at a
+  time, with a pause between batches**, and retry an empty file once before believing it.
+- **Check the bytes, not the status.** A 200 with a tiny body is a failed fetch. Verify the file
+  opens before drawing any conclusion from its absence.
+- **archive.org scatters files across `iaNNNNNN` hosts.** `https://archive.org/metadata/<id>`
+  gives the item's `d1` and `d2` hosts; collect several items' hosts and allow them in one call
+  rather than one at a time. `https://archive.org/cors/<id>/<file>` serves from the allowed host
+  where `/download/` would redirect to a blocked node.
+- **Fetch single pages, not whole reels.** `https://archive.org/download/<id>/page/n<N>_w<WIDTH>.jpg`
+  gives one page of a book or film without pulling a 250 MB PDF. This turned a half-hour download
+  into a two-second request, repeatedly.
+- **Crop before you look.** Render at a useful width, crop to the column that matters — a card's
+  header, a schedule's address column — and montage six to eighteen at a time. Reading a full page
+  when a 16% strip carries the answer wastes the budget that finding the next record needs.
