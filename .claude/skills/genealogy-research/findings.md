@@ -713,3 +713,24 @@ Ask the user to download and attach the image instead.
 4. **Becky's naturalisation petition**, EDNY volume 1051 number 291454, 1940 — states ship and
    exact arrival date, which would end the manifest search.
 5. **Turov, Polesia** — now that a town is known, look for Rechtman records there.
+
+
+## Turov / Turow — the Rechtman home town (27 December)
+
+Max Rechtman's 1942 draft card gives his birthplace as **Turo**, and the elder Max Rechtman's gives
+**Turev**. Both are **Turow / Turov**, in Polesia.
+
+Searching the statueofliberty.org arrival index for surname Rechtman/Rechtmann with
+`residence_place=Turow` returns exactly two people: **Sora Rechtman, arrived 17 December 1910** and
+**Sruel Rechtmann, arrived 8 February 1911** (Sruel = Israel, Sora = Sarah). Two Rechtmans leaving
+one small town fourteen months apart are very likely one family. Neither is identified yet.
+
+**A warning about that index.** Adding `birth_year_from`/`birth_year_to` to a search that also uses
+`residence_place` returns **zero results for every window**, including windows that must contain the
+two people the unfiltered search returns. **The filters do not combine.** Any negative obtained with
+both filters set is worthless. Always run the control.
+
+Also searched and found nothing: male Rechtman/Rechtmann/Rachtman arrivals born 1875–1884 — 31
+people, none named Max, Mordche or Motel, none from Turow. And the New York marriage index holds no
+Max Rechtman marrying a Fanny, in any year from 1888 to 1937, in Kings or Manhattan — so the elder
+Max, whose 1942 next-of-kin is "Fanny", married before emigrating or outside New York.

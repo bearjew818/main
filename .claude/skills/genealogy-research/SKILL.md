@@ -151,6 +151,53 @@ appears as "St Bride's Minor"), so search both. Phillimore's *Wiltshire Parish R
 (14 volumes) is also there and prints complete registers — a surname absent from a complete printed
 register across 265 years is a disproof, not a gap.
 
+## Proving a negative, and three rules borrowed from paper-trail
+
+These come from the **paper-trail** skill by nachoiacovino
+(https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), which is worth reading in
+full. They fix failures this project has actually committed.
+
+**A "not found" needs a control.** Before recording that someone is absent from a source, search
+that same source for something you *know* is in it. If the control also fails, the source is not
+searchable the way you are searching it and **you have learned nothing** — you have not proved
+absence, you have only proved your query doesn't work. This catches silent filter bugs: in this
+project, a passenger-index search by surname *and* birth-year *and* residence returned zero for
+every birth-year window, while the same search without the year filter returned two people. The
+filters do not combine. Without a control that would have been written down as "no Rechtmans from
+Turow", which is the opposite of the truth. **Record the control alongside every negative.**
+
+**Opened is not read.** A page you downloaded and did not describe counts as unread. Write one line
+per page in the page's own words, including the pages that held nothing — otherwise the next agent
+downloads the same 500 MB reel and renders the same images.
+
+**A matching name is not a match.** Link two records only when a second fact agrees — spouse,
+parent, child, or age *and* place. Before building on a match, ask who else it could be. Kings
+County held at least six men named Max Richman or Max Rechtman; five of them are strangers, and the
+only thing that separated them was age, street and wife's name.
+
+Also worth keeping from that skill:
+
+- **Never reject on a date alone.** Indexes and online trees get dates wrong; open the page.
+- **Every copy can say something different.** The same event copied into two registers may name a
+  parent in only one. Open each copy.
+- **Grade the link, not the person.** Someone can have ten sound documents and still not be your
+  ancestor. A line is only as strong as its weakest link — say which link that is.
+- **Hire a sceptic.** Give one agent the single job of breaking the matches you like best. Every
+  audit run on this project has overturned something.
+- **Go sideways.** When a line stops, follow siblings, witnesses and neighbours, and the next town.
+
+## Running several agents
+
+- **Split the work, not the site.** One agent per website; different agents on different websites.
+  Several agents hammering one host get the host closed to everybody.
+- **Download once, share the file.** Any number of agents can read a saved page without touching
+  the source again. Say in the brief where the file is.
+- **Give each agent a different question**, and say in the brief what the others are doing, so two
+  agents never research the same person.
+- **When a site refuses** — 403, 429, a captcha, "unusual traffic" — stop and write it in the log at
+  once, so the others don't walk into it. Do not switch identity, address or user-agent to get back
+  in: a site saying no is asking for a different route — its own bulk download, an API, or a person.
+
 ## Before you search anything: read the log
 
 `findings.md` beside this file is the project's memory. **Read it in full before planning a single
