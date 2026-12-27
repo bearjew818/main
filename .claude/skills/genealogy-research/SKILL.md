@@ -222,6 +222,48 @@ burial, military, directory); and later sources such as immigration files, testi
 land. Record the routes that were blocked, with the reason. If five genuinely applicable avenues
 do not exist, say so rather than claiming the search was exhaustive.
 
+## Immigrant name changes, and reading a manifest properly
+
+Adapted from **immigrant-name-change-forensics** and the Ashkenazi skill in
+ItIsCuthNotCup/genealogy-agent-skills — sixty-odd regional genealogy skills, several of which fit
+this family.
+
+**The Ellis Island renaming story is a myth.** No clerk at the port renamed anybody; the manifest
+was copied from the departure list written at the ticket office abroad. Names shifted at that
+ticket office, through transliteration between alphabets, by informal adoption after arrival
+(usually **within five years**), by formal petition, or by a modern volunteer mistranscribing
+damaged microfilm. So **do not expect the arrival record to show the American name**, and do not
+treat a different spelling as a different person.
+
+**Build a dated name timeline** and separate the informal drift from any formal legal change. For
+this family: married as **Rechtman** in December 1922, declared intent as **Richman** about 1925,
+Richman in the 1940 census and the 1952 directory, but **Rechtman again on the 1942 draft card**.
+That is informal drift, not a court order — and it means records exist under both names for the
+same man across the same years.
+
+**Search phonetically, with the right algorithm.** For Slavic and Yiddish surnames use
+**Daitch–Mokotoff soundex** or Beider–Morse phonetics, not the English soundex that indexes like
+the German Genealogy Group's use. And search **all three independent transcriptions** of the New
+York manifests — the Statue of Liberty Foundation's, Ancestry's and FamilySearch's are separately
+keyed from the same film and disagree. Searching one and calling it exhausted is a mistake this
+project has already made.
+
+**Read the whole manifest image, not the index line.** The margin marks matter:
+
+- `X` or `D` — the passenger went to the **Record of Detained Aliens** at the end of the ship's
+  list, which **names the relative who came to collect them, and their address**. For an immigrant
+  joining family, this is often the single most valuable line in the record.
+- `SI` or `BSI` — held for Special Inquiry; a hearing record with much fuller detail.
+- A later annotation in different ink, such as `C/A` or a district file number, is a
+  **naturalisation Certificate of Arrival check** — it points straight at a naturalisation file.
+- A crossed-out name with another written above is an official amendment. Record both.
+
+**The strongest single route for a post-1906 immigrant** is the naturalisation **C-File** held by
+USCIS (27 Sep 1906 – 31 Mar 1956), because the petition had to state how the person arrived and was
+verified against the manifest by a Certificate of Arrival. It is a paid request the user must make.
+Note the pre-1922 trap: before the Cable Act, a married woman derived citizenship through her
+husband and may not appear under her own name at all.
+
 ## Running several agents
 
 - **Split the work, not the site.** One agent per website; different agents on different websites.
