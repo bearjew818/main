@@ -75,3 +75,530 @@ Append; do not rewrite. Promote durable method into SKILL.md and prune here.
   It is non-sectarian with a crematorium.
 - Built a sitemap grep that required the surname to start a path segment, so it matched nothing
   for Richman and Zuckerman. Test a pattern against one known-good slug before sweeping 19 GB.
+
+## Audit of the Slugg / Elkins / Shore west-country line, 27 December
+
+Task was to attack, not extend, the published English ancestry of Mary Ann Slugg (1875–1933,
+K6F5-B7M). 31 claimed PIDs fetched plus 16 collateral ones; all 200 OK on a serial pass.
+
+### Endpoint quirks worked out (promote to SKILL.md)
+
+- **The published person JSON is now wrapped in `.person`.** SKILL.md documents `name`,
+  `sources`, `parent[]` etc. at top level; they are one level down. Top-level keys are
+  `localizedData`, `person`, `version`. A jq filter written to SKILL.md's documented shape
+  returns all nulls and looks exactly like an empty record — I lost a pass to this before
+  checking `keys`. Always `jq 'del(.localizedData)|keys'` on the first record of a run.
+- **`sourceList` is hard-capped at exactly 3 entries, `sources` is the true count.** Verified
+  across 45 records: every record with `sources` ≤ 3 returns a list of exactly that length,
+  every record with `sources` ≥ 4 returns exactly 3. So for weakly-sourced people — the ones
+  that matter in an audit — **you see the complete source list**, which is the single most
+  useful property of this endpoint. For well-sourced people the 3 titles are only a sample.
+- **`sources` is a PERSON-level count. The published API exposes no relationship-level
+  sourcing at all.** You therefore cannot answer "is this parent link sourced?" directly. What
+  you can do: read the source *titles*, because FamilySearch titles relative-derived records as
+  `"<Parent> in entry for <Child>"`. A title in that form IS evidence of the link (the parent is
+  named in the child's register entry). A person with 26 sources and no such title has 26
+  sources about himself and nothing tying him to his alleged father.
+- **`"Legacy NFS Source: ..."` in a title is not a record.** It is a New FamilySearch legacy
+  submission — someone's typed-in family file. Several key people here rest on one.
+- **Angle brackets mean estimated.** `<1680>`, `<Westbury, Wiltshire, England>` in `birthDate`
+  / `birthPlace` / event dates flag a calculated or guessed value, not a register entry. Four
+  of the pivotal people in this line have angle-bracketed births.
+- **A person is listed inside their own `sibling[]` array.** Normal API behaviour, not a
+  duplicate. Do not report it as a defect (I nearly did).
+- **`events[]` `title` is usually absent**; only `Spousal` and `Parental` are labelled, and
+  `Parental` is the parents' marriage. The unlabelled ones are the person's own vitals
+  interleaved with every child's birth — useful for spotting geography drift across a sibship.
+
+### Blocked hosts, this container
+- `freereg.org.uk` — 403 at the proxy. This was the best independent parish-register
+  transcription source available and it is unreachable. **Worth asking the user to allow it**;
+  `freereg.org.uk/open/<County>/<Parish>/surnames` is a login-free surname index.
+- `www.civilwarpetitions.ac.uk` — ENOTFOUND. Holds pages for **"David Slugg of Westbury,
+  Wiltshire"** (clothworker, 1640s) and **"Codbeard Elkenes, Churchwarden of Westbury,
+  Wiltshire"** — i.e. independent, academic, primary-source attestation of both surnames at
+  Westbury in exactly the right period. Also worth asking to allow; it would materially change
+  the grading of the two oldest generations.
+
+### Confirmed positives
+- **WikiTree independently corroborates the Westbury Slugg pedigree** Edward 1650 → David 1676
+  → Richard 1703 → James 1726, with matching baptism dates (Slugg-1, -7, -12, -15, profile Ids
+  3364811/3364914/3364971/3365002). Caveat recorded below.
+- **Cuthbert Elkins → John Elkins b. 26 Mar 1658** is real: all three of Cuthbert's visible
+  source titles are `"Cuthbeard Elkins in entry for <child>"` from the Westbury register, and
+  WikiTree Elkins-222 has the same six children with the same baptism dates.
+- Dilton / Dilton Marsh is **inside Westbury parish**, ~2 miles. The 1699 Dilton marriage is
+  not a geographic outlier, and William Elkins was buried at Dilton Marsh 1730 — the Elkins
+  really were a Dilton Marsh family. I initially flagged Dilton as an outlier; it is not.
+
+### Disproved, with the evidence
+
+- **Robert Slugg × Ann Cooper, "1771, Southbroom" — the place is refuted outright.**
+  Phillimore's *Wiltshire Parish Registers: Marriages* vol. VI (archive.org
+  `wiltshireparishr06phil`) prints the **complete** Southbroom marriage register 1572–1837,
+  transcribed by J. H. Parry and collated against the originals by the vicar. I read the whole
+  1768–1781 run entry by entry and fuzzy-grepped the whole 81,806-char section
+  (`S[lI1!][uvnao][g9qG]{1,2}`): **zero Sluggs in 265 years of that register.** Southbroom was a
+  chapelry of Bishop's Cannings, so I checked the mother parish too — *The Registers of Bishops
+  Cannings 1591–1811* (`registersofbisho00bish`, 863k chars, all three register series):
+  **zero Slugg, zero Elkins.** Geography agrees: this family baptised at Trowbridge, Holt and
+  Bradford and buried at Holt — Southbroom/Devizes is 12 miles the wrong way.
+- **"Johnathan Bigwood" is William Bigwood.** GN4Y-MNR has no birth, no death, no lifespan,
+  and all three visible source titles read *William* Bigwood — including the 1790 marriage and
+  two `"William Bigwood in entry for <child>"` Wiltshire church records. Every attached source
+  contradicts the profile's given name.
+- **"Ann Pearce" is unsupported; the record says Ann Cruger.** M26K-DJC's only surnamed source
+  is `"Ann Cruger, England Marriages, 1538–1973"`; the other two name her as "Ann" only, in
+  children's baptisms. "Pearce", and "b. 1772 Trowbridge", have no evidence at all.
+- **John Cooper M26B-1Q5 is two men merged, Wiltshire + Staffordshire.** His 13 children are
+  baptised at Holt Wilts (1751, 1759, 1761) *and* Swynnerton Staffs (1755–1781), plus strays at
+  Rowley Regis, Coventry and Great Woolstone Bucks — five counties. Wife Mary Harding (L4TG-Z7R)
+  is born and dies in Staffordshire and would have been **59 at the last child's birth in 1780**.
+  Her own three source titles fuse a Wiltshire Mary and a Staffordshire Mary. Ann Cooper's
+  mother is therefore not Mary Harding.
+- **John Elkins "b. abt 1582", M3N7-6GG — remove.** His entire documented life is Great Bedwyn:
+  chr. 4 Sep 1617 there, m. Annis Mash there 9 Apr 1637, daughter Martha bapt. there 18 May 1637,
+  Martha m. Edward Nutley there 1656 (and WikiTree confirms the Nutleys as a real
+  Burbage/Great Bedwyn family). The only non-Bedwyn facts are the unsourced "b. 1582 Westbury"
+  and the grafted Westbury son. **The 1582 birth exists solely to bridge the gap to Cuthbert
+  b. 1626** — a man christened 1617 cannot father a child in 1626. Cuthbert's 1626 birth is
+  itself angle-bracketed `<1626>` at an angle-bracketed place, i.e. nobody ever found it.
+  **WikiTree independently terminates the line at Cuthbert: Elkins-222 has Father=0, Mother=0.**
+  Anne Mash also carries a second husband "John Elkins b. 1544" — 54 years her senior — proof
+  the tree is churning duplicates at this node. Her burial at St Dunstan, Stepney in
+  **September 1665 is the Great Plague**; a common-name London plague burial, not a Wiltshire
+  widow 90 miles away.
+- **"Mary Harris" (PMLB-LCW), wife of John Elkins 1658: 0 sources, no dates.** WikiTree calls
+  the same woman "Joan UNKNOWN". The surname Harris is invented.
+- **Thomas Slugg 1781–1856 (KH3P-YLR) is a phantom.** 1 source, complete, and it is a
+  `"Legacy NFS Source ... Individual or family possessions"` — no record at all. Buried
+  "St John's Church, Lytham-St Annes", Lancashire, with two duplicate children both "J. T.
+  Slugg" — this is the Manchester author J. T. Slugg's family grafted onto Robert of Holt.
+  Useful side-effect: deleting him dissolves the "two living brothers both named Thomas"
+  objection to Thomas 1795.
+- **Mary Ann Slugg's own death place is mis-geocoded.** "Hanover, **York**, Pennsylvania" vs
+  her 1930 census at "Hanover, **Luzerne**" and burial at Nanticoke, Luzerne. Hanover Township,
+  Luzerne — the York County reading is the wrong side of the state. (SKILL rule 6 again.)
+
+### Things that look wrong but are NOT — do not re-flag
+- **Thomas Slugg b. c.1843 Westbury, chr. 16 Aug 1846 Cardiff is fine.** His sister Harriet
+  carries the *same* christening, same church, same day. That is a joint baptism: the family
+  regularised the pre-marital 3-year-old alongside the new baby after the Feb 1845 marriage.
+  A 3-year gap with a sibling baptised the same day is ordinary, not a conflation. The 35-year
+  Elkins gap is a different animal and the two must not be reasoned about the same way.
+- **Two Edward Sluggs dying in 1729** (father 20 Oct, son 21 Nov) is real, not a merge —
+  WikiTree has both independently, a month apart.
+- **John Elkins bapt. "8 Feb 1675" and William Elkins "1675"** are not impossible twins-by-error:
+  under Old Style dating 8 Feb 1675 = Feb 1675/6, i.e. February **1676**. The registers here are
+  pre-1752; FamilySearch renders some dates `1704/05` and silently modernises others. Check the
+  calendar before calling two same-year siblings a duplicate.
+
+### Negative searches — do not repeat
+- Phillimore *Wiltshire Parish Registers: Marriages* — all 14 volumes downloaded and grepped
+  (`wiltshireparish01blaggoog`, `wiltshireparishr02/04/06/13phil`, `wiltshireparishr08–12,14lond`).
+  The master parish index in vol. VIII shows the series covers **Southbroom** but **NOT
+  Westbury, Dilton, Trowbridge, Great Bedwyn, Holt or Bradford-on-Avon**. Zero `Slugg` in any
+  volume. Do not re-download these looking for Westbury — it is not there.
+- *Registers of Bishops Cannings 1591–1811* — zero Slugg, zero Elkins.
+- *Wiltshire Notes & Queries* vols 1 and 3, and the 1623 *Visitation of Wiltshire* — no Slugg,
+  no Bigwood, no Elkins (the Visitation is gentry pedigrees; these families are clothworkers).
+- archive.org has **no** published Westbury, Trowbridge or Great Bedwyn parish-register
+  transcript. Searched four ways.
+- WikiTree Bigwood-1..20 and Mash-1..20: nothing in Wiltshire that matches.
+
+### Mistakes I made and how I caught them
+- Wrote the jq extractor to SKILL.md's documented field layout and got 45 all-null records.
+  Looked like mass rate-limiting / empty profiles; was actually the `.person` wrapper. **Dump
+  `keys` on record one before trusting a filter.**
+- Started to report "X is listed as their own sibling" as a tree defect across many records
+  before realising the API always includes self in `sibling[]`.
+- Flagged the 1699 **Dilton** marriage as a geographic outlier from Westbury. Dilton is *in*
+  Westbury parish. Check whether a "different" place is actually a hamlet of the same parish
+  before calling it drift.
+- Nearly condemned Thomas Slugg's 1846 Cardiff christening as a 3-year conflation on the same
+  logic as the Elkins 35-year gap, before checking the sibling and finding the joint baptism.
+
+### Open, highest yield first
+1. **Thomas Slugg b. 1795's baptism.** He has 26 sources, no christening date and birthplace
+   recorded only as "England". That is the hinge the whole pedigree hangs on. Trowbridge
+   St James registers (not transcribed anywhere free) or Wiltshire OPC would settle it.
+2. **Robert Slugg × Ann Cooper: where did they actually marry?** Holt, Trowbridge or
+   Bradford-on-Avon are the candidates on the family's own geography. Not Southbroom.
+3. **Edith Elkins's baptism, c.1680 Westbury.** Angle-bracketed in both trees, so neither has
+   found it. Without it the Elkins join is surname-matching.
+4. `freereg.org.uk` and `www.civilwarpetitions.ac.uk` — both blocked, both directly on point.
+
+---
+
+## Audit pass, 27 December — Mississippi Gray line and Richman/Zuckerman claims
+
+Brief was to attack published conclusions, not extend. Two published claims fail.
+
+### Two new endpoints that work and should be promoted
+
+1. **FamilySearch record IMAGES, login-free.** The `ark:/61903/…` pages are 401/403, but the
+   image behind a source attached to a *published* tree person is served openly:
+   ```
+   https://ancestors.familysearch.org/service/tree/tree-data/published/sources/<PID>/images/i/<N>/image.jpg
+   ```
+   `<N>` is 0-based, in `sourceList` order; absent indices return a tiny body — treat <5 KB as
+   "no image". Full-resolution greyscale census sheets (2,400–7,300 px wide). This turns every
+   census, draft card and marriage record attached to a published profile into readable
+   evidence. `sourceList` is **capped at 3** even when `sources` says 11 or 31; there is no
+   endpoint that returns the rest (probed `…/sources/<PID>`, `…/persons/<PID>/sources`, and the
+   public HTML page — all 404 or empty).
+2. **NARA catalog, no API key:** `https://catalog.archives.gov/proxy/records/search?q=…&rows=N`
+   returns Elasticsearch JSON. (`/api/v2/...` and `/api/v1` return the HTML shell; the
+   `/proxy/` path does not.) Each item carries `digitalObjects[].objectUrl` pointing at
+   `catalog.archives.gov/medialz/...` — direct, unauthenticated JPEGs.
+   - **1940 census** by ED: `q="1940 Census Population Schedules - New York - Kings County - ED 24-2164"`
+     → 28 sheet images. **This closes the "1940 images are not on archive.org" dead end.**
+   - **1940 ED descriptions** (boundary streets + the 1930 ED each came from):
+     `q="1940 Census Enumeration District Descriptions - New York - Kings County - ED 24-2162"`.
+     This is a free substitute for stevemorse.org's ED finder, backwards.
+   - The 1950 schedules are in the same catalog under the same title pattern.
+
+### A. Mississippi Gray line
+
+- **Edward Emmett Gray 1929–2004 (GDR7-6CS) — CONFIRMED.** VA Nationwide Gravesite Locator:
+  GRAY, EDWARD E, TSGT US Air Force, WWII | Korea, b. 07/26/1929, d. 01/16/2004, Fort Rosecrans
+  National Cemetery, Section CBBB Row 3 Site 77. 6 sources.
+  His 1930 census entry (Pike Co., McComb City, Ward 2, ED 57-11, sheet 4B, line 79, 7 Apr 1930)
+  gives his birthplace as **Mississippi, not New Orleans**. Infant birthplaces are often copied
+  from the parents', so this weakens but does not kill the New Orleans claim — it is now the
+  only evidence either way that I have seen, and it disagrees with the tree.
+- **Matilda Gray b.1805 (PJ5P-Z4C) — DOUBTFUL, almost certainly should be detached.**
+  0 sources, no husband, no places, one child. The only census attached to her supposed son
+  Edward Emmitt Gray (LRLV-9DZ, 4 sources) is "Emmit Gray, US Census 1850", ark 1:1:MDZG-JKG.
+  I pulled the image. It is **3rd Ward, City of St Louis, County of St Louis, Missouri,
+  2 November 1850**, household 1501/1633: Nicholas Gray 50 bookkeeper b. **Ireland**;
+  **Ellen P** Gray 38 b. **Massachusetts**; Emmit Gray 11 b. Mississippi; Nicholas 10 b.
+  Mississippi; Pauline 9 b. Kentucky; Eugine 7/12 b. Missouri.
+  The 1900 census for the real man (below) says **both his parents were born in Mississippi**.
+  So the 1850 source is a mis-attachment, the mother in it is Ellen not Matilda, and there is
+  **no evidence of any kind for Matilda**. Suspect back-formation from the granddaughter
+  **Emma Matilda Gray** (1895–1986, "Tillie") — note the other zero-source grandmother is
+  **Emma** Bass. Two zero-source grandmothers spelling out one granddaughter's name is the
+  same failure mode as rule 3.
+- **Edward Emmitt Gray's birth year is probably 1830, not 1837.** 1900 census (image via the
+  endpoint above, source on L49K-WTC): Amite Co., MS, ED 26, sheet 6, 8 June 1900, household
+  113/109 — "Gray Edward, head, W M **July 1830**, age **69**, married 6 years". The tree's
+  Jul 1837 is from Find A Grave. 1850's "age 11" would give 1839. Three sources, three answers;
+  the census is the only one that is contemporary and self-reported.
+- **Lula Driver Hicks 1862–1903 (L49K-WTC) — 11 sources. The published "Driver is a middle
+  name" conclusion is NOT established. Grade it PLAUSIBLE, not proven.**
+  What the records do say (1900 census, same household above): Lula, wife, W F **Aug 1862**,
+  37, married 6 years, **9 children born / 8 living**, born **Louisiana**, **father born
+  Louisiana, mother born Louisiana**. Step-children enumerated as Barkdull: E J Jul 1882,
+  Guy Aug 1887, Myra Feb 1890.
+  - The 9-born/8-living count is an independent arithmetic confirmation of **six** Barkdull
+    children plus three Gray children living in 1900. That corroborates **Etta Barkdull
+    (9KPX-CP3), who has 0 sources** — the count needs her — and implies one of the nine was
+    already dead, Etta being the likeliest.
+  - What kills the "Hicks was a prior husband" reading: she was 15y9m at the 1878 marriage.
+  - What the 1878 marriage record does **not** do is decide Driver-as-middle-name versus
+    Driver-as-maiden-name. The tree's model — father Driver, mother Emma remarried a Hicks,
+    girl raised and married under the stepfather's name Hicks, stone reads
+    "Lula **Driver** **Hicks** Barkdull" = given + birth surname + used surname + married
+    surname — is internally coherent and explains the same string. "Lulu **D.** Hicks" in the
+    marriage index is equally consistent with both. I could find **no independent evidence for
+    either** a Driver father or a Hicks father.
+  - The one thing that is plainly a defect: Lula (L49K-WTC) is attached to Emma Bass **twice**,
+    once with `otherParentId: PJ5P-2WX` (Hicks) and once with `otherParentId: PJ5G-RXW`
+    (Driver). One child, two fathers, both zero-source. That should be resolved to one.
+  - Correction to the brief: Emma Bass's recorded name on PJ5P-6VM is just "Emma Bass"
+    (b.1840 Louisiana, d.1910), **not** the string "Emma Bass Hicks Driver".
+- **Barkdull line — CONFIRMED by image.** 1860 census, Amite Co., MS, PO Liberty, 2 Jul 1860,
+  p.69, household 416: Hezekiah Buskdull 27 planter b. **Ohio**; Gabriella 24 b. Miss;
+  Frank 5; Alice 3; Henry 10/12. Household 417 next door: **Elizabeth B Brown, 58, planter,
+  b. South Carolina** — Gabriella's mother, which independently supports the Brown surname.
+  WikiTree has the Columbiana Co., Ohio Barkdulls (Barkdull-6, -20, -22, -23) and
+  Joseph Barkdoll-26 b.1787 Turkeyfoot PA = FamilySearch's Joseph Barkdull Jr 1787–1859.
+- **Mis-attached source to flag:** LRLV-9DZ (d.1904) carries "Eddie Gray, NUMIDENT 1936–2007".
+  A man dead in 1904 has no Social Security record.
+
+### B. Richman — the published 212 East 93rd Street claim is WRONG
+
+**1940 census household — CONFIRMED, with one correction.** ED 24-2164 is split across two
+sheets, not one: Max and Becky are **sheet 2A lines 39–40**, the children **sheet 2B lines
+41–43** (2B begins at line 41, so "sheet 2B lines 39–43" cannot be right). NARA images
+`m-t0627-02603-00175.jpg` (2A) and `-00176.jpg` (2B), enumerated 2 April 1940 by Philip
+Grunberg. Richman Max, head, M W **46**, b. Russia, citizenship **Na** (naturalised),
+cloak maker in a factory, 40 hrs; Becky, wife, F W **40**, b. Russia, citizenship **Al**
+(alien); David son 17, Bernice daughter 13, Albert **"daughter", sex F**, 9 — all three born
+New York. **The Albert error is the enumerator's, not FamilySearch's indexer's.**
+Household rented, $33/month.
+
+**Address: 236 BLAKE AVENUE, Brooklyn — not 212 East 93rd Street.**
+- Column 1 of sheet 2A carries one street for the whole sheet, "Blake Avenue"; column 2 for
+  line 39 is "236".
+- Column 17, residence 1 April 1935: "same place". So he was at 236 Blake Ave in 1935 too.
+- ED description sheet (NAID 5852896, image `m-t1224-00106-01709.jpg`) defines 1940 ED 24-2164
+  as Brooklyn AD 18, Tract 914 part, **Block E – Blake Ave., Chester, Dumont Ave., Bristol;
+  Block F – Sutter Ave., Chester, Blake Ave., Bristol**. That is Brownsville. **East 93rd
+  Street is not in this ED at all.**
+- The 1952 Brooklyn directory has **"Richman Max 236BlakeAy"** — the same man, same address,
+  twelve years later.
+- The exchange argument does not work. In the 1934 book, MInnesota 9 serves E 48, E 49, E 50,
+  E 52, E 56, E 94, E 96, Snyder Av, Lenox Rd, Church Av, Hinsdale, Williams Av, Amboy,
+  Hegeman Av, Linden Blvd, Kings Highway — **and Blake Av**. It is a neighbourhood, not a
+  block. Also the 200-block of E 93 is not uniformly MInnesota 9: 214 and 242 are, but 231
+  (DIckens 2-4327) and 259 (DIckens 2-2479) are not.
+- The "212 E 93" subscriber is real and continuous — 1934 "Richman 212 B[9]3 … MInnesota
+  9-7440" (printed in the alphabetical slot right after "Richman Max 104 Lewis ar"),
+  1939, 1941 "Richman Mex 212693", 1943 "Richman 212€93", 1944 "DI chns 6-7499",
+  1945 "Richman Max 212£93". **He is simply a third, different Max Richman.** Brooklyn had at
+  least three: 104 Lewis Av (JEfferson), 212 E 93 (MInnesota 9-7440 → DIckens 6-7499),
+  and ours at 236 Blake Av.
+- Bonus: the ED description sheet gives 1940 ED 24-2164's predecessor as **1930 ED 24-787 pt**
+  (24-786 and 24-788 are the neighbours). The earlier agent sampled reel `newyorkcensus00reel1532`
+  at EDs 24-792…24-810 and found Bristol Street among the streets — so **24-787 is very
+  probably on that same reel, just below the sampled range.** That is the route to Max in 1930,
+  and it is a Brownsville ED, not East Flatbush.
+
+### B. Zuckerman — the marriage identification holds
+
+- **Re-ran the GGG grooms search**, Zuckerman soundex, 1915–1935: exactly **432** grooms.
+  Row present: `Zuckerman | Modes | Oct 1 | 1921 | 12803 | Kings | Z265 | 2101763`. CONFIRMED.
+- **Re-ran bride_lookup.php** for CertNbr=12803, County=Kings, Year=1921:
+  `Rosenberg | Bessie | Oct 1 | 1921 | 12803 | Kings | R251 | 2033406`. CONFIRMED.
+- **Re-ran the bride lookup for all 432** (≈4 minutes at 0.25 s between calls). 24 of the 432
+  return no bride row at all — a real coverage gap in the index. Exactly **three** Zuckerman-
+  soundex grooms in 20 years across all five boroughs married a Bessie:
+  Harry Zuckerman 1915 Manhattan #1223; **Modes Zuckerman 1921 Kings #12803 = Bessie
+  Rosenberg**; Harry Zuckerman 1926 Kings #670 = Bessie Herschkowitz. The uniqueness claim is
+  sound.
+- **Is "Modes" Moses? Probably, but for a reason that cuts both ways.** There is **not one
+  "Moses"** among the 432, while there are 20+ "Morris". In America Moshe/Moses overwhelmingly
+  registered as **Morris**, so the absence of "Moses" is expected and **does not** make "Modes"
+  the only possible Moses — if our man used Morris he is one of six Kings-County Morris
+  Zuckermans (1915 #14062, 1922 #13001, 1924 #2118, 1924 #17099, 1932 #17757, 1933 #7105).
+  None of those six married a Bessie, which is what rescues the identification: given the wife
+  was Bessie, Kings County, and a marriage c.1920–27, "Modes × Bessie Rosenberg" is the only
+  candidate. Grade **PLAUSIBLE, not CONFIRMED** — licence 12803 itself is still the document
+  that would settle it, and it names both sets of parents.
+
+### Searched and empty — do not repeat
+
+- No independent evidence anywhere free for a **Hicks father** or a **Driver father** for Lula.
+  Tried: web search on the name string and on Emma Bass/Rapides; WikiTree Barkdull-1..30 and
+  Barkdoll-1..30; every source image attached to Lula, her six Barkdull children, Emma Matilda
+  Gray and Frank Barkdull Sr. **No 1870 or 1880 census is attached to anyone in this family** —
+  that is the gap, and it is the one record that would settle the surname.
+- `www.familysearch.org/service/search/hr/v2/personas` → 403 "blocked by our security service".
+  There is no login-free FamilySearch record search; only the published-tree and image routes.
+- findagrave.com → 403 Cloudflare. billiongraves.com, cemeteryfinders.org, msgw.org,
+  us-census.org → all refused by this container's network policy. Stop testing them.
+- Brooklyn directories 1929–1954 on disk: a "Richman" at a Blake Avenue address appears in
+  **1952 only**; OCR quality elsewhere loses it.
+
+### Mistakes I made and how I caught them
+
+- First grep for "Richman Max" in the 1930 and 1934 directories returned only the
+  **104 Lewis av** entry and I nearly reported the published claim as fabricated. The second
+  "Richman Max" line is OCR'd as `Richman-Max "1" E "3` (1930) and loses the given name
+  entirely in 1934 (`Richman 212 BOS…`). **Grep the surname alone and read the whole
+  alphabetical run** — in a directory the position between "Richman Mary" and "Richman Morris"
+  is itself evidence of the lost given name.
+- Used percentage offsets in ImageMagick `-crop WxH+X%+Y%`. Offsets must be pixels; the crop
+  silently landed in the black border. Compute pixel offsets from `identify`.
+- Rotated a vertical census street column the wrong way twice before reading "Blake Avenue".
+  Rotate `+90` for text written bottom-to-top in the left margin of a 1940 sheet.
+
+---
+
+## Audit of the Morgan/Parfitt/James and Gross lines — 27 December
+
+Task was to falsify, not extend. Three published claims survive; **two are wrong and should be
+retracted**; one tree link adjacent to the line is wrong.
+
+### NEW METHOD — the single most valuable thing in this run
+
+**FamilySearch serves full-resolution record images without a login**, bypassing the blocked
+`ark:` pages entirely:
+
+```
+https://ancestors.familysearch.org/service/tree/tree-data/published/sources/<PID>/images/i/<N>/image.jpg
+```
+`i` = full size (~5000 px, readable handwriting), `t` = thumbnail, `N` = 0,1,2.
+
+- **US records: HTTP 200.** Census sheets, state/county marriage licence applications, city
+  birth registers, county death indexes — all readable.
+- **UK records: HTTP 403.** England & Wales censuses and Welsh/English parish registers are
+  contractually restricted. Do not waste retries; 403 here is permanent, not rate limiting.
+- `N` out of range returns **400**, which is how you count a person's exposed sources.
+
+Other quirks of this service worked out here:
+- **`sourceList` is capped at 3** even when `person.sources` says 10 or 16. There is no way to
+  enumerate the rest. Probe `images/t/3` — a 400 confirms only three exist.
+- The per-event `sources` count inside `events[]` is the honest guide to which facts are
+  evidenced. Many headline facts (deaths, burials, marriages) come back `"0"` — typed by a user.
+- The payload is wrapped in `.person`. (A sibling agent hit this too — promote it.)
+- A bad **route** 404s with a JSON body `{"detail":"No static resource ..."}`; a bad or
+  rate-limited **PID** 404s with an empty body. So the body separates a typo'd URL from a
+  missing person, but still not rate limiting from absence.
+
+**Lewis, *A Topographical Dictionary of Wales* (1834), is the right tool for a mis-standardised
+Welsh place.** archive.org `topographicaldic11lewi` (A–L) and `topographicaldic12lewi` (L–Z),
+via `https://archive.org/stream/<id>/<id>_djvu.txt` (strip HTML; text is inside the viewer page).
+It gives every parish's **hundred**, county and distance from the nearest market town. Lewis's
+spellings are period: Llangynwyd = "LLANGONOYD", Coychurch = "COYCHURCH, otherwise LLANGRALLO",
+and the St Bride's parishes are indexed under "BRIDE'S (ST.)", not under Llansantfraid.
+
+### CONFIRMED (primary records read as images)
+
+- **"Newcastle" is Newcastle, Glamorgan, beside Bridgend — not County Limerick.** Lewis: "a
+  parish comprising the Higher and Lower hamlets ... in the **hundred of Newcastle, county of
+  Glamorgan** ... **adjoining the market town of Bridgend**". It is the only Newcastle in
+  Glamorgan. The 1836 marriage's own source is a **Glamorgan** parish register (`VFZS-9DZ`
+  Timothy James / `VFZS-9D8` Sarah Aubrey). The Irish reading is dead for good.
+- **The whole James family sits inside one hundred.** Lewis: Coychurch (child b. 1837) is in the
+  hundred of Newcastle, 2½ mi E of Bridgend; "LLANGONOYD ... a parish in the hundred of
+  Newcastle ... comprising the hamlets of Bayden, **Cwmdu**, Higher and Middle Llangonoyd".
+  So tree "Llangynwyd" (1841), "Cwmdu Llangynwyd" (1851) and "Cwm Du" (1871/81/91) are one
+  place, and Maesteg is in it. No geographic drift anywhere in this family.
+- **"Llansanfrad, Glamorganshire" = St Bride's Minor.** Lewis lists **no** Glamorgan parish under
+  any Llansantfraid spelling. Of the three Glamorgan St Bride's only two are Llansanffraid in
+  Welsh: St Bride's Minor (Llansanffraid-ar-Ogwr) and St Bride's super Ely (Llansanffraid-ar-Elái)
+  — St Bride's **Major** is *Saint-y-Brid*, so it is excluded by name. Lewis: "BRIDE'S (ST.)
+  MINOR, a parish partly in the **hundred of Newcastle**, partly in Ogmore, **2 miles (N.) from
+  Bridgend**", with coal works on the Dyffryn-Llynfi railway up to Maesteg; versus "BRIDES (ST.)
+  SUPER ELY, ... hundred of **Dinas-Powis**, 5½ miles W.N.W. **from Cardiff**", 128 souls,
+  agricultural. Keep the identification but phrase it as inferred from hundred and geography,
+  not read off a register.
+- **The Jones/James split is a census-index artefact, NOT two merged families.** The mechanism is
+  visible in the source titles: each child's displayed surname follows whichever census the
+  indexer attached. Sarah b.1837 has *both* — "Sarah **James**, 1841" and "Sarah **Jones**, 1851";
+  Thomas b.1839 has "Thos **James**, 1841" and "Thomas **Jones**, 1851". Children known only from
+  1851 (John 1842, Daniel 1848, Mary 1848) display Jones; those known from 1871+ (Kezia, William,
+  Timothy, Sarah A) display James. One household, Cwmdu, Llangynwyd, throughout. The 1851
+  enumerator wrote Jones; 1841 and 1871+ wrote James.
+- **Eleazer Morgan IS the son of Charles J Morgans and Selena Parfitt.** His own 1933 Lackawanna
+  Co. marriage licence application **no. 1749** (image read, `LV5R-WM3` src 1): father
+  "**Charles J. Morgans**", mother "Selena Morgans", **maiden name of mother "Selina Parfitt"**,
+  father's birthplace Wales, both deceased; groom age 61, b. Scranton Pa., occupation Foreman.
+  Married 18 Oct 1933 at Wilkes-Barre by Richard J. Hawkins.
+- **"Elizabeth James" and "Elizabeth Evans" are the same woman — the tree is right.** Same
+  licence: the bride signs **Elizabeth Evans**, age 57, b. Scranton, former husband died
+  **29 Jan 1917** (= Franklin Evans 1871–1917, `LQB9-JXP`), father **Thomas D. James**, mother's
+  maiden name **Mary Ann Lewis** — exactly the tree's parents at `GZZ7-HJ5`. Evans is her widow's
+  name, James her maiden name. No retraction needed; just say "Elizabeth (James) Evans".
+- **Mae Morgan b. 31 July 1896 Scranton.** Scranton city birth register 1896, entry 22273
+  (image read): "July 31 | **Eleazer Morgan** | 463 N. Rebecca Ave | [child's name blank] | F | W".
+  Her own 1926 marriage licence says "Wilkesbarre, Pa." — the register beats it.
+- **Russ Morgan is Mae's brother.** Scranton birth register 1904 (image read): April, parent
+  "**Mary Ann Morgan**", 532 Roberts Ct, child "**Russel**", m. Their brother Thomas Morgan's 1927
+  Luzerne Co. licence **no. 16208** (image read) names father "**Eleager**", mother's maiden name
+  "**Slugg**", father a **Sect[ion] Foreman** — matching Wikipedia's "coal mine foreman" father
+  for Russ, b. 29 Apr 1904 Scranton, d. 7 Aug 1969 Las Vegas.
+- **Charles J Morgans b. Mar 1844 Wales, emigrated 1869.** 1900 census, Scranton Ward 14, ED 89,
+  sheet 6B (image read): "Morgan, Charles J, Head, **Mar 1844**, 56, M **37**, Wales/Wales/Wales,
+  imm **1869**, 31 yrs, **Na**, Coal Miner, owns"; "Selina, Wife, **Oct 1844**, 55, M 37,
+  **8 children born / 3 living**, Wales, imm 1869".
+- **Harry Francis Gross IS the son of Samuel Gross and Hermina Krausz. Twice over.**
+  (a) Cuyahoga Co. Ohio marriage, app. **216011** (image read): "Harry F. Gross, Age 30, 1895 E.
+  73rd St., Place of Birth **New York City**, Salesman, **Father's Name Samuel**, **Mother's
+  Maiden Name Hermina Krause**, previously married **Once**, Div. 263001 C.P.Ct."
+  (b) 1900 census, Philadelphia Ward 20, ED 407, sheet 13A, N. Marshall St, dwelling 253 (image
+  read): Samuel Gross, head, May 1872 Hungary, imm 1895, naturalized, "Art Studio"; Herminia,
+  wife, Apr 1872 Hungary, **married 5 years**, 5 born / 2 living; **Harry, son, May 1896**;
+  Bertha, dau, Sept 1898; plus **Klein, Bertha (sister)** and **Klein, Sigmund (bro-in-law)**.
+  "Married 5 years" matches the 2 Jun 1895 Manhattan marriage exactly. The DNA argument holds.
+  *Caveat:* the 1900 enumerator gives Harry's birthplace as Pennsylvania, not New York.
+- **Harry × Mae married at Cleveland (Cuyahoga County), OHIO, on 14 September 1926**, licence
+  filed/issued 13 Sept, app. 216011, solemnised by **Rabbi Brickner**. The same record
+  independently confirms Mae's parents: father "**Eli**", mother's maiden name "**Mary Slugg**".
+- **The four 1895 grandparents are indexed fields of the register, not tree-builder additions.**
+  Every title reads "... **in entry for Sam Gross and Hermona Krausz**, 'New York, New York City
+  Marriage Records, 1829-1940'": Nachmen Gross `24CF-25Z`, Sarah Leah Markowitz `24CF-258`,
+  Harry Krause `24CF-256`, Ella Grunfeld `24CF-25X` — same `24CF-25*` block as Sam Gross
+  `24CF-25C` and Hermona Krausz `24CF-25D`. **Independent second witness for the Gross pair:**
+  "Vochman Gross"/"Leah Gross" in entry for **Sigmond Klein and Berla Gross** (`24CK-7NQ` /
+  `24CK-7N7`) — Berla = Bertha Gross b. Oct 1871, whom the 1900 census shows living with Samuel
+  as his sister, married to Sigmund Klein. Two children's registers, same parents, census-
+  corroborated relationship.
+- **Harry F Gross d. 4 Feb 1977, Los Angeles County**, Index to Deaths cert. **4577** (image read).
+  Oddity: the same certificate 4577 is double-indexed as "GROSS HARRY F" and "GROSS HOWARD F".
+
+### WRONG — retract these
+
+1. **Mary Ann Slugg did NOT die at Hanover, York County.** It is **Hanover Township, Luzerne
+   County**, which lies directly between Wilkes-Barre and Nanticoke. Evidence: her son Thomas's
+   1927 licence gives both parents resident at "**6 Loomis Park, Hanover Twp, Pa.**"; 1930 census
+   "Hanover, Luzerne"; 1940 "Hanover Township, Luzerne"; buried **Nanticoke** Cemetery; Eleazer
+   remarried at **Wilkes-Barre** three months after her death, residence "R.F.D. Box 178, W.B. Pa."
+   Hanover borough, York Co. is ~110 miles away with no connection to this family. A FamilySearch
+   place-standardiser error of exactly the Newcastle/Limerick type.
+2. **The 1805 Parfitt–Tipping marriage was NOT at Llangattock-Vibon-Avel.** It is **Llangattock
+   (Llangatwg), Breconshire**, the parish across the Usk from Crickhowell. The only primary source
+   on either profile is "**Wales, Brecknockshire, Parish Registers, 1538-1912**" (`KCKX-W76` /
+   `KCKX-W7X`), and both carry a banns event reading "Llangattock, **Breconshire**".
+   Llangattock-Vibon-Avel is in **Monmouthshire**, 5 mi W of Monmouth — it could never appear in a
+   Brecknockshire collection. Lewis: "LLANGATTOCK (LLAN-GATWG), a parish in the hundred of
+   Crickhowel, county of **Brecknock**, 1 mile S.S.W. from Crickhowel." The couple's children were
+   born at Beaufort (Brecs.), Ebbw Vale, Tredegar, Bedwellty and **Llangattock, Breconshire** —
+   all on the Brecon/Monmouth border above Crickhowell. Same standardiser bug, third instance.
+3. **Doris Claire Gross (1922–2010, `GDR3-5VY`) is attached to the wrong father.** The tree gives
+   her "John Fitzpatrick" (`GDR7-6GN`, Mae's other spouse, no dates); her three sisters are
+   attached to Harry. 1930 census, Philadelphia Ward 20, block 53, 1744 N. Eighth St (image read):
+   **Lois 9 (b. Michigan), Doris 7, Roslyn 3, Shirley 1 mo.**, all "Daughter" of one household,
+   every one with **father born New York** (Harry, b. NYC) and **mother born Pennsylvania** (Mae).
+   1940, Philadelphia Ward 24, 3831 Wallace St (image read): **Mae Gross, head, 43**, with Lois 19,
+   Doris 17, Roslyn 13, Shirley 11, all "Daughter". Doris also appears **twice** in Mae's child
+   list. If DNA reasoning touches Doris's descendants, the Fitzpatrick link mis-states them.
+
+### Flagged as weak or conflicting (not disproved)
+
+- **Mae's death at HUP 18 Feb 1957 and burial at Chelten Hills 21 Feb 1957 carry 0 attached
+  sources.** Only her birth (7), the 1940 census and the 1926 Ohio marriage are sourced.
+- **Charles J Morgans' death 31 Oct 1900 and burial at Washburn Street carry 0 sources** — he is
+  alive in the June 1900 census, so the date is plausible but unevidenced.
+- **"Married Bedwellty 14 Jan 1865" has 0 sources.** The only marriage source is Selena's GRO
+  *Marriage Registration Index* entry, which yields a quarter and district, never a day. The 1900
+  census says **married 37 years** → c.1863.
+- **Selena's birth month:** tree says Feb 1844; 1900 census says **Oct 1844**. Her birth-index
+  source is for "**Cicely** Parfitt", a name-equivalence assumption (defensible — Selina/Cecilia/
+  Cicely interchange in Welsh registers, and she named two daughters Celia and Cilia).
+- **Mary Ann Slugg b. "Monmouth, Monmouthshire" 1875 is doubtful.** Her parents are at Cwm Du,
+  Glamorgan in 1871 and 1881; brothers b. 1873 "Wales", 1878 Maesteg, 1881 Maesteg. A single birth
+  in the market town of Monmouth, 40 miles east, between Glamorgan births, is improbable — more
+  likely "Monmouthshire" collapsed to the town.
+- **Mary James (1848–1909) → Timothy James is PLAUSIBLE, not confirmed, and is the weakest joint
+  in Line A.** For it: she is in Timothy's 1851 Cwmdu household (indexed "Mary Jones", `SG8L-7SJ`).
+  Against certainty: she carries **two marriages a year apart** — Thomas Slugg 1866 (`JV3D-WHC`)
+  and Daniel Davies 1867 (`JV3K-8T1`) — with no death of a first husband, so one belongs to a
+  different Mary James. Her Glamorgan parish-register entry `JV3K-8Y9` sits in the **same ark
+  block as Timothy James (`JV3K-8YS`) and Daniel Davies (`JV3K-8T1`)**, not as Thomas Slugg. If
+  that entry is the Davies marriage, the register naming Timothy as her father belongs to the
+  wrong marriage and the join rests on the 1851 census alone. Unresolvable here: FamilySearch
+  returns 403 on all Welsh parish-register images.
+- **Louisa Henrietta Shore's mother is given as "Elizabeth Parfiet"** — i.e. a Parfitt marrying a
+  Parfitt. Possible (the Monmouthshire Parfitts come from the Clutton/Farmborough corner of
+  Somerset, and **Chelwood adjoins Clutton** — WikiTree shows that migration repeatedly), but it
+  is a cousin marriage and should be checked. Her second source is a "Legacy NFS ... Family
+  genealogies" entry giving birth **15 June 1815**, against the tree's 1817.
+
+### Corrected my own error mid-run
+- Began flagging Charles & Selena's Celia 1870 / Cilia 1878 and Mary 1870 / Mary Ann 1874 as
+  duplicate profiles. The 1900 census says Selina bore **8 children, 3 living** — exactly the
+  eight in the tree, with Maria (d.1935), Eleazer and Mary Ann (d.1956) as the three survivors.
+  They are real children whose names were reused after infant deaths. **Read the census
+  "children born / living" columns before pruning apparent duplicates.**
+- Also assumed the new image endpoint would work for the Welsh records because it worked for the
+  American ones. It does not — UK is 403.
+
+### Host status changed since SKILL.md was written
+- **Now blocked (403 / no DNS):** `genuki.org.uk`, `visionofbritain.org.uk`, `werelate.org`,
+  `freereg.org.uk`, `ukbmd.org.uk`, `wikishire.co.uk`, `historicplacenames.rcahmw.gov.uk`,
+  `melocki.org.uk`, `welshlanguagecommissioner.wales`, `britishlistedbuildings.co.uk`,
+  `localcemeteries.net`, `cdp.jewishgen.org`, `billiongraves.com`, and —
+  **`californiabirthindex.org`, which SKILL.md lists as working, now returns 403.** The CA Death
+  Index route to a mother's maiden name is closed for now.
+- **Still reachable:** `en.wikipedia.org`, `archive.org`, `www.wikitree.com`,
+  `ancestors.familysearch.org`, and WebSearch.
+- **Chelten Hills Cemetery:** non-sectarian is solid (est. 1878/79, 1701 E. Washington Lane,
+  Philadelphia PA 19138, multiple independent directories). The **crematorium** detail rests on
+  search-engine extracts of JewishGen's Cemetery Discovery Project ("non-sectarian; also
+  crematorium ... known to contain Jewish burials or cremations") and a directory saying the site
+  "began as the Philadelphia Crematorium" — I could not open either page, both hosts blocked.
+  Grade the crematorium **Likely**, the non-sectarian status **Documented**.
