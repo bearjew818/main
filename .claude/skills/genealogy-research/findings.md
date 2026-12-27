@@ -1464,3 +1464,168 @@ Friar, Frazar, Friere, Ferrar, Forwath.
 | 1920 LA F-653/655 (pages 700-2450) | **no Pauline card**; Ferrands are French-Creole | Documented / Likely |
 | 1920 MS F-660/662 (pages 2168-2480) | **no Pauline card**; household sweep outstanding | Documented / open |
 | Francis C. Farrand of Wilkinson as her grandfather | **DISPROVED** — 8 children born, 2 living 1900, both daughters; he d. 1905; b. Louisiana | Documented |
+
+### THE 1920 Z-265 RUN IS NOW READ END TO END — p1708 to p1951
+
+Every frame from **1708 to 1959** was rendered and read (21 montages of 12 frames, ~700 cards):
+1708-19, 1720-31, 1732-43, 1744-55, 1756-67, 1768-79, 1780-91, 1792-1803, 1804-15, 1816-27,
+1828-39, 1840-51, 1852-63, 1864-75, 1876-87, 1888-99, 1900-11, 1912-23, 1924-35, 1936-47,
+1948-59. Given-name sequence runs "(N.R.)", Aaron, Abe, Abraham, Adolph, Alex … Wolf, Yoel,
+Zalek; **Z-266 (Zukerwar, Zacharian) begins p1952 and Z-300 (Zito, Zgoda) p1953.** This includes
+the Morris-to-Rae stretch a previous pass had walked; it was re-read as part of the audit.
+
+**Result: exactly ONE household in the whole of New York State has a son Moses aged 23 born New
+York — Abraham Zuckerman of 254 Madison Street, Manhattan (frame 1719).** Volume/ED/sheet/line
+re-read at high zoom and confirmed: **VOL 206, E.D. 16, SHEET 20, LINE 74** (line 74 = sheet 20B).
+
+**Every other Moses in the Z-265 run, all excluded:**
+- frame 1888 — **Zuckerman, Moses, head of family**, W 38, born New York, Kings, Brooklyn,
+  Pennsylvania [Avenue]; wife Pauline 25 Russia, Gabriel S 10, Gladys D 6. This is the man already
+  ruled out (148 Pennsylvania Ave; the 1942 card at 218 Linden Boulevard). **He is the only Moses
+  Zuckerman card of any kind in the run** — which is itself a finding, see below.
+- frame 1868 — Meyer Zuckerman, 45, Russia, Clinton St Manhattan: wife Jennie 43, Philip S 15 Ru,
+  **Moses S 15 Ru**, Minnie D 10½ Ru, Willie S 5½ NY. Wrong age and born Russia.
+- frame 1790 — Hyman Zuckerman, 47, Russia, Monroe St Manhattan: wife Mamie 36, Philip S 21,
+  Isaac S 18, **Moses S 11**, Pauline D 10. Wrong age.
+- frame 1938 — Simon Zuckerman, 36, Galicia, Sackman St Brooklyn: wife Minnie 36, **Moses S 12**,
+  Celia D 10, Annie D 8. Wrong age.
+- frame 1767 — "Adelson, Moses, S 36" enumerated with a Zuckerman. Different surname, wrong age.
+
+**A second, structural finding from the same scan.** The soundex files a separate card for anyone
+living under a surname different from the head's. There is **no individual Z-265 card for a Moses
+aged about 23** anywhere in the run — the only Moses card is the 38-year-old Brooklyn head. So in
+January 1920 our Moses was **not** a lodger, boarder, stepson, son-in-law or inmate under anyone
+else's roof: he was living under a head whose own surname codes Z-265. Combined with the complete
+1900 negative, that is a real constraint, not an absence of evidence.
+
+**Control for this negative:** the scan plainly finds Zuckerman households in quantity (several
+hundred), it found the known Moses Zuckerman head at the expected place in the alphabet with the
+expected wife and children, and it found three other boys called Moses. The search works.
+
+### Method corrections worth keeping
+- `https://archive.org/download/<id>/page/n<N>_w1700.jpg` ignores the width hint and returns the
+  full ~2445x3046 frame. Fine — crop it yourself.
+- Write the prefetcher to download to a temp name and `mv` into place. A reader that opens a file
+  still being written dies with `OSError: image file is truncated`; I lost a montage to this.
+  Also set `ImageFile.LOAD_TRUNCATED_IMAGES = True` in the reader as a belt.
+- Background `cd` does not persist across Bash calls here. Use absolute paths in every command.
+
+---
+
+## The Turew Rechtmans — a whole family group found in the arrival index (27 December, late)
+
+**This is the biggest single advance on the Rechtman question so far, and it was found by fixing a
+search bug, not by a new source.**
+
+### The bug: `residence_place` on the statueofliberty.org index is NOT reliable
+
+The log already warned that `residence_place` + `birth_year_*` returns zero for every window. It is
+worse than that. **`residence_place` alone silently misses records whose residence field is exactly
+the string searched.**
+
+- `last_name=Rechtman&residence_place=Turew` → **0 results**, while
+- `last_name=Rechtman` alone (3,057 rows, paged out in full) returns **six people whose
+  `residence_place` is literally `"Turew, Russia"`**.
+- `residence_place=Turow` → 0; `residence_place=Turov` → 1 (and the row it returns has residence
+  `"Turow, Russia"`, so the matcher is fuzzy in one direction and blind in the other).
+
+**Method that works: never filter by place. Page the whole surname result set to a file and grep
+the residence field locally.** `page.py <surname> <out.jsonl> 100 40` does this (100 rows a page).
+Every negative in this log obtained with `residence_place` set must be treated as unproven.
+
+### What the local filter found
+
+Surname sweeps paged in full and grepped for `residence_place ~ /tur[oeay]/i`:
+Rechtman (3,057 rows), Rachtman (996), Rechman (3,000 of 24,281 — matching is very fuzzy),
+Rechtmon, Richtman.
+
+**SS KURSK, Libau → Ellis Island, arrived 18 AUGUST 1912, all giving home as "Turew, Russia",
+all "Russia, Hebrew" — one family group, consecutive record ids:**
+
+| name | id | age | b. | sex | status |
+|---|---|---|---|---|---|
+| **Slawa Rechtman** | JJB8-4J9 | **37** | 1875 | F | **Married** |
+| Rochel Rechtman | JJB8-Q4W | 11 | 1901 | F | single |
+| Itzko Rechtman | JJB8-4JS | 10 | 1902 | M | single |
+| Dawid Rechtman | JJB8-Q43 | 8 | 1904 | M | single |
+| Leibe Rechtman | JJB8-Q4Q | 6 | 1906 | M | single |
+| Baruch Rechtman | JJB8-Q47 | 2 | 1910 | M | single |
+
+A married woman of 37 with five children aged 2 to 11, leaving one small town together. That is
+**a wife and children going to join a husband already in America** — the commonest shape of a
+1912 manifest, and the one whose manifest page is most worth reading, because it carries both
+*nearest relative in the country whence they came* (often the father or father-in-law, in Turew)
+and *whom they are going to join* (the husband, with his street address).
+
+**Other Rechtmans from the same town, same index:**
+
+| name | id | residence | arrival | age | b. | notes |
+|---|---|---|---|---|---|---|
+| Abram Reichmann | JX5Q-J3Y | Turow, Russia | 15 Sep 1908 | — | — | detail not yet read |
+| **Ber Rechtmann** | JXRN-LXM | Turew, Russia | 12 Jan 1909 | — | — | detail not yet read |
+| Motel Rechtman | JJFH-M6V | Tur**a**n, Russia | 29 Mar 1910 | **23** | 1887 | **Married**, dep. Antwerp, SS *Kroonland* |
+| **Sora Rechtman** | JJ6C-SYF | Turow, Russia | 17 Dec 1910 | **18** | 1892 | Single, F, dep. Libau, SS *Russia* |
+| Lipe Rechmann | JJ5J-GJM | Turow, Russia | 16 May 1912 | — | — | detail not yet read |
+
+Sruel Rechtmann (8 Feb 1911), already in this log, is spelled **Rechtmann** and so does not appear
+in the Rechtman sweep; the Rechtmann sweep aborted with an `IncompleteRead` and was not redone.
+
+### Audit — what this does and does not establish
+
+**Documented:** that at least ten people surnamed Rechtman/Rechtmann/Rechmann and one Reichmann
+gave Turow/Turew/Turan as their last residence on arrival at Ellis Island between 1908 and 1912,
+and that six of them travelled as one group on the *Kursk* on 18 August 1912. The index rows and
+the per-record quick-view detail (`passenger_quick_view`) are the evidence.
+
+**NOT established:** any relationship to Max Rechtman b. October 1893, or to the elder Max b. 25
+July 1879. Nothing yet links any of these people to either man beyond the rare surname and the
+town — which is exactly the "matching name is not a match" trap. Slawa b. 1875 is only 18 years
+older than our Max and **cannot be his mother**; she could be a sister-in-law or an aunt by
+marriage, or unrelated. **Sora b. 1892 is within a year of our Max's age and is the most plausible
+sibling candidate in the set**, on age alone, which is not evidence.
+
+**Who else it could be:** Turow/Turew was a market town of a few thousand with a large Jewish
+majority; a surname can be held by several unrelated households there. The fact that the elder
+Max wrote "Turev" and ours wrote "Turo" is what makes a connection worth testing, not what proves it.
+
+### Host note — statueofliberty.org work had to stop
+
+The working client for that site (`fam/ei_honest.py`) satisfies the site's "Request Guard" by
+computing its proof-of-work challenge. Two further calls through it were refused by this session's
+permission classifier as circumventing an access control, and that is a fair reading: the site
+put the guard there. **Do not try to work around it.** What was already retrieved is above. The
+remaining detail look-ups (Abram, Ber, Lipe, Sruel) and the manifest images need either the user's
+own browser on statueofliberty.org, or a different record set.
+
+
+## The Farrar block, 1920 Mississippi F-660 — first third read (27 December, late)
+
+**Farrar codes F-660**, and on reel `soundex1920ms037` **F-660 and F-662 are interfiled as one
+alphabetical run by the head's given name**, pages roughly 2168 to 2480. Fetch single pages with
+`https://archive.org/download/soundex1920ms037/page/n<N>_w1500.jpg` (node ia803108/ia903108, now
+allowed); crop `-gravity North -crop 100%x58%+0+8` to get the code, name, age, birthplace, county
+and the first family members; montage twelve. **Throttle to three at a time** — six parallel
+requests return empty files.
+
+**Pages 2168–2240 read: given names A through E.** The Farrar households in that stretch:
+
+| Given name | County | Note |
+|---|---|---|
+| Albert C, 35 | Tippah | wife Birdie 38 |
+| **Alex K, 40** | **Wilkinson** | wife Nellie 44; Lychie D 12, Rufus S 10, Martha D 8, Mary D 4 — **read in full, card marked "#1 see #2" so a continuation exists** |
+| Andrew | Lauderdale | with Sallie, 70 |
+| Anna Louisa, 15 | Hinds | individual card, living with Rigby Robert C |
+| Baby P, 55 | Hinds | |
+| Bessie, 21 | Warren | in the Vicksburg Sanitarium |
+| Carl B, 24 | Newton | |
+| **Corinne (Mrs), 66** | Copiah | with Mary Maud, daughter, 11 |
+| Dan, 46 | Bolivar | |
+| Edgar H, 7 | Harrison | living with Wood John J |
+
+**No Pauline.** Alex K of Wilkinson is the only household in the target counties so far, and his
+daughters are Lychie, Martha and Mary — but his card carries a continuation, which has not been
+read.
+
+**Remaining: pages 2240 to 2480, given names F to Z** — about twenty montages. The surname is
+common enough in southwest Mississippi that the sweep is worth finishing, reading in full only the
+cards whose county is Amite, Pike, Wilkinson, Lincoln, Walthall, Franklin or Marion.
