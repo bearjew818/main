@@ -788,3 +788,64 @@ nearest documented Rechtmans.
 **Not searchable from here:** Ancestry and FamilySearch's record search both need an account, so two
 of the three independent transcriptions of the New York manifests remain unsearched. aad.archives.gov
 returns HTTP 403 to this client from its own server (not a network block) and was not worked around.
+
+
+## Audit of this project against the rules adopted on 27 December
+
+The rules were adopted after most of the work was done. This is an honest account of where the
+existing research does **not** meet them. Written so the gaps are visible, not buried.
+
+**Controls.** The file records roughly 130 findings and negatives and contains **one** control —
+the one written tonight. Every other recorded "not found" was taken on trust. Three can be
+retro-fitted from evidence already in hand, and they pass:
+
+- *Becky absent from the arrival index*: the same index returns fifteen Miropolsky women, so the
+  surname class is searchable. **Control passes; the negative stands.**
+- *No Rechtman in the Death Master File*: the same extract holds 1,806 Richman lines. **Passes.**
+- *Zero Sluggs in the Southbroom register*: a complete printed register is its own control. **Passes.**
+
+These have **no control and should not be relied on until they get one**:
+
+- 1910 Mississippi soundex F-653 holds no Farrand household — was any surname known to be in
+  Wilkinson County found on that film?
+- The 10,435 Isleño-surname profiles with none in Rapides before 1900.
+- Several Arizona and Find a Grave searches recorded simply as empty.
+
+**One false negative was caught this way and there may be others.** Combining `residence_place`
+with `birth_year_*` in the arrival index silently returns zero. Any negative produced with two or
+more filters set is suspect until re-run with one.
+
+**Five materially different avenues.** Most open questions have had two or three, and usually
+variations of one query rather than different record creators. Becky's arrival, for instance, has
+had the arrival index and nothing else — no naturalisation petition, no Certificate of Arrival, no
+sibling's record, no landsmanshaft, no departure list.
+
+**Three transcriptions.** Only the Statue of Liberty Foundation's has been searched. Ancestry's and
+FamilySearch's need accounts.
+
+**Daitch–Mokotoff on the rest of the family — not yet used in any search.** The codes:
+
+| name | code | note |
+|---|---|---|
+| Zuckerman, Zukerman, Sukerman | 459660 | |
+| **Cukierman** | **559660** | a *different* class — Polish spelling, never returned by a Zuckerman search |
+| **Gross, Grosz, Krausz, Kraus, Krause** | **594000** | **all identical** |
+| Grunfeld, Gruenfeld | 596783 | |
+| Markowitz, Markovitz | 695740 | |
+| Farrand, Ferrand | 796300 | |
+| Parfitt | 797300 | |
+| Slugg | 485000 | |
+
+The **Gross = Krausz** collision matters: Harry Gross's parents were Samuel **Gross** and Hermina
+**Krausz**, and no phonetic index can tell those two surnames apart. Any D-M search of that branch
+returns both families mixed together, and anyone who has relied on such a search may have merged them.
+
+**Ashkenazi naming — a hypothesis never tested.** Max and Becky's children are **David (1923),
+Bernice (1927), Albert (1931)**. In Ashkenazi practice a child is named for a *deceased* relative.
+So **Max's or Becky's father may have been a David who died before 1923**, and an Abraham or a
+Beila/Breindel may stand behind Albert and Bernice. This is a hypothesis for generating searches,
+never evidence — but it has not even been used to generate one.
+
+**Not yet tried at all:** Hebrew gravestone inscriptions (which name the father) for anyone in this
+family; landsmanshaft records for Miropol or Ostropol; manifest margin marks and the Record of
+Detained Aliens; the USCIS C-File; the NUMIDENT lookup.
