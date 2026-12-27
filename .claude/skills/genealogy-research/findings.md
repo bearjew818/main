@@ -734,3 +734,21 @@ Also searched and found nothing: male Rechtman/Rechtmann/Rachtman arrivals born 
 people, none named Max, Mordche or Motel, none from Turow. And the New York marriage index holds no
 Max Rechtman marrying a Fanny, in any year from 1888 to 1937, in Kings or Manhattan — so the elder
 Max, whose 1942 next-of-kin is "Fanny", married before emigrating or outside New York.
+
+## The SS-5 / NUMIDENT route — not yet tried, and it should be first (27 December)
+
+The Social Security application form **SS-5 asked for the applicant's father's full name and his
+mother's full maiden name**, and those fields survive in the federal **NUMIDENT** file. For an
+immigrant whose parents never left Europe this is often the only American record that names them.
+
+**Max Rechtman will have one**: he was employed in the Manhattan garment trade when numbers were
+issued in 1936–37. Until now his application could not be told apart from the five other Max
+Richmans and Max Rechtmans of Brooklyn. The 1942 draft card fixes that — **born October 1893,
+Turo, Russia, wife Rebecca, 236 Blake Avenue**.
+
+Access: `aad.archives.gov` is blocked from this environment and FamilySearch's NUMIDENT collection
+needs a signed-in account, which the user has. **Ask the user to run that one search.** The same
+applies to Becky (Rebecca Marapolsky, born about 1900) and to Albert.
+
+Blocked or empty tonight: archive.org holds no Turover landsmanshaft directory and no general
+directory of New York Jewish burial societies; JOWBR and BillionGraves are not reachable here.
