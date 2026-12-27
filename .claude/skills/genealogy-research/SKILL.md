@@ -74,6 +74,83 @@ cannot filter by state. Download from the item's own `iaNNNNNN.us.archive.org` h
 - `www.wikitree.com/api.php` (not `api.wikitree.com`): `action=getPeople` with enumerated keys
   `Surname-1 … Surname-N` works as a surname search; `action=getBio` returns cited sources.
 
+## Reading a user-edited tree honestly
+
+FamilySearch Family Tree is crowd-edited. These five facts decide how much any claim in it is worth,
+and all five were learned by auditing published work and finding it wrong.
+
+1. **`sources` is a PERSON-level count; there is no relationship-level sourcing.** A man with
+   twenty-six sources can have a completely unevidenced father. What rescues this: FamilySearch
+   titles relative-derived records `"<Parent> in entry for <Child>"`. **A title in that form is
+   evidence of the link.** Many sources and no such title means many records about him and nothing
+   tying him to his alleged parents.
+2. **`sourceList` is hard-capped at 3**, however large `sources` is. So for weakly-sourced people —
+   exactly the ones in doubt — the list you see is complete, and for well-sourced people it is a
+   sample. No endpoint returns the rest.
+3. **`"Legacy NFS Source: …"` is not a record.** It is a New FamilySearch legacy submission: someone's
+   typed-in family file. Treat it as zero evidence.
+4. **Angle brackets mean estimated.** `<1680>`, `<Westbury, Wiltshire>` flag a guess, not a register
+   entry. A pivotal ancestor whose birth is bracketed has never had a baptism found.
+5. **Place names are machine-standardised and the standardiser is wrong often.** Three instances in
+   one family: Newcastle, Glamorgan became County Limerick, Ireland; Hanover Township, Luzerne became
+   Hanover, York County; Llangattock, Breconshire became Llangattock-Vibon-Avel, Monmouthshire. A
+   place that sits far outside a family's otherwise tight geography is more likely mis-mapped than
+   true. Check it against the parish of the *source collection* — a Brecknockshire register cannot
+   hold a Monmouthshire marriage.
+
+**Grade links, not people.** Audit each parent-child join separately and give it
+CONFIRMED / PLAUSIBLE / DOUBTFUL / WRONG with the evidence. Then state where the line stops being
+safe. Cutting a generation is cheap; publishing a fiction is not.
+
+**An independent tree declining a link is a real signal.** WikiTree showing `Father=0, Mother=0`
+where FamilySearch asserts a parent means a second body of editors looked and didn't buy it. But
+agreement between the two is weak evidence — both draw on the same IGI/NFS submissions.
+
+**Read the census "children born / living" columns before pruning apparent duplicates.** A mother
+recorded as having borne eight with three living explains two "Celia"s and two "Mary"s: names were
+reused after infant deaths. Those are real children, not duplicate records.
+
+## Reading page images without a login
+
+- **FamilySearch record images, no account:** `ark:/61903/…` is 403, but the image behind any source
+  on a *published* tree person is open:
+  `https://ancestors.familysearch.org/service/tree/tree-data/published/sources/<PID>/images/i/<N>/image.jpg`
+  with N = 0,1,2 in `sourceList` order. Full-resolution US census and county records. **UK records
+  return 403.** A body under ~5 KB means no image.
+- **NARA catalog without an API key:** `https://catalog.archives.gov/proxy/records/search?q=…&rows=N`
+  returns Elasticsearch JSON with `digitalObjects[].objectUrl` pointing at direct JPEGs. The 1940
+  enumeration-district *descriptions* are in there too, and each gives the district's boundary
+  streets **and the 1930 district it came from** — a free, backwards ED finder.
+- **archive.org without the blocked mirrors:** `https://archive.org/cors/<identifier>/<filename>`
+  serves item files from the allowed host where `/download/` 302s to a refused `iaNNNNNN` node.
+  Resume big files with `curl -C -` and verify before trusting: a truncated PDF opens and then
+  throws "Stream has ended unexpectedly".
+
+## Finding one household inside a 1,000-page census reel
+
+The complete 1930 US census microfilm is free on archive.org as per-reel items, and each item's
+`description` metadata **lists exactly which enumeration districts are on that reel** — so the ED
+number maps to a reel in one metadata call. Then, in the reel PDF:
+
+1. Render page headers at 60 dpi, crop the top 16%, label each with its page number and montage them
+   one per row — eight pages per image. Binary-search the ED number printed top right.
+2. Inside the district, crop a narrow vertical strip at x 7–20% (the street column) and montage
+   twelve per image to find the street.
+3. Then render that page in full.
+
+Budget roughly four image reads to find a district and two or three more to find a street. **Confirm
+the district actually covers your address before downloading half a gigabyte** — an inferred ED cost
+a 536 MB download that turned out to be the wrong neighbourhood entirely.
+
+## Welsh and English parish geography
+
+Lewis's *Topographical Dictionary of Wales* (1834) is on archive.org — `topographicaldic11lewi` (A–L)
+and `topographicaldic12lewi` (L–Z) — and gives every parish's **hundred**, which is what resolves
+ambiguous place names. Welsh parishes are often indexed under their English name (Llansanffraid-ar-Ogwr
+appears as "St Bride's Minor"), so search both. Phillimore's *Wiltshire Parish Registers: Marriages*
+(14 volumes) is also there and prints complete registers — a surname absent from a complete printed
+register across 265 years is a disproof, not a gap.
+
 ## Reasoning rules
 
 1. **A child born before the marriage is not a contradiction.** Ordinary sequence. Never treat
