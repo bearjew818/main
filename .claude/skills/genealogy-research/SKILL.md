@@ -186,6 +186,42 @@ Also worth keeping from that skill:
   audit run on this project has overturned something.
 - **Go sideways.** When a line stops, follow siblings, witnesses and neighbours, and the next town.
 
+## Jewish families: three routes most searches miss
+
+Adapted from the **genealogy-research** skill by anihakutin
+(https://github.com/anihakutin/genealogy-research-skill), whose Jewish-genealogy reference is worth
+reading whole.
+
+**A Hebrew gravestone usually names the father.** The formula בן (ben, son of) or בת (bat, daughter
+of) gives the deceased's father's Hebrew given name — often the only record of a parent who never
+left Europe. Transcribe the whole stone, Hebrew and Latin lines both, before interpreting, and do
+not mistake an honorific or a Kohen/Levi designation for a surname. The stone may have been cut
+years later by an informant who was wrong, so check the father against other records. For an
+immigrant whose parents stayed behind and died abroad, **the gravestone is frequently the only
+route to the previous generation.**
+
+**Landsmanshaftn — hometown societies.** Immigrants from one town formed burial and benefit
+societies, and those societies bought **cemetery plots in a block**. So the people buried around an
+immigrant are often from his town, sometimes his kin. Society records — membership lists, minutes,
+burial sections, lot cards — survive in archives and are an under-used route from a town name to a
+family. **When a record finally gives a town, look for that town's society.**
+
+**Ashkenazi naming.** A child is commonly named for a deceased relative. The given names of the
+children are therefore a hypothesis — never proof — about the grandparents' names. Several children
+may share a name when an earlier one died.
+
+Also: keep every form of a name (Yiddish, Hebrew, Russian, Polish, German, anglicised), search both
+name orders, and remember that a person's secular and religious names may be unrelated. Where a
+religious marriage was not registered civilly, children can appear under the **mother's** surname.
+
+**Before declaring a dead end, try five materially different avenues** — and "different" means a
+different *record creator*, not five spellings of one query. Vary across: name and script variants;
+original civil and religious registers, including the neighbouring jurisdiction; the records of
+siblings, parents, spouses and witnesses; a different class of record altogether (school, work,
+burial, military, directory); and later sources such as immigration files, testimony, probate and
+land. Record the routes that were blocked, with the reason. If five genuinely applicable avenues
+do not exist, say so rather than claiming the search was exhaustive.
+
 ## Running several agents
 
 - **Split the work, not the site.** One agent per website; different agents on different websites.
