@@ -752,3 +752,39 @@ applies to Becky (Rebecca Marapolsky, born about 1900) and to Albert.
 
 Blocked or empty tonight: archive.org holds no Turover landsmanshaft directory and no general
 directory of New York Jewish burial societies; JOWBR and BillionGraves are not reachable here.
+
+## Daitch–Mokotoff codes, and the Rechtman sweep of the published tree (27 December)
+
+A stdlib D-M implementation is at
+`/tmp/claude-0/s/546360136021/scratchpad/fam/dm.py` (rewrite it if the scratchpad is cleared).
+
+| name | code |
+|---|---|
+| Rechtman, Rechtmann, Rachtman | **953660** |
+| Richman, Reichman | **956600** |
+| Marapolsky, Miropolsky, Maropolsky, Mirapolsky | **697845** |
+| Margolsky | 695845 — a *different* name; earlier Margolsky hits were noise |
+
+**Rechtman and Richman are in different D-M classes.** Any site that searches by D-M code — JewishGen,
+FamilySearch's phonetic option, JRI-Poland — must be queried under **both** codes for this man.
+A single-code search has never been able to return both halves of his own name.
+
+**Sweep of all 4,662 FamilySearch published-tree sitemap shards for rechtman/rachtman/rechtmann:**
+about 60 slugs, most of them Trachtman false positives. **No Max Rechtman born October 1893, and
+nobody from Turov.** This family is not in the published tree.
+
+Two substantial families did surface, both of whose profiles are titled "Richman Rechtman", both
+from **Ostropol, Volhynia**:
+- **Samuel Richman Rechtman 1869–1942** (L5Y2-BH4) × **Bessie Pesia Richman Rechtman 1873–1958**
+  (L5Y2-BHK), to Newark. Her parents: **Moses Rechtman 1840–1895** (L5YR-BJV) and Chaya (L5YT-MVS).
+  Her siblings: Mendel 1855, Israel Ber Reichman 1863, David 1868, Shifra 1880.
+- **Harry Richman 1870–1930** (L5YR-THM) × Nekhama Gilik, to Philadelphia, eight children 1895–1905.
+
+**No link to this family is claimed or implied** — a shared surname is not a relationship, and these
+are Ostropol, not Turov. Recorded because they independently show the Richman/Rechtman alternation
+within one household was commonplace, and because if a Turov connection ever appears these are the
+nearest documented Rechtmans.
+
+**Not searchable from here:** Ancestry and FamilySearch's record search both need an account, so two
+of the three independent transcriptions of the New York manifests remain unsearched. aad.archives.gov
+returns HTTP 403 to this client from its own server (not a network block) and was not worked around.
