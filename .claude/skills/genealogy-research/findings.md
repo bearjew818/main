@@ -939,3 +939,218 @@ had three or four names** — a Hebrew *shem hakodesh*, a Yiddish *kinnui*, a Ru
 and later an American one. A man circumcised Zvi is Hirsch at home, Grigory in a revision list and
 Harry in Brooklyn. Also, Russian records before 1918 use the old orthography (ѣ, і, ъ, ѳ) and
 Julian dates: Belarus jumped 31 January → 14 February 1918.
+
+---
+
+## Pauline Beverly Farrand's parents — 1920 soundex run, 27 December
+
+Brief: find her parents via the 1920 Mississippi soundex F-653, standing hypothesis the
+Wilkinson County Farrands of Francis C. Farrand. **Not found. Both the F-653 and the M-653
+sections of the 1920 Mississippi soundex were read end to end and neither holds her.** The
+standing hypothesis is now disproved, not merely unconfirmed. Details below so nobody repeats it.
+
+### METHOD — how to work an archive.org census-soundex reel (promote to SKILL.md)
+
+1. **The reel's code range is in the item metadata field `volume`, not `description`.**
+   `description` is the useless boilerplate "Census cards arranged by sound of name / Microfilm"
+   on every reel. `volume` reads e.g. `Mississippi 1920 Reel 37. F-652 L.A.--G-200 Myrtle.`
+   One call gets all 123 reels at once — no need to fetch metadata per item:
+   ```
+   https://archive.org/advancedsearch.php?q=identifier:soundex1920ms*
+     &fl[]=identifier&fl[]=volume&rows=200&output=json
+   ```
+   Same pattern works for `soundex1910ms*` (118 reels) and `soundex1920la*` (135 reels).
+2. **Range ends are CODE + GIVEN NAME, because that is the filing order**: soundex code, then
+   the **given name of the head of household**, alphabetically — *not* surname. Two cards reading
+   "Franklin, Leon" then "French, Lonnie" are in order (Leon < Lonnie), which looks wrong until
+   you realise the surname is ignored.
+3. **Adjacent codes with few cards are interfiled into one alphabetical run.** On MS 1920 reel 37,
+   F-653 and F-654 are one sequence by given name; on reel 79, M-651/652/653/655/656/660 are all
+   one run. So you cannot stop at the first card of a neighbouring code — read the whole run.
+4. **One card per PDF page.** The code is handwritten top-left; surname, given name, VOL, ED,
+   SHEET, LINE on the first line; colour, age, birthplace, county, city, street next; then either
+   `OTHER MEMBERS OF FAMILY` (a table: name, relationship, age, birthplace) or, for someone living
+   under a different surname, `ENUMERATED WITH <head>` + `RELATIONSHIP TO ABOVE`.
+5. **Two-stage search, ~6 image reads to find a code block in 6,000 pages.** Stage one: render
+   single pages at 100 dpi cropped to the top strip `(0.13, 0.08, 0.93, 0.30)` and binary-search
+   the code. Stage two: a grid montage of that strip, 2 columns × 20 rows = 40 cards per image,
+   crop `(0.13, 0.085, 0.72, 0.26)` at 75 dpi, reads surname + given name for a whole block.
+   To scan codes only, crop `(0.14, 0.075, 0.46, 0.215)` at 90 dpi, 4 columns = 100 cards per
+   image. Full card, for the family table: crop `(0.12, 0.07, 0.95, 0.78)` at 100-115 dpi,
+   3-4 cards per image.
+   Scripts left at `/tmp/claude-0/s/546360136021/scratchpad/bin/peek.py` (named pages) and
+   `bin/scan.py` (page range, grid) — both take the PDF path as argv[1].
+6. **`archive.org/cors/<id>/<file>` is still the only working download path**, and it works
+   reliably with `-C -`; the reel PDFs arrive at exactly the byte size the metadata states.
+   **Single-page extraction from the `_jp2.zip` does NOT work**: `/cors/<id>/<id>_jp2.zip/<member>`
+   302s to `view_archive.php` on an `iaNNNNNN` host, which is refused. You must take the whole PDF.
+   Reel PDFs here ran 100-242 MB and downloaded at roughly 6 MB/min, i.e. 15-40 minutes each.
+7. **The soundex gives an individual card to every person living under a surname different from
+   the head's.** This is the single most useful property for finding a child: if the person you
+   want was living with grandparents, a step-father, an aunt or an employer, they have **their own
+   card filed under their own given name**. So "no card for the given name X anywhere in code C"
+   rules out that person under that code *regardless of whose household they were in* — a far
+   stronger negative than "no household of surname Y".
+
+### What was searched, and found empty
+
+**1920 Mississippi soundex, F-653 — `soundex1920ms037` (reel 37, F-652 L.A.--G-200 Myrtle),
+157,841,633 bytes, 5,968 pages. The F-653/F-654 run is pages 684-787 (104 cards); F-652 ends at
+p.683, F-655 begins at p.788. Every card read.**
+- **No Farrand, no Ferrand, no Farrar anywhere in it.**
+- **No card for anyone named Pauline.** The given-name run goes Pasquale (762) → Peter (764) →
+  Phillamena (765). By point 7 above this rules her out of the whole code, whoever she was living
+  with.
+- The only Farrand-like surnames in the code are a **north-Mississippi "Farned" family** —
+  Edgar 28 (Tallahatchie, son-in-law of John Knight), Alene 21 (Tallahatchie, daughter of John
+  Knight), James E 28 (Washington Co., Greenville, boarder), James W 42 (Chickasaw, wife Ruth 37
+  Louisiana, children Rhoten 14, Blanche 6, Richard 5, Henry 4), Lonnie H 29 (Chickasaw, wife
+  Elza C 71 Texas), M.C. 34 (Panola, Pope, wife Eula E 26, John R 9, Virgie 5, Louise 2),
+  Robert O 35 (Chickasaw, wife Lilian 25, Robert 7, Louise 5), Robt 49 (Tennessee-born, Benton
+  Co.), and "Forned, James" 79 (Alabama-born, Tallahatchie) — plus **Hancock County**'s
+  "Ferrandon, Henry A." 55 and wife Elise M 49, both born **Louisiana**, Bay St Louis, no
+  children, and "Frandson, Peter" 46, born Denmark, Logtown. **None is in southwest Mississippi
+  and none contains a Pauline.**
+- **The Forehand families are also F-653** and were checked on the chance that "Farrand" is a
+  corruption of Forehand: Clarence (Harrison, Biloxi), George (Jackson), James E (Rankin,
+  Pelahatchie), James L (Harrison, Gulfport), Julius (Jackson), William J (Harrison, Biloxi),
+  William W (Jackson). **All Gulf Coast or central; no Pauline in any of them.**
+
+**1920 Mississippi soundex, M-653 — `soundex1920ms079` (reel 79, M-625 R.L.--N-142 Winnie),
+100,055,027 bytes, 5,968 pages. The M-651/652/653/655/656/660 run is pages 5155-~5356; N-000
+begins ~5357. Every M-653 card read.** Rationale: her Social Security file spells the surname
+**Meriand**, which codes M-653, not F-653.
+- **No card for anyone named Pauline** in the whole run: Otis (5300) → Pearly (5301) →
+  Percy (5302) → Pete (5303) → Preston (5304).
+- Every M-653 household, with colour and county: Morant A.B. (B, 41, Warren); Morant Alfred
+  (B, 21, Bolivar); Morant Bertha (B, 20, Bolivar); **Meranto Charles (W, 46, b. Italy, Sharkey
+  Co., Anguilla — wife Rosalie 32 Italy, Sam 13, Rosa 9, Josephine 6, John 3)**; Morant David R.
+  (B, 53, Alabama, Vicksburg — **wife Pauline E., 41, b. Louisiana**, daughter Marie 21,
+  mother-in-law Katie Clinton 58; *this is the only Pauline in the code and she is the wrong
+  race, age and birthplace*); Marmaduke George (W, 25, b. Greece, Oktibbeha, lodger); Morand Geo
+  (B, 45, b. Louisiana, Tallahatchie, wife Lizzie 56); Morant Jack (B, 40, Issaquena);
+  Merrinethar Jim (B, 40, Louisiana, Bolivar); Morant John Rev. (B, 44, Alabama, Vicksburg);
+  Morant John (B, 26, Washington); Morant Rena M. (Mu, 6, Leflore); Moranto Sam (W, 36, Italy,
+  Leflore); Mereweather Sarah (Mu, 37, Harrison, Gulfport); "Mary Antonia, Sister" (W, 74,
+  Madison, Canton, a nun at a private school); **Meranto Tony (W, 58, b. Italy, Sharkey,
+  Anguilla — wife Theresa 49 Italy, Sam 19 La., John 17 La., Charles 14, Mattie 11)**;
+  Marmon Willie (B, 65, Lee, Tupelo).
+- **M-653 in 1920 Mississippi is Morant (Black, Delta and Warren counties), Morand, Mereweather,
+  Marmon, and two Italian Meranto households in Sharkey and Leflore.** There is no white,
+  Mississippi-born M-653 family anywhere near Pike, Amite, Lincoln or Wilkinson. **The "Meriand =
+  her maiden name" hypothesis fails on this evidence.**
+
+**The Wilkinson County hypothesis is DISPROVED, by the 1900 census.** Frank Farrand's own 1900
+sheet (image via `.../published/sources/GSRD-6G7/images/i/0/image.jpg`) is **Amite County,
+Beat 3, 8 June 1900, household 201/201** — not Wilkinson — and reads: Farrand, Frank, head, W M
+**Sept 1842**, 57, M 31, b. **Louisiana**, father Mississippi, mother Mississippi, Farmer;
+**Sarah A.**, wife, W F Oct 1847, M 31, **8 children born / 2 living**, b. Mississippi;
+**McLean, Mary L., daughter**, W F Aug 1871, 28, widowed, 0 born / 0 living; Ashley, Alice,
+1st cousin, 11. **Only two of their eight children were alive in 1900 and both were daughters**
+(Mary Louise b.1871, the widowed Mrs McLean here, and Armenia Minnie b.1875, married and gone).
+Frank therefore had **no surviving son** who could have fathered a child in 1909, and he himself
+died in 1905. Francis C. Farrand cannot be Pauline's grandfather through a son. Note also that he
+was born in **Louisiana**, whereas the 1930 census says both of Pauline's parents were born in
+Mississippi. Worth keeping, though: the Farrands were in **Amite County**, the Grays' county, in
+1900 — so a collateral Farrand connection to the Grays is still possible, just not this line.
+
+**1930 census re-read and confirmed** (`.../sources/LRG1-J5R/images/i/0/image.jpg`): Pike County,
+**McComb City, Ward 2 (pt), Beat 4, ED 57-11, sheet 4B, enumerated 4-5 April 1930 by Mrs. Lola
+Alford**, dwelling —, family **82**, lines 77-79: **Gray, Eddie**, head, rents $18, M W **30**, M,
+Mississippi/Mississippi/Mississippi, **Brakeman, Railroad**; **Pauline**, wife, F W **20**, M,
+Mississippi/Mississippi/Mississippi, no occupation; **Ed. Jr.**, son, M W **8/12**, Mississippi.
+Two things worth having: this enumerator **left the "age at first marriage" column (col. 15)
+blank** for the Gray, Leddy and Welch households, so 1930 does **not** date the marriage; and the
+next household, family 83, is **Leddy, John 26, wife Pauline 21, John Jr 1 4/12** — a second
+young Pauline next door, husband also a railroad brakeman on the same industry code 8677. Do not
+mistake one for the other; the age, husband and child all differ.
+
+### Other things established or closed on this pass
+
+- **WikiTree has no Mississippi Farrand or Ferrand at all.** `action=getPeople` with keys
+  `Farrand-1..20` and `Ferrand-1..10` returns 23 profiles: Yorkshire, Michigan, Minnesota,
+  Indiana, Connecticut/New Jersey colonial, and one French. Nothing in the South.
+- **The son's Philadelphia marriage index entry does NOT name his parents.** Image read
+  (`.../sources/GDR7-6CS/images/i/1/image.jpg`): it is a two-column groom/bride index — the name
+  in parentheses is the **spouse's** surname, not the mother's. The entry is
+  **"875943 GRAY (GROSS) EDWARD, D.E."**, i.e. licence **no. 875943**, Philadelphia, c.1949-50.
+  **That licence *application* would name both sets of parents and so would give Pauline's own
+  parents' names** — it is now the single best document outstanding on this question, and it is
+  a Philadelphia City Hall record, not a Mississippi one.
+- **Pauline's NUMIDENT source carries no image** (`images/i/1` → 404; `i/3` → 400, so only three
+  slots and only the 1930 census has an image). FamilySearch's index entry for it would carry
+  father's name and mother's maiden name, but there is no login-free route to the index entry —
+  only to images of sources attached to published people.
+- **NARA's NUMIDENT bulk data is not on archive.org** (5 hits for "numident", none of them the
+  dataset) and the catalog `proxy/records/search` endpoint does not support `naId:` as a field
+  filter — `q=naId:2238475` just fuzzy-matches unrelated file units. No bulk route found.
+- **Orleans Parish Marriage Records Index**: Louisiana SoS confirms it is public for marriages
+  more than 50 years old, so a 1928 Orleans marriage is searchable — but the database lives on
+  `coraweb.sos.la.gov`, which this container's proxy refuses (`www.sos.la.gov` itself is fine; the
+  search is an iframe to coraweb). Likewise `nutrias.org` (New Orleans Public Library),
+  `www.mdah.ms.gov` and `www.louisiana.gov` are refused. **If any one host is to be allowed for
+  this question, make it `coraweb.sos.la.gov`.**
+- **The 1950 census index is not usable for her.** `1950census.archives.gov/api/search/?state=FL
+  &county=Duval&name=Pauline+Gray` returns 239 OCR-fuzzy hits with no Gray among the highlighted
+  names. It is OCR of handwriting, so this is a weak negative, not a real one.
+
+### What I would do next, in order
+
+1. **Philadelphia marriage licence application no. 875943** (Edward E. Gray × Roslyn Gross,
+   c.1949-50). Names the groom's father and his mother's maiden name. This is the cheapest
+   document that would settle Pauline's surname definitively, and the number is now known.
+2. **Orleans Parish marriage index, 1928-29**, for Gray × Pauline — needs `coraweb.sos.la.gov`.
+   The son was born in New Orleans in July 1929, so a New Orleans marriage in 1928 is likely.
+3. **Louisiana 1920 soundex F-653 = `soundex1920la044`** (reel 44, F-652 N. - G-163 Willie,
+   101,500,215 bytes) and **M-653 = `soundex1920la126`**. If the family was in Louisiana in 1920
+   — which the New Orleans birth hints at — this is where they are. *This reel was downloading
+   when my run ended; nobody has read it yet.*
+4. **1910 Mississippi M-653 = `soundex1910ms075`** (reel 75, M-625 N.--N-160, 241,636,116 bytes).
+   *Also downloading when my run ended, not yet read.* Note the 1920 M-653 result above makes a
+   hit here unlikely, since the same families would largely appear.
+5. **Pike County, Mississippi marriage records c.1928.** Not online free anywhere I could reach.
+   A Mississippi county marriage licence of that date names the bride's age and often her parents.
+6. Treat **"Meriand" as possibly a later married name, not a maiden name.** She left Edward Gray
+   and took the boy to Jacksonville; a Social Security record carries the name last used, so
+   "Meriand" may be husband number two. If so, every soundex search on M-653 for her *parents*
+   is misdirected by construction, and the only routes left are the marriage records above.
+
+### Mistakes and corrections from this run
+
+- I assumed the reel-to-code map would be in the item `description`, as SKILL.md says it is for
+  the 1930 population reels. For the soundex reels it is in `volume`; `description` is boilerplate.
+- I first read the F-653/F-654 interfiling as a filing error, and nearly reported the block as
+  ending early at the first F-654 card. It is deliberate: low-volume adjacent codes share one
+  alphabetical run.
+- I tried to pull single pages out of `_jp2.zip` to avoid the 158 MB download. It 302s to a
+  blocked host. Budget for the whole PDF.
+
+## Emma Bass and the 1870 Rapides Parish census — started, not finished (27 December)
+
+**Where the reel is.** The 1870 Louisiana population schedules are free on archive.org as
+`populationschedu05NNcens`, where NN is the NARA reel number. Every item's description carries the
+whole reel list, so one fetch maps the state. **Reel 528 = Rapides, Richland, Sabine and St.
+Bernard Parishes**, item `populationschedu0528cens`, 886 pages, served from ia600103/ia800103.
+Header sampling puts **Rapides Parish at pages 1 to about 450** (p20 Alexandria, p200 Calcasieu
+Ward, p400 Rapides Ward, p500 already Richland). There is **no OCR** — the hOCR search text is an
+empty file — and **no soundex exists for 1870 at all**, so this is a page-by-page read.
+
+**Method that works:** fetch single pages without downloading the 251 MB reel, using
+`https://archive.org/download/<id>/page/n<N>_w1700.jpg`, then
+`convert -crop 20%x80%+170+230` to take the name column, and montage eighteen at 285px wide. The
+names are legible at that size.
+
+**Progress: pages 30–53 read. No Driver, Hicks or Bass household.** About 425 pages remain.
+
+**A caution before anyone spends a day on it.** Lula was born in Rapides in August 1862 but
+**married in Amite County, Mississippi, in May 1878**, and her 1880 residence is Beat 1, Amite. The
+family therefore crossed into Mississippi somewhere between 1862 and 1878, and **may already have
+been there in 1870** — in which case this reel does not hold them. Before grinding the rest, it is
+worth testing Mississippi: Lula's own 1880 household is in the 1880 Mississippi soundex (she had a
+baby, Carrie, born 1879, so the household qualifies for indexing), and her entry gives her parents'
+birthplaces.
+
+**Also checked and empty:** the published FamilySearch tree holds **26,539 Bass profiles, 132 named
+Emma, and not one born in Louisiana about 1840**. The six nearest by date are from Indiana, Maine,
+Georgia, Virginia and New York. The control passes — the sweep plainly finds Emmas — so the
+negative is real: **Emma Bass of Rapides exists only as an unsourced stub attached to her daughter.**
