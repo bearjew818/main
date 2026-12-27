@@ -1154,3 +1154,35 @@ birthplaces.
 Emma, and not one born in Louisiana about 1840**. The six nearest by date are from Indiana, Maine,
 Georgia, Virginia and New York. The control passes — the sweep plainly finds Emmas — so the
 negative is real: **Emma Bass of Rapides exists only as an unsourced stub attached to her daughter.**
+
+## Becky's naturalisation found; Max's is not in any digitised New York index (27 December)
+
+**FOUND — Rebecca Rechtman.** NARA naturalisation index card, naId **73529816**, image
+`M1164-Pet_Index_EastDistOfNY.../M1164_110/images/1823.jpg`: **RECHTMAN, REBECCA, 236 Blake Avenue,
+Brooklyn, age 43, admitted 7 January 1944, US District Court Brooklyn, petition 387774, certificate
+5732478, alien registration 2180898.** Signed by her. The address identifies her beyond doubt and
+the age gives a birth year of about 1900.
+
+**This retracts an earlier entry.** Her petition had been recorded as "EDNY volume 1051 number
+291454, 1940". Wrong. Next documents: the petition itself (EDNY 387774, NARA New York) and the
+**1940 Alien Registration form behind A.R. 2180898** (USCIS) — both state her exact birthplace,
+ship and arrival date.
+
+**NOT FOUND — Max.** Searched to exhaustion across every digitised New York index:
+
+- **EDNY federal index, 1906 onward.** Five Rechtmans — Samuel, Bronia, Ethel, Eva, Rebecca — and
+  **no Max**. Three Max Richmans admitted before 1940, all three cards read: 19 June 1928, age 24,
+  **no wife and no children**; 25 February 1930, age 32, 260 Siegel Street; 14 January 1936, age 38,
+  195 Roebling Street. Ours was born October 1893 and married with children from 1922. None fits.
+- **M1674, the soundex to petitions filed in ALL New York City courts — federal, state, Common
+  Pleas, Superior, Supreme and county — 1792 to 1906.** Roll M1674-0224 covers R-254 to R-263.
+  Within a code the cards are filed by **given name**; the Max section sits at images ~650–670 and
+  holds Roseman Max (1892), **Richman Max (8 March 1901, salesman, German)**, Richman Michel (1904),
+  Reickman Morris (1893), Rechman Moses. The latest card in the run is January 1906.
+  **Control passes — the index plainly holds Max Richmans — so the negative is real.**
+
+**Conclusion: no New York court index that has been digitised contains him.** What is left: the
+**Kings County Supreme Court**, which naturalised until 1929 and whose index is with the county
+clerk, not NARA; a court outside New York; or an inaccurate census entry. Note that these cards are
+unusually rich — court, date, volume, address, occupation, birth date, former nationality, date of
+arrival and the witnesses' names and addresses — so finding his is worth real effort.
