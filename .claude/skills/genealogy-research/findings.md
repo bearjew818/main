@@ -849,3 +849,37 @@ never evidence — but it has not even been used to generate one.
 **Not yet tried at all:** Hebrew gravestone inscriptions (which name the father) for anyone in this
 family; landsmanshaft records for Miropol or Ostropol; manifest margin marks and the Record of
 Detained Aliens; the USCIS C-File; the NUMIDENT lookup.
+
+## Controls run, and the David hypothesis tested (27 December, later)
+
+**Control on the 1910 Mississippi soundex — the negative does NOT hold.** The reel
+`soundex1910ms035` (349 MB, **5,959 pages**) is genuine and readable: F-652 cards (Franklin) run
+from about page 40 to past page 900, **F-653 occupies roughly pages 1000–1225**, F-654 begins near
+1230 and F-655 (Freeman) by 1245. So the section exists and is findable. **But within a soundex
+code the cards are filed by GIVEN name, not surname** — so finding "Farrand" means reading every
+card across ~275 pages. The agent that reported "1910 F-653 contains no Farrand household" died
+mid-task and there is no evidence it read them. **Reclassify that from a negative to "not
+searched".** Anyone resuming: pages 1000–1225 of that reel, twelve-up montages, ~23 sheets.
+
+**Controls that pass, retro-fitted:** Becky absent from the arrival index (same index returns 15
+Miropolsky women); no Rechtman in the Death Master File (same extract holds 1,806 Richman lines);
+no Sluggs at Southbroom (complete printed register is its own control).
+
+**The Ashkenazi naming hypothesis, tested.** Prediction: Max and Becky's first child David (1923)
+should follow the death of a David close to the family. Result: **no David Rechtman** in the New
+York City death index, but **David Richman, 64, died Kings County 16 February 1923, certificate
+3720** — born about 1859, the right generation for Max's father, dying in Brooklyn in the same year
+the baby was born. A fulfilled prediction is evidence, not proof; there were many David Richmans.
+**A 1923 Brooklyn death certificate names the deceased's parents**, so cert 3720 decides it.
+
+**A much stronger find from the same sweep.** The New York City death index contains exactly **one
+Marapolsky, ever**: **Louis Marapolsky, 54, died Kings County 7 November 1932, certificate 21546**,
+born about 1878. One death of a very rare surname, in Becky's own borough, in the years she lived
+there. By age he is more plausibly her **brother** than her father. **A 1932 Brooklyn death
+certificate names the deceased's parents** — so if the relationship holds, that single page gives
+**Becky's mother and father**. Cheapest route into her side of the family; Municipal Archives.
+
+Also recorded, Rechtman deaths in Kings County of the parental generation, none yet connected:
+Frank 62 (22 Jul 1922), Bessie 56 (8 May 1915), Gitel 67 (20 Apr 1932), Rivka 65 (28 Dec 1932),
+Rubin 77 (18 Aug 1941). And Miropolsky deaths: Samuel 74 (Queens, 12 Sep 1929), Abraham 59 (Bronx,
+23 Aug 1939).
