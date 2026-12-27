@@ -1186,3 +1186,42 @@ ship and arrival date.
 clerk, not NARA; a court outside New York; or an inaccurate census entry. Note that these cards are
 unusually rich — court, date, volume, address, occupation, birth date, former nationality, date of
 arrival and the witnesses' names and addresses — so finding his is worth real effort.
+
+## Moses Zuckerman found in 1942; absent from the 1900 index — scan completed (27 December)
+
+**FOUND.** Fourth Registration draft card, Kings County, folder *Zion, Samuel – Zywotko, Theodore*
+(naId 501069478), **image 2087**: **Moses Zuckerman, 201 Buffalo Avenue, Brooklyn, age 45, born
+1 June 1896, place of birth U.S.A., New York City**; next of kin **Bessie Zuckerman** at the same
+address; employer **Marlin Transport, 1887 Atlantic Avenue**; no telephone. Two other Moses
+Zuckermans registered in Kings County and are excluded: image 2085, born 25 March 1882 at
+**Vlodova**, Russia, of 2039 Strauss Street, wife **Sarah**; image 2083, born 25 September 1882 in
+**New York**, of 218 Linden Boulevard, wife **Pauline**.
+
+**He was American-born — his parents were the immigrants.**
+
+**No birth record.** The whole New York City birth index holds **one** Moses Zuckerman, born 30
+March 1902 in Manhattan. A soundex search of the births index for given name Moses under both
+Zuckerman (Z-265) and Cukierman returns nothing else. Home births in 1890s Brooklyn often went
+unregistered.
+
+**The 1900 census index, scanned end to end — and he is not in it.** Locating the block:
+reel `soundex1900ny763` runs Z-100 to Z-260; **Z-265 occupies images ~225 to ~355 of
+`soundex1900ny764`**, ending where Z-300 begins. Every card in that range was rendered and read —
+roughly a hundred Zuckerman, Zuckermann, Zickerman, Zugerman and Zuckerstein households, filed
+alphabetically by the head's given name, Abram through Wm.
+
+**No household anywhere in New York State has a son Moses born 1896 in New York.** Two have a son
+Moses, both excluded: Isaac Zuckerman of Suffolk Street, Manhattan, whose Moses was born September
+1879 in Russia, and Isidor Zuckerman of Essex Street, whose Moses was born January 1889 in Russia.
+Several households do hold a child born in 1896 — Heyman (Barnett, East 106th), David M (Emil,
+Greene Avenue, Brooklyn), Esther (Charles, Avenue C), Henry (Isaac, Suffolk Street), Abe (Max,
+Chrystie Street) — but none named Moses.
+
+**Control passes:** the scan plainly finds Zuckerman families in quantity, so this is a real
+negative, not a failed search.
+
+**What it leaves.** Either the household was indexed under a surname outside soundex Z-265 —
+**Cukierman codes C-265 and Sukerman S-265, and Daitch–Mokotoff puts Cukierman in a different class
+again (559660 against Zuckerman's 459660)** — or the boy was entered under a Yiddish or English
+given name rather than Moses, or the family was missed. **Next: the same block under C-265 and
+S-265, and the 1905 New York State census, which is closer to his birth than 1910.**
