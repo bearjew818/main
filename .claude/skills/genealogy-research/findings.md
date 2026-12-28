@@ -7644,3 +7644,391 @@ What I would change:
   family's "Mosowitz" may be **her mother's** maiden name.
 - **Correct the CLOSED block**: `1940census.archives.gov` is retired, and the M614 soundex runs
   in this file are capped at ~500 rows and incomplete.
+
+# ============================================================
+## BECKIE MARAPOLSKY'S PARENTS (chart 18 & 19) — the 1920 NEW YORK SOUNDEX
+## M-614 BLOCK HAS NOW BEEN READ END TO END. 28 December, Marapolsky-parents lane
+# ============================================================
+
+### What was done, and why it is the strongest negative in this lane
+
+American Soundex of **Marapolsky, Moropolsky, Maropolsky, Miropolsky, Maripulsky** is all
+**M-614** (M, r=6, p=1, l=4). The 1920 census soundex covers **every state**, and New York's is
+NARA M1578. One metadata call maps code to reel:
+`https://archive.org/advancedsearch.php?q=identifier:soundex1920ny*&fl[]=identifier&fl[]=volume&rows=1000&output=json`
+(cached at `/tmp/claude-0/s/546360136021/scratchpad/mar/ny1920all.json`). **There is no reel
+labelled M-614**: the labels jump M-610 → M-620, and M-611…M-619 are inside
+**`soundex1920ny549` — "M- 610 Thomas – M- 620 Arthur", 2,267 frames**. The reel PDF was already
+on disk at `/tmp/claude-0/s/546360136021/scratchpad/mar/r549.pdf` (52,596,507 bytes, exact byte
+match to the item metadata, `pdfinfo` clean). **No network was used to read it.**
+
+**The M-614 run is pages 832–1154 of that reel** — bounded by reading the code and head given
+name at the edges: p830 Murfitt William is the tail of **M-613** (whose run ends Thomas, Tony,
+Vincent, Vincenzo, Vito at pp818–830); p832 Morvel **Abraham** / Marble **Adrian** is the first
+**M-614**; p1154 Merrifield **Willis R** is the last; p1155 Marbourn is **M-615**.
+Filing inside the code is by the **head's given name, A–Z, surname ignored**, exactly as the
+skill file says, and the run is monotone (A 832-860 · C 872-883 · E 896-907 · F 920-943 ·
+G–H 944-967 · I–J 968-1003 · J–K 1004-1015 · L 1016-1039 · M 1040-1069 · N–P 1070-1087 ·
+R 1088-1111 · S 1112-1123 · T–V 1124-1147 · W 1148-1154).
+
+**Every one of pages 830–1159 was rendered and read** — 28 montages, 12 frames each, each frame
+cropped to x∈[0.145,0.62] full height at 150 dpi and resized to 430 px, 6 across × 2 down.
+Scripts left in place: `mar/batch.sh` (parallel render+crop), `mar/mk.sh` (montage a range),
+`mar/rl.sh` (montage an arbitrary page list). Rendering 341 pages takes ~90 s at `-P 8`.
+
+### THE RESULT — every Marapolsky-class card in the whole of New York State, January 1920
+
+| frame | card | detail |
+|---|---|---|
+| 972 | **Miropulsky, Hyman** | W 25, **Russia**, New York Co. (Manhattan). = the GGG groom *Miropolsky Hymen, Manh 11 Sep 1915 #20147*. |
+| **984–985** | **MARAPOLSKY, JOHN** | W **37**, born **Odessa**, arrived **1909**, **alien**; New York Co., New York City, **2171 Third Ave**; **Vol 283, E.D. 1367, sheet 13, line 8**. Household: **Marapol, Annie ~33, Odessa, alien; Lena 6; Gertrude 5; Nathan 1 1/12 — all three born New York; Kass, Isidore 36, Odessa, alien** (boarder/brother-in-law). |
+| 991 | **Miropolski, John** | W 24, arrived 1912, alien; Vol 2, E.D. 34, sheet 6, line 20. Birthplace reads Austria/Bukovina, not Russia. |
+| **1030** | **MARIPULSKY, LOUIS** | W **37**, **Russia**, arrived **1909**, **"Pa" (first papers)**; New York Co., New York City, house **282**; **Vol 221, E.D. 325, sheet 2, line 75**. Household: **Mittie/Millie 35; John 10; Anna 7; Ethel 5**. |
+| 1059–1060 | **Miropolsky, Meyer** | W 36, **Russia**, arrived **1904**, "Pa"; Manhattan, **East 49th**; Vol 255, E.D. 924, sheet 8, line 19. = the GGG groom *Miropolsky Meyer, Manh 19 Jun 1910 #14576*. |
+
+**Control that the method finds the surname class:** it found five of them, including two that are
+independently corroborated by the GGG marriage index (Hymen 1915, Meyer 1910). The eye is
+demonstrably able to pick a `-opolsky` out of a page of Mirabellas and Marbles.
+
+### WHAT IS **NOT** THERE — and this is the finding
+
+1. **There is no MOROPOLSKY card anywhere in New York State in January 1920.** Not Phillip, not
+   Louis, not Irving, not Jacob, not Anne, not Ida. **Grade: Documented negative**, with the
+   control above.
+   → The best reading is that **the Moropolsky family was not yet in the United States in
+   January 1920.** That agrees with everything else known about them: Phillip **born England
+   about 1906** and still **not naturalised in 1950**; **Louis Moropolsky's declaration of intent
+   is 1925** (EDNY 92153, 29 May 1925) with petition 1928; Julia's declaration is 1939; the first
+   Moropolsky event of any kind in New York City is **Louis's marriage, Manhattan, 26 June 1926**.
+   **Not one Moropolsky record in this project predates 1925.**
+2. **There is no card for Beckie / Becky / Rebecca Marapolsky**, as a head or as a named member of
+   any of the five households, and the B and R given-name slots of the run hold no Marapolsky.
+   She married in Brooklyn in December 1922. So either she **arrived between January 1920 and
+   December 1922**, or she was in the 1920 census under a household and surname that is not
+   M-614. (A person living under a head of a *different* surname gets their **own** card — so her
+   absence is positive evidence she was **not** boarding under a stranger in New York in 1920,
+   and either not here or living with kin of her own name — of which there is no trace.)
+3. **Neither of the two Marapolsky households is Becca's.** John (b. ~1883 Odessa) and Louis
+   (b. ~1883 Russia) are both too young to be her father and their children are all small.
+   They are of the **sibling-or-cousin generation**, not the parental one.
+
+### WHAT THIS DOES TO THE "PHILLIP IS BECCA'S BROTHER" HYPOTHESIS
+
+It weakens it, and it should be said plainly. The hypothesis needs Phillip and Becca to be
+children of one couple. Becca was marrying in Brooklyn in 1922 and Phillip's family appears to
+have been **still abroad in 1920** and to surface in New York only from 1925–26. That is not
+impossible — one child sent ahead, the rest following — but **no record yet places any Moropolsky
+in the same country as Becca before 1925**, let alone the same household. Together with
+**England vs Russia** this is now **two** unexplained gaps, not one.
+**Grade stays POSSIBLE. It should not be raised without a record naming two of them together.**
+
+### The complete NYC death index for this surname class, 1880–1948 — the ~500-row cap beaten
+
+The file's standing warning that GGG soundex runs are capped at ~500 rows was acted on: the
+deaths index was re-run **split by year** (1880–1905, 1906–20, 1921–32, 1933–42, 1943–48;
+628 rows in total, no window near the cap). The complete M-614 death list is:
+
+Meropolsky Frani 43y (24 Sep 1904 Manh 32601) · Merropol Nathan 62y (12 Apr 1918 Bronx 3014) ·
+Mirapol Gussie 63y (13 Apr 1918 Manh 12886) · Miropol Malka C 85y (4 Jun 1920 Bronx 4458) ·
+Miropolsky Samuel 74y (12 Sep 1929 Queens 5696) · **Marapolsky Louis 54y (7 Nov 1932 Kings
+21546)** · Miropol Simon 71y (28 Mar 1935 Kings 6987) · Miropolsky Abraham 59y (23 Aug 1939
+Bronx 7924) · Meeropol Celia 62y (21 Jul 1943 Bronx 7697) · **Moropolsky Jacob 50y (22 Mar 1944
+Kings 6652)**.
+
+**Two rows the earlier capped soundex run had missed: Meeropol Celia 1943 and Moropolsky Jacob
+1944.** So: **no Moropolsky or Marapolsky parent died in New York City between 1880 and 1948**
+other than those two men. Becca's parents are therefore **not** in the NYC death index —
+they died after 1948, or outside the city, or never came.
+
+Exact-spelling runs, all five GGG indexes, 28 December, with the row counts as returned:
+`Moropolsky` — grooms 3 (Louis 1926 Manh 20192, Phillip 1933 Queens 2753, Irving 1937 Kings 1475),
+deaths 1 (Jacob), brides **0**, births **0**, naturalisations 6 (Louis dec 1925 #92153 & pet 1928
+v321 #93950; Julia dec 1939 #284587 & pet 1942 v1285 #358074; **Anne pet 1931 #152634**;
+**Ida pet 1952 #485839**) — all **EDNY**.
+`Marapolsky` — brides 2 (Becky 1909 Manh 8395, Beckie 1922 Kings 15818), deaths 1 (Louis 1932),
+grooms **0**, births **0**, **naturalisations 0**.
+`Maropolsky`, `Morapolsky`, `Moropolski` — **nil in every index**. `Meropolsky` — deaths 1 only.
+**Control: the same queries return the known rows, so the zeroes are real.**
+`NYC-marriage-licenses_searchresults.php` returns a **zero-byte body** to these parameters — that
+index takes different field names and was **not** searched. Next agent: work the form out.
+
+### Where this leaves positions 18 and 19
+
+Still empty, and the cheap American routes are now **exhausted**: Becca has no NYC birth, no NYC
+naturalisation, no parent's death in the NYC index to 1948, and no 1920 census household. The two
+documents that would name her parents are both at the NYC Municipal Archives and both already top
+of the standing list — **Kings marriage certificate 15818 of 1922** (hers) and, for the Moropolsky
+side, **Queens 2753 of 1933** and **Kings death 6652 of 1944**. The portal is 403 to every
+automated client; this needs a person.
+
+
+# ============================================================
+## THE ENGLAND GAP IS NOT A GAP — IT IS THE ROUTE. Two Moropolsky brothers were
+## born in England, and the England birth index holds exactly one Moropolsky.
+## 28 December, Marapolsky-parents lane, continued
+# ============================================================
+
+### 1. A SECOND MOROPOLSKY BORN IN ENGLAND — Louis, found in the 1950 census
+
+**1950 census, Kings County, ED 24-3671, sheet 0009** (image
+`1950census/43290879-New_York/43290879-New_York-042354/43290879-New_York-042354-0009.jpg`),
+read from the image:
+
+- **Marapolsky, Louis** — head, W M **46**, married, born **ENGLAND**, **naturalised "Yes"**, working.
+- **— , Ida** — wife, W F **43**, married, born **Russia**, **naturalised "No"**.
+- **— , Melvin** — son, W M **14**, never married, born New York.
+
+This is **Louis Moropolsky**, the groom of **Ida Rothenstein, Manhattan, 26 June 1926, cert 20192**.
+Three independent facts agree and none was consulted for the others: the wife's given name **Ida**;
+his **"Yes"** against his **declaration 1925 / petition 1928**; and her **"No"** against
+**Ida Moropolsky's petition of 1952, no. 485839**, which is two years *after* this census.
+**Grade: Documented** for the household; **Documented** for the identification with the 1926 groom.
+
+**So TWO of the three Moropolsky grooms were born in England**: Phillip (44 in April 1950 → b.
+~1905/06) and Louis (46 → b. ~1903/04). Found by searching `1950census.archives.gov/api/search`
+for `Marapolsky`, `Maropolsky`, `Moropolski` as well as `Moropolsky` — the OCR index spells it
+**"Marapalshy"**, so the correct spelling alone would never have returned this sheet.
+
+### 2. THIS DISSOLVES THE ENGLAND-vs-RUSSIA CONFLICT RATHER THAN DEEPENING IT
+
+The file has been treating "Phillip born England, Becca born Russia" as an unexplained gap. With a
+second English-born brother the shape is obvious and ordinary: **a Russian-Jewish family that left
+Russia about 1901–02, stopped in London, and went on to New York after 1920.** Becca (b. Russia
+~1900) is then the **eldest**, born before the family left; Louis (1903) and Phillip (1905/06) were
+born during the London years. Nothing about that is strained. **The England birthplaces stop being
+evidence against the sibling claim and become a prediction that can be tested** — and the test is
+the England birth index.
+
+### 3. THE TEST, RUN: the whole England & Wales GRO index holds exactly ONE Moropolsky
+
+`www.freebmd.org.uk` was **403 at our own proxy**, not at the origin (`connect_rejected, HTTP 403,
+this session's network settings don't allow this host`). It was added to the environment allowlist
+with the user's approval and now answers **HTTP 200**. `discovery.nationalarchives.gov.uk` was
+added at the same time and **answers its own "Service Unavailable" page (503) to both the website
+and `/API/search/records` — that one is the origin, and should be retried another day.**
+
+**How to drive FreeBMD without a browser** (worth promoting to SKILL.md): GET
+`https://www.freebmd.org.uk/cgi/search.pl` with a cookie jar, scrape the two hidden fields
+`db` and `v` out of the form, then POST **multipart** (`curl -F`) to the same URL with
+`type=All|Births|Deaths|Marriages, surname, given, districtid, countyid, sndx=on, db, v,
+find.x=10, find.y=10`. **Caveat learned the hard way: the `start`/`end` year fields were echoed
+back in the search summary but did NOT filter the rows** — results came back from 1838 to 1991.
+Read the whole list; do not trust the range. The soundex is **English** soundex, so
+`sndx=on` on Moropolsky returns the whole M-614 swamp — 18,355 matches for births 1900–1912,
+over the 3,000-row display cap. **Narrow by `districtid`.**
+
+**Exact-spelling searches, type=All, whole index, no date limit:**
+
+| surname | result |
+|---|---|
+| **Moropolsky** | **ONE entry in the entire index: `Births Jun1903 · MOROPOLSKY, Lazarus · ST. GEO. EAST · vol 1c · page 369`** |
+| Moropolski | nil |
+| Maropolsky | nil |
+| Marapolsky | nil |
+| Morapolsky | nil |
+| Meropolsky | a real but **different** London family — Bethnal Green, Whitechapel, Hackney, Stepney, 1906–1930s (Davis 1906, Rachel 1908, David Neson 1909, Carol & Gazal 1910, Rose d.1914 aged 6, Luba d.1915 aged 21, Adolph m.1914, Dora m.1923, Wolf m.1925 to Fox, Annie m.1928, Isaac S 1925, Stella 1930). **Not ours** — ours is Moropolsky and appears once. |
+
+**Soundex by district** (St George in the East 123, Whitechapel 603, Stepney 273, Mile End Old Town
+1001, all events, all years): the complete M-614 lists are Marrable / Merrifield / Merryfield /
+Marvell / Marfleet / Marable, plus **Moropolsky Lazarus 1903 in St Geo East** and the Meropolskys in
+Whitechapel. **No Phillip, no second Moropolsky, in any of the four East End districts.**
+National given-name runs inside the soundex class (`given=Philip`, `Phillip`, `Israel`, `Rebecca`)
+return **no Moropolsky-class Philip or Rebecca anywhere in England and Wales, ever**.
+
+### 4. LAZARUS MOROPOLSKY, b. St George in the East, Jun quarter 1903 — 1c/369
+
+**Lazarus is Louis.** Lazarus/Leizer/Eliezer anglicises to Louis as a matter of course, and the
+birth quarter puts him at 46–47 in April 1950 against the census's **46**. One Moropolsky birth in
+the whole country, in the Jewish East End, in the exact year the Brooklyn census demands.
+**Grade: LIKELY** — strong, but it rests on name shape plus year, and the certificate has not been
+read. Who else it could be: no one — there is no other Moropolsky in the index to confuse him with.
+
+**St George in the East** is the registration district immediately south of Whitechapel — Cable
+Street, Commercial Road, the heart of the 1900s Jewish immigrant East End. That is where this
+family lived.
+
+### 5. ★ THE SINGLE CHEAPEST ROUTE TO CHART POSITIONS 18 AND 19, AND IT IS A USER ERRAND ★
+
+**The GRO's own online index at `register.gro.gov.uk` (free account, no purchase) gives the
+MOTHER'S MAIDEN SURNAME for every English birth from 1837.** FreeBMD does not carry it before
+September 1911, which is why this search cannot finish the job from here.
+
+So: **look up MOROPOLSKY, Lazarus, births June quarter 1903, St George in the East, vol 1c
+page 369 in the GRO online index. The entry itself will print his mother's maiden name.**
+If the sibling claim is right, that woman is **Becca Marapolsky's mother — chart position 19** —
+and the family's half-remembered "**Mosowitz**" can be tested against it directly, for the price
+of a login. The full certificate (£2.50 as a PDF from the same site) adds the **father's name and
+occupation and the family's London address**, i.e. **position 18**.
+
+This is now ranked **above** the NYC Municipal Archives trip in cost-to-answer, and it tests the
+same thing from the other end.
+
+### 6. What this does NOT yet prove
+
+Nothing found here names Becca and any Moropolsky in one document. The chain is:
+Becca Marapolsky (Kings 1922) — rare surname class — Moropolsky brothers of Brooklyn, two born in
+England 1903 and 1905/06 — one Moropolsky birth in England, 1903, St George in the East.
+Each link is sound; the join from the Moropolsky brothers to **Becca** is still **POSSIBLE, not
+proven**, and must stay that way on the chart until a record names two of them together.
+**Do not attach anyone to Becca yet.**
+
+### 7. BOTH FAMILY READINGS TESTED SIDE BY SIDE — "Phillip is Becca's brother" vs "Julia is Becca's niece"
+
+The family says **Marty's mother was Becca's sister**. Two readings were asked for and both were
+worked. **The brother reading is ahead, and the niece reading is not dead but is less parsimonious.**
+
+**Reading A — Phillip Moropolsky is Becca's brother.** For it: the surname class is on *Phillip's*
+side and it is vanishingly rare (one Moropolsky in the whole England & Wales index, three
+Moropolsky grooms in the whole NYC index, no Moropolsky brides at all); the generation is right;
+two brothers born in England 1903 and 1905/06 with Becca born Russia ~1900 is a textbook staged
+migration, not a conflict. Against it: **no record names Becca and any Moropolsky together**, and
+the Moropolskys appear in America only from 1925 while Becca married in Brooklyn in 1922.
+**Grade: POSSIBLE**, unchanged, but now with a mechanism and a document that would prove it.
+
+**Reading B — Julia (Phillip's wife) is Becca's niece**, i.e. Becca's sister married a Cohen and
+Julia is their daughter.
+- **The NYC marriage index cannot test this, and here is why.** The 1950 census sample line says
+  **Julia was born in Russia and both her parents were born in Russia**. So her parents' marriage
+  happened in Russia, not New York, and the absence of a Cohen groom among the twelve M-614 brides
+  in the NYC index (looked up one by one in an earlier pass: Kozakoyitz, Goldstein, Abraham,
+  Steinberg, Greene, Schotehon, Beiss, Brichky, Katz, Bookbinder, Feldman, Glaser) **is not
+  evidence against reading B.** It was recorded earlier as if it were; that is corrected here.
+- **It needs two coincidences where reading A needs one.** Under B, Phillip's own surname being
+  the same rare class as Becca's maiden name is an unrelated accident *and* his wife is Becca's
+  niece. The surname is far too rare for that to be comfortable.
+- **A third reading reconciles everything and should be on the table: both.** Phillip is Becca's
+  brother **and** married a niece — his own, or a niece on the Cohen side. Uncle–niece marriage is
+  permitted in Jewish law and was not unusual in these communities, and it would explain the age
+  gap the records show (Phillip ~28 at the 1933 marriage; Julia **31 in April 1950**, i.e. born
+  ~1918/19 and so only **about 14 at the wedding and about 15 when Martin was born**). A memory
+  that compresses "my mother's brother's wife, who was also my mother's sister's child" into
+  "Marty's mother was Becca's sister" is exactly the kind of one-generation slip families make.
+  **Speculative. Recorded as a hypothesis to test, not as a finding.**
+- **The age itself is an open conflict and must be recorded as one.** Julia is **31** on the 1950
+  sheet (re-read from the image today to be sure). Either her age is understated by five to ten
+  years, or the Julia of 1950 is a second wife and Martin's mother was a first Julia. Nothing
+  found resolves it.
+
+**★ CORRECTION TO THE BRIEF, and it matters. A post-1906 petition for naturalization does NOT name
+the petitioner's parents.** NARA's own scope note for the EDNY petition series (naId **576072**)
+lists the Form 2204 fields: name, residence, occupation, date and place of birth, port and date of
+emigration and immigration and the vessel, declaration details, marital status, **names and dates
+and places of birth of the applicant's SPOUSE AND CHILDREN**, former allegiance, residence, and
+the declaration number. **No parents.** So **Julia's 1942 petition will not test the niece
+reading** — it would give her birth town, her arrival and her children, which is still worth
+having, but it does not name her mother. The documents that DO name parents are:
+
+- **Queens marriage certificate 2753 of 1933** (Phillip × Julia Cohen) — names **both sets of
+  parents**, and the bride's stated age. This settles reading B outright.
+- **Kings marriage certificate 15818 of 1922** (Max Rechtman × Beckie Marapolsky) — names Becca's.
+- **The GRO birth entry for Lazarus Moropolsky, 1903, 1c/369** — names the Moropolsky parents.
+- **SS-5 / NUMIDENT.** The Social Security application asked for **father's full name and mother's
+  full maiden name**. Phillip was working in 1950 and Julia had earnings in 1949, so both almost
+  certainly have one, as does Becca. **If Phillip's SS-5 and Becca's SS-5 name the same parents,
+  reading A is proved in a single step.** FamilySearch's NUMIDENT needs the signed-in account the
+  user has. This is the best test in the whole lane that does not require a trip to an archive.
+
+### 8. EDNY NATURALIZATION PETITIONS — the digitised range, so nobody searches for volume 321 again
+
+The digitised EDNY petitions in the NARA catalog are series **naId 576072, "Petitions for
+Naturalization", U.S. District Court for the Eastern District of New York, 1865–1991**, held at
+**National Archives at Philadelphia**, 929 linear feet. The file units are **rolls titled
+`(Roll NNN) Vol X Pg Y – Vol X Pg Y`** — so the catalogue *is* indexed by petition volume and page,
+and the roll titles are the volume-to-roll finding aid. **But the digitised rolls stop at about
+volume 113** (highest seen across many pages of results: Vol 105, 107, 110, 113; rolls run 001–~213
+in two sequences). **Louis's volume 321 (1928) and Julia's volume 1285 (1942) are NOT digitised.**
+Images that do exist are free, direct JPEGs at `catalog.archives.gov/medialz/...`, no login.
+
+A separate series, **naId 68143444 "Copies of Petitions for Naturalization"** (WPA, 1939–ca.1942),
+has file units titled `US District Court for the Eastern District of New York (NNN)` running to
+about 102 — **those numbers are petition VOLUMES too**, not boxes: the microfilm target strip
+photographed in the margin of each frame reads "U.S. DISTRICT (E.D.N.Y) PART 1 VOL. 102 PAGE No.".
+Verified by downloading `32955_2421406262_0123-00001.jpg` from box "(102-102)" and reading it.
+Same conclusion: volumes 321 and 1285 are out of range.
+
+**So the two petitions are reachable only via FamilySearch film (login) or a paid reproduction
+request to National Archives at Philadelphia, philadelphia.archives@nara.gov.**
+
+### 9. THE COMPLETE 1950 PICTURE FOR THIS SURNAME CLASS IN NEW YORK CITY
+
+Searched `1950census.archives.gov/api/search` for **Moropolsky, Marapolsky, Maropolsky,
+Moropolski** against Kings, Queens, New York, Bronx and Richmond, and statewide. Every sheet
+returned was opened and read. Found:
+
+- **Moropolsky, Phillip 44 (England, not nat.) · Julia 31 (Russia, nat.) · Martin 15 (New York)** —
+  Kings ED 24-1754 sheet 13. Re-read today; line 4 is a separate household, **"Lossis, Samuel 64"**,
+  which the OCR had rendered as "Louis Samuel" — there is **no second Moropolsky on that sheet**.
+- **Marapolsky, Louis 46 (England, nat.) · Ida 43 (Russia, not nat.) · Melvin 14 (New York)** —
+  Kings ED 24-3671 sheet 9. **New.**
+- **Maripolsky, Yetta 66, widow, Russia, not naturalised**, living as **mother-in-law** of
+  **Gold, Sol 42** × **Ann 36 (b. New York)** — Bronx ED 3-454 sheet 3. **New, and it closes a loop:**
+  the 1920 Manhattan household of **Maripulsky, Louis 37 (Russia, arr. 1909)** had wife
+  **"Mittie/Millie" 35** and daughter **Anna 7**. Yetta 66 in 1950 = b. ~1884 = that wife;
+  Ann Gold 36 = b. ~1913/14 = that daughter. **So Yetta is the widow of the 1920 Manhattan
+  Maripulsky household — a different family from the English Moropolskys. Grade: LIKELY.**
+- **Miropolsky, Aaron 27** — Kings ED 24-3551, already in this file.
+- **Ruled out by reading the image, every one:** Zapolsky Myer (Kings 24-2335), Warshowsky Jack
+  (Bronx 3-190), Tarnopolsky (24-717), Jarnopolsky (24-1897), Ganapolsky (24-2493), Prapolsky
+  (24-3355), Rapolsky Norman (24-3764), Anapolsky (Bronx 3-1760, 3-555), anopolsky (3-659),
+  Markokolsky (NY 31-148), Kanopolsky (31-546), Maralsky (31-533).
+- **Irving Moropolsky is absent from the 1950 OCR index.** That is a **gap, not a negative** — the
+  index records roughly one name per household and mangles the surname (it spelled Louis's
+  household "Marapalshy"). Do not record Irving as "not in 1950".
+
+### 10. opentree.earth — searched, nil, with a passing control
+
+The site is a JavaScript app; its API is `https://opentree.earth/api/v1/research/...` with header
+`X-OpenTree-Visitor: 1`. The useful endpoint is **`archive-discovery/search?name=&place=&year=`**
+(`events` is a federal-judges directory only). Its indexed holdings are **177,307 records**, almost
+all Dutch civil registration plus Suriname, Queensland immigration, and **NYC 1890–1899 births
+only**. **Marapolsky, Moropolsky, Maripolsky and Rechtman all return zero.**
+**Control: `Zuckerman` returns 5, including Sarah 1892 Brooklyn, Aaron 1895 Manhattan and Harry
+1896 Brooklyn; `Cohen` returns 330.** The index is searchable and does hold NYC Jewish births —
+so the zeroes are real, and they are expected, because this family was not in New York in the 1890s.
+**Nothing further to get from this host for this family.**
+
+### NEXT, RANKED — after tonight
+
+1. **GRO online index, `register.gro.gov.uk`, free account: MOROPOLSKY, Lazarus, births Jun qtr
+   1903, St George in the East, 1c/369.** The index entry alone prints the **mother's maiden
+   surname**. Cheapest possible test of "Mosowitz", and of positions 18 and 19. **User errand.**
+2. **FamilySearch NUMIDENT / SS-5 for Phillip Moropolsky, Becca Rechtman and Julia Moropolsky.**
+   Father's name and mother's maiden name on each. Matching parents on Phillip's and Becca's
+   proves the sibling link outright. **User errand, signed-in account.**
+3. **NYC Municipal Archives, in person or in a human browser** — Queens marriage **2753/1933**
+   (Phillip × Julia Cohen: both sets of parents, and Julia's stated age, which settles reading B)
+   and Kings marriage **15818/1922** (Becca's parents). Host is 403 to every automated client.
+4. **Kings death certificate 6652 of 1944, Jacob Moropolsky, 50** — names his parents. Same trip.
+5. **TNA Discovery** (`discovery.nationalarchives.gov.uk`) — now allowed by our network but the
+   **origin returned HTTP 503 "Service Unavailable" all evening**. Retry; it indexes Home Office
+   naturalisation and alien files, which is where an English-resident Moropolsky family of
+   1903–1906 would next appear.
+6. **The 1911 England census** would name the whole London household, Becca included if she was
+   with them. Not free anywhere reachable: findmypast is paid, FamilySearch needs the account.
+   **User errand, and it is worth more than items 3 and 4 combined if the family was still in
+   London in 1911.**
+7. **Irving Moropolsky** (m. Adele Cohen, Kings, 17 Jan 1937, cert 1475) — find his 1950 household
+   by walking Brooklyn EDs, or his 1940. If he too was born in England the sibling group is three.
+
+### Site edits I would make, but have NOT made — there is one writer
+
+Nothing was written to `f_body.html`, `data.js` or `f_tail.js`, and nothing was published.
+
+- **Add Louis Moropolsky (b. England ~1903/04, d. after 1950) and Ida (Rothenstein) Moropolsky**,
+  with the 1926 Manhattan certificate 20192 and the 1950 census as sources — both `Documented`;
+  son Melvin b. ~1935/36 New York. Record type is **certificate**, not licence.
+- **Add the England birth lead** as a document card: *Lazarus Moropolsky, St George in the East,
+  June quarter 1903, GRO vol 1c page 369* — graded **Likely** as Louis, with the reasoning shown.
+- **Amend the Becca card**: the "Mosowitz" memory may be her **mother's** maiden name and the GRO
+  index entry above may print it. Open question, not a fact.
+- **Do NOT attach Phillip, Louis, Ida, Julia or Martin to Becca in the chart.** No record names
+  two of them together. A dotted "claimed cousin — unproven" edge at most, graded **Possible**.
+- **Open questions to add:** "Which Moropolsky is Lazarus, b. St George in the East 1903?";
+  "Was the family in the 1911 England census, and is Becca in that household?";
+  "Julia Moropolsky is 31 in 1950 but married in 1933 — wrong age, or two wives?".
+- **Open questions to retire:** "Aurora, Colorado or Illinois?" — the user has confirmed
+  **Aurora, COLORADO**.
+- **Corrections to carry into the CLOSED block:** EDNY petition volumes above ~113 are not
+  digitised at NARA; the GGG `NYC-marriage-licenses` search returns an empty body to the parameter
+  names that work on the other five indexes and has **not** been searched; FreeBMD's `start`/`end`
+  year fields are echoed but do not filter.
