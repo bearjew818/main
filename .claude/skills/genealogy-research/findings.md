@@ -6117,3 +6117,65 @@ published by accident.
    times across two hours today. The Library of Congress has **no** photograph of him
    (`www.loc.gov/photos/?q="Russ Morgan"&fo=json` → 0 results; the Gottlieb jazz collection does not
    reach the sweet bands). Try Wikimedia again in a later session, or ask the user to download it.
+
+### HARRY GROSS IS NOT IN THE OHIO FOURTH REGISTRATION EITHER — second controlled negative
+
+Having proved he is not in Pennsylvania (above), I went after Ohio, because he was living at
+**1895 East 73rd Street, Cleveland** when he married Mae there in 1926 and his divorce was decreed
+in the **Cuyahoga County Court of Common Pleas**.
+
+**The series is `Registration Cards of the Fourth Registration`, naId 623234** — the generic title
+hides the state, and the catalogue record does **not** name it; I identified it as **Ohio** by
+opening a card (Akron, Summit County) and confirmed it with a second from a different county
+(Uhrichsville, Tuscarawas). The file unit covering Gross is **naId 321794328,
+*"Griffin, Lynch – Grothaus, Edward Henry (4 of 4)"*, 1,459 images**, filed surname then given name,
+roughly two images a card (front, then Registrar's Report), with occasional duplicate frames.
+**Its images carry no descriptions** — the text search that works on the 1940–45 state series does
+not work here — so this was a binary search by image.
+
+Frames are `https://catalog.archives.gov/medialz/partners/st-louis/rg-147/623234/WWII_2246513/2wwii_2246513-<N>.tif`,
+where **N = 4651 + the zero-based index** in `digitalObjects`. About 1.7 MB each; cropping
+`78%x11%+150+130` and montaging six at a time reads six names in one image. Eleven fetches found
+the Harry block.
+
+**The complete Ohio Harry Gross run, in file order (index · card):**
+401 **Harry Gross** (no middle name) · 403 Harry Bear · 405 Harry Carl · 407 Harry E. ·
+409/410 Harry Maurice (scanned twice) · 412 Harry Philip · then 416 Harvey William, 420 Henry
+Leonard, 440 Ira Lester, 468 Israel Joseph, 480 John, 501 John A., 521 John Jacob, 560 Lawerence,
+620 Milton M., 700 Sebastian Benny.
+
+**There is no Harry Francis Gross, and no Harry F. Gross, in it.** The one candidate without a
+middle name was opened in full and excluded: *Harry Gross, General Delivery, **Uhrichsville,
+Tuscarawas County, Ohio**, age 61, **born 24 July 1880 at Massillon, Ohio**, no telephone, next of
+kin the **Postmaster of Uhrichsville**, "does odd jobs".* Ours was born 12 May 1896 in New York.
+
+**Control:** the run holds the full alphabetical span of Harry Grosses from "Harry" through "Harry
+Philip", and cards from at least two widely separated Ohio counties, so the file unit is complete
+and the method reads names reliably. **GRADE: Documented negative.**
+
+**What is left for his 1942 card.** He died at Los Angeles in 1977, so **California** is the next
+state — but `Fourth Registration Draft Cards for California` (series naId 603155) is arranged
+**by county and then by local board**, not alphabetically statewide, and Los Angeles County had
+scores of boards. Without knowing his 1942 address that is not a search, it is a sweep. The cheapest
+thing that would break it open is **any address for Harry between 1930 and 1950** — a Los Angeles
+city directory, the 1940 or 1950 census, or his death certificate 4577.
+
+### Depth lane, answering coordinator §39 (image hygiene) — DONE, and the cause named
+
+- **(c), the one that mattered: fixed.** `site/russ_test.jpg` **deleted**; `site/r.jpg` and
+  `site/russ_raw.jpg` **renamed** to `BROKEN_r_wikimedia_429.html` and
+  `BROKEN_russ_raw_wikimedia_429.html`, so the bytes survive as evidence but nothing in the
+  publishing lane can be mistaken for a portrait. **`site/` now holds 12 `.jpg` files and `file -b`
+  says JPEG for every one of them** — including the three I added this pass (`draft_russ.jpg`,
+  `c1910_gross.jpg`, `c1910_slugg.jpg`). `PH` is still `{}`; the portrait slot stays empty, which is
+  the honest state until a human saves the Commons file.
+- **(a), the 31 zero-byte JPEGs in `depth/`: deleted, and here is what made them.** They are the
+  FamilySearch published-source image probe, `.../published/sources/<PID>/images/i/<N>/image.jpg`
+  with N = 0,1,2 — the *documented* way to count a person's exposed images, where **404 means the
+  slot is empty, 403 means the collection is restricted (all UK records, Philadelphia City Births,
+  GenealogyBank) and 400 means N is past the end**. `curl -o` writes the empty file anyway. The fix
+  for anyone probing that endpoint, which costs one line:
+  `curl -s -o f.tmp -w '%{http_code} %{size_download}' ... && [ -s f.tmp ] && mv f.tmp f.jpg || rm -f f.tmp`.
+  I left the diagnostic value in the log instead of on the disk: the 403s are themselves a finding
+  (they are why Samuel Gross's 1895 marriage register image and his children's Philadelphia birth
+  certificates cannot be read from here).
