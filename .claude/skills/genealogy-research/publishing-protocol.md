@@ -142,3 +142,25 @@ which the only thing that happened was me making errors and the user catching th
 - **Name the error specifically enough to be checkable** — the claim, where it was published, and
   what the truth is. A vague apology cannot be verified and is worth nothing.
 - **Then continue.** Accountability is a sentence, not a performance; the work is the apology.
+
+## One writer. This is the structural fix, not a warning.
+
+The page is built from local source files and published as one document. For most of today **two
+parties published it** — the main session from its local build, and agents directly. That makes
+silent loss inevitable: whoever publishes last wins, and the other's work disappears with no error.
+It nearly cost three Artifacts cards; only the server's conflict check caught it.
+
+Warning about it is not a fix. The fix is that **there is one writer.**
+
+- **Agents never publish.** They write findings to `findings.md` and, where a change to the page is
+  theirs to make, they edit the **local source files** — `f_body.html`, `data.js`, `f_tail.js` —
+  and say so in their report. Every agent brief must say this.
+- **The main session is the only thing that publishes**, and it publishes the whole built page.
+- **Where the live page has moved anyway** — a human edit, an older agent, a conflict the server
+  reports — reconcile *first*: find what live has that local does not, re-apply it to the local
+  sources, rebuild, and only then publish. Never resolve a conflict by overwriting.
+- `scripts/prepublish.js` runs before every publish. A `scripts/stale.json` file, if one exists,
+  means a reconciliation is owed and the checker will refuse; delete it only once local and live
+  genuinely match.
+
+Local and live were reconciled by hand at 18:20 on 28 December and the marker cleared.

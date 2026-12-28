@@ -1,5 +1,0 @@
-{
-  "live_version": "1798481332-f199",
-  "why": "Four edit_version calls were applied directly to the live page: the certificate/licence corrections, Doris's arithmetic, the Cleveland marriage card, the 1880 Amite row and the three-empty-censuses row. The local build in scratchpad/site does NOT contain them.",
-  "before_publishing_locally": "Rebuild the local sources from the live document first, or publish with edit_version instead. A whole-file publish from the stale local copy will delete every edit listed above."
-}
