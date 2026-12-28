@@ -1937,3 +1937,31 @@ quantity, just from the wrong decades — so the search works and the 1912 gap i
 The *Kursk* manifest of 18 August 1912 is therefore only on FamilySearch, Ancestry or
 statueofliberty.org, all of which need an account or the site's own browser.
 
+
+## M-650 opened — a code nobody had searched, and the one Pauline card excluded (28 December)
+
+**Why M-650 at all.** Her Social Security file spells the surname *Meriand*, which codes **M-653**,
+and that is what was swept. But the natural American renderings of that sound — **Marion, Marian,
+Merion, Moran** — all code **M-650**, a different block entirely. It had never been looked at.
+
+**Located.** Reel `soundex1920ms079`: M-636 Merriwether at p4300, M-645 Moreland at p4700, then
+**M-650 running roughly pages 4950 to 5154**, immediately before the M-653 block (5155–5356) that
+was already read. Filed by the head's given name — confirmed by Miruna John G (5000) → Moran
+Placide (5080) → Marion Wiley A (5140). Marion and Moran are interfiled.
+
+**The individual-card test, run and negative.** Given names in the P stretch run Ora (5070) → Paul
+(5074) → **Pauline (5075)** → Permilia (5076) → Peter (5077). So the block does contain exactly one
+Pauline card, and it was read in full:
+
+> **M-650. MORAN, PAULINE (individual). MISSISSIPPI. VOL 60 · E.D. 88 · SHEET 8 · LINE 60.**
+> **B** · age **40** · born Mississippi · **Warren County** · enumerated with **Henderson, Thomas**,
+> relationship **boarder**.
+
+**Excluded.** Our Pauline was white and ten or eleven years old in January 1920; this woman is
+Black and forty, boarding in Warren County. Two independent disagreements, either one sufficient.
+
+**What this does and does not close.** It closes the individual-card route through M-650: she was
+not living in that code under someone else's surname. **It does not close the household route** —
+a daughter living under her own father's surname gets no card of her own, so a Pauline Marion in a
+Marion household would still be invisible. That sweep, pages 4950 to 5154 reading the family lists
+and filtering on the southwest counties, is the remaining work in this code.
