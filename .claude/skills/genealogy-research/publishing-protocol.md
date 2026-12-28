@@ -87,3 +87,25 @@ The rules that follow:
 
 The same discipline that applies to evidence applies here: **do not overwrite what you have not
 read.**
+
+## The pre-publish check — run it, every time
+
+`scripts/prepublish.js <site-dir>` exits non-zero and nothing ships. **Every rule in it exists
+because the error it catches was published once and had to be corrected in front of the user.**
+
+1. **Record type.** Kings 12803 and 15818 are Health Department *certificates*. They were called
+   licences four separate times, in briefs and on the page, which sends a person to the wrong
+   window at the archive.
+2. **Certainty rendering.** A grade that is neither `Documented` nor matched by the soft pattern
+   renders with the *confident* chip. "Plausible" shipped looking like a proven fact — the exact
+   opposite of what this page is for.
+3. **Every fact cites a real source key.** A fact whose key is missing renders with a broken
+   citation and cannot be checked.
+4. **Image files are images.** A Wikimedia rate-limit page sat in the publishing folder named
+   `russ_test.jpg`. Had the build globbed `*.jpg`, an HTML error page would have been published
+   inside the fan chart as a photograph of a man.
+5. **Factless people** are flagged: a card with a name and no evidence looks finished and is not.
+6. **Date intervals are counted and surfaced** for a human to re-check, because "three weeks before
+   her twenty-first birthday" shipped when the answer was one week — arithmetic no tool had checked.
+
+The check is cheap and it is not optional. It runs before the publish, not after the complaint.
