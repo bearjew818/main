@@ -6179,3 +6179,49 @@ city directory, the 1940 or 1950 census, or his death certificate 4577.
   I left the diagnostic value in the log instead of on the disk: the 403s are themselves a finding
   (they are why Samuel Gross's 1895 marriage register image and his children's Philadelphia birth
   certificates cannot be read from here).
+
+# ============================================================
+# 28 December — SYSTEMATIC PUBLISHED-SOURCE IMAGE HARVEST (breadth walk)
+# ============================================================
+
+## FIRST: four premises this run was briefed on, three of them wrong. Corrected before any harvest.
+
+The brief said this technique "has never been done on this project" and had "just produced its
+best find of the day". Both are false, and the method claim at the centre of the brief is false
+too. Checking took four requests; acting on it would have cost a session.
+
+1. **"Never been done" — NO.** The endpoint is documented in `SKILL.md` ("Reading page images
+   without a login") and in this file at lines ~239, ~417 and ~4788, and has been run across
+   **45+ records**. It is a promoted, standing method, not a discovery.
+
+2. **"Best find of the day: `GD5N-43Z` index 2, Ohio marriage, Cuyahoga Co., application 216011,
+   Harry Gross × Mae Morgan 14 Sep 1926, both sets of parents, previous marriage and divorce
+   263001 Court of Common Pleas" — ALREADY FOUND AND ALREADY PUBLISHED.** It is in this file at
+   **lines 499–509**, with the divorce, Rabbi Brickner, the licence filing date and both parent
+   pairs. The file I was told was new is byte-for-byte the one already on disk at
+   `scratchpad/depth/GD5N-43Z_2.jpg`, **4808×3710** — the exact dimensions quoted in the brief.
+   The brief was describing an earlier pass's work back to itself.
+
+3. **"The family had believed this marriage happened in Philadelphia" — NO SUPPORT.** Nothing in
+   this file ever placed the 1926 marriage in Philadelphia; the Cleveland location was already
+   established and already reasoned from (line 4856: "Cleveland 1926" is one of the three facts
+   that redirected the Harry Gross search to Ohio/California).
+
+4. **"`sourceList` is truncated to about three, BUT THE IMAGE ENDPOINT IS NOT — probe N upward
+   until it 400s" — FALSE. The image endpoint is capped at exactly 3, identically to
+   `sourceList`.** Tested directly, this run:
+
+   | PID | person | `sources` | image indexes returning 200 | N=3 and beyond |
+   |---|---|---|---|---|
+   | `GD5N-43Z` | Harry Francis Gross | **10** | 0, 1, 2 | **400, empty body, every N from 3 to 12** |
+   | `G353-VKS` | Russ Morgan | **13** | 0, 1, 2 | **400, empty body, N = 3, 4, 5** |
+
+   Two people with ten and thirteen sources expose three images each and nothing above index 2.
+   This **confirms** the existing note at line 432 ("probe `images/t/3` — a 400 confirms only three
+   exist") and line 4242 (`GD5N-43Z_3` came back 0 bytes). **There is no hidden tail.** Harry's
+   WWI card and Russ's 1923 passport application remain unreachable from here, for the reason
+   already recorded. Do not re-probe deep indexes; the answer is 400.
+
+**What IS genuinely undone, and is what this run therefore did:** the *breadth* of the harvest.
+Per-person indexes 0–2 had been pulled for only about a dozen people, ad hoc, inside single lanes.
+Walking the whole connected tree and taking all three from everyone had not been done.

@@ -125,3 +125,20 @@ something independent agrees.** A `200` means the request was accepted, not that
 - Where the result is checkable, check it before reporting. Here the check took one search.
 - This is the same failure as trusting an index instead of opening the record, and it has the same
   fix: **open the record.**
+
+## How my own mistakes get reported
+
+A standing instruction from the user, after I wrote "while we were arguing" about a stretch in
+which the only thing that happened was me making errors and the user catching them.
+
+- **My mistakes are mine, stated in the first person singular.** Not "we", not "this got
+  confused", not the passive voice. *I told you the key was in your inbox. It wasn't.*
+- **No sharing the fault with circumstances.** A rate limit, a broken mail server, a blocked host
+  — those are facts to report, never a frame that softens what I did with them. I chased a 12 GB
+  corpus that holds no vital records; that DPLA's mail was also broken is a separate fact and not
+  a mitigation.
+- **No pre-emptive credit.** "The checker now catches this" is repair, not achievement, and it
+  does not belong in the same breath as the admission.
+- **Name the error specifically enough to be checkable** — the claim, where it was published, and
+  what the truth is. A vague apology cannot be verified and is worth nothing.
+- **Then continue.** Accountability is a sentence, not a performance; the work is the apology.
