@@ -3329,113 +3329,122 @@ archive.org. Nothing is being fetched twice. `zk/`, `ia881/`, `pauline/`, `far/`
 `reel*/` are idle spent lanes — **do not restart them**; M-650 and F-660/662 are swept to
 exhaustion and recorded negative above.
 # ============================================================
-## COORDINATOR STATE — 28 December, 15:10 UTC
+## COORDINATOR STATE — 28 December, 15:17 UTC
 *(ONE block, this one place, edited IN PLACE. Everything else a coordinator writes is APPENDED at
-the end, because four lanes append concurrently. Search for the heading, never a line number.)*
+the end, because four-plus lanes append concurrently. Search for the heading, never a line number.)*
 # ============================================================
 
-**Rewritten at the START of every pass, before any other work — four coordinators have now been
-killed without warning (two five-hour rate limits, two container restarts). If you are new, this
-section is your whole handover.** Then read `## COORDINATOR AUDIT` sections and
+**Rewritten at the START of every pass, before any other work — four coordinators have been killed
+without warning (two five-hour rate limits, two container restarts). If you are new, this section
+is your whole handover.** Then read the `## COORDINATOR AUDIT` sections (latest: **§14–24**) and
 `## CLOSED — DO NOT REPEAT` (~line 647). Do not re-derive any of it.
 
-**Three structural facts, each learned by losing a coordinator to it:**
+**Four structural facts, each learned by losing a coordinator or a claim to it:**
 
 1. **You cannot message the research agents.** In-process subagents; `SendMessage` returns *"no
    agent named X is reachable"*. **This file is the coordinator's only channel.** Every agent
-   re-reads it on resume, so an audit appended here is an audit that arrives.
-2. **APPEND ONLY. Never rewrite the tail.** Lanes append while you work. `head -n N > tmp && mv`
-   would destroy a lane's finding. Edit THIS block with a targeted string replacement only, and
-   re-check the file's mtime after writing.
-3. **The clock-sort trap, which has now caught two coordinators including me.** Do NOT rank lanes
-   with `-printf '%TH:%TM'| sort -r`: a file from **22:41 yesterday** outranks **04:41 today** and
-   a spent lane reads as the freshest. I mis-read `site/` that way at 15:05 this pass.
-   **Sort on `%T@` (epoch), always.**
+   re-reads it on resume, so an audit appended here is an audit that arrives — and it works:
+   §14 and the lane's own "THE ZUCKERMAN TEST IS NOT RESOLVED" converged this pass.
+2. **APPEND ONLY. Never rewrite the tail.** ~210 lines arrived from the lanes while I audited this
+   pass. `head -n N > tmp && mv` would destroy a finding. Edit THIS block with a targeted string
+   replacement, guarded on the file's mtime; append everything else.
+3. **The clock-sort trap, which has caught two coordinators including me.** Never rank lanes with
+   `-printf '%TH:%TM' | sort -r`: **22:41 yesterday outranks 04:41 today** and a spent lane reads
+   as freshest. **Sort on `%T@` (epoch).**
+4. **Take `date -u` at the top of every pass and label from it.** I labelled three headings ~10
+   minutes fast this pass and had to correct them (§22). Staleness here is judged off those labels.
 
-### The 04:39–15:02 gap was the SESSION, not the lanes
-
-Every lane stopped between 04:39 and 04:56 and resumed 15:02–15:05. That is a container restart,
-not four simultaneous stalls. **Do not treat the 10-hour hole in this file as lane failure and do
-not re-task anyone over it.**
-
-### Lanes live at 15:10 UTC (epoch-sorted)
+### Lanes live at 15:17 UTC (epoch-sorted) — all five writing
 
 | lane | dir | last write | state |
 |---|---|---|---|
-| **1. Municipal Archives** — Kings 15818 (1922), 12803 (1921) | `nycvr/` | 15:02:20 | LIVE. **Premise of its brief is dead — see below.** Pivoted to `www.archives.nyc` (200) |
-| **2. Gray** — Edward Emmitt Gray's parents, b. Jul 1837 Amite Co. | `gray/` | 15:04:36 | LIVE and the healthiest lane. On **reel 0577 = 1860 Mississippi**, coarse stride 2→480 to locate Amite. Frames verified 1700×2169+ |
-| **3. Depth** — Harry/Doris Gross, Russ Morgan, Gross–Krausz town | `depth/` | 15:04:51 | LIVE, just started. FamilySearch person JSON + Doris images. **One 0-byte fetch already — see Q1** |
-| publishing / fan chart | `site/` | 04:41:44 | **NOT yet resumed.** Last wrote before the restart |
+| **Gray** — Edward Emmitt Gray's parents, b. Jul 1837 Amite Co. | `gray/` | 15:16 | LIVE. **Pivoted off the 1860 reel to Chronicling America (1903/1904)** — the estate-file target. 1860 Amite sweep left mid-stride; see Q5 |
+| **Archives** — certs 15818 (1922), 12803 (1921) | `nycvr/` | 15:12 | LIVE. **Best-disciplined work in the run (§23).** Host dead, test left honestly untested |
+| **Depth** — Harry/Doris Gross, Russ Morgan, Gross–Krausz town | `depth/` | 15:15 | LIVE. VA gravesite find PASSES (§17). Now on 1930 census + Marapolsky images |
+| publishing / fan chart | `site/` | 15:12 | **BACK UP** at 15:12 after being the one lane down. `index.html`/`data.js`/`tpl.html` rewritten |
+| Rechtman/misc | `fam/` | 15:12 | LIVE again |
 
 **Liveness probe:** `find /tmp/claude-0/s/546360136021/scratchpad -newermt '-15 minutes' -type f`
+Idle/spent, **do not restart**: `fam/m65/` (M-650 exhausted), `far/`, `blake/ ed40/ c40/ c40b/`
+(236 Blake Ave — FOUND), `ia881/ pauline/ reel*/ zdmf/ zuck2/ mar/ rech/`.
+**`zk/cache/` is NOT idle** — Marapolsky frame cache. Do not clear.
 
-Idle, spent, **do not restart**: `fam/m65/` (M-650 swept to exhaustion, negative), `far/`
-(Farrar F-660/662, negative), `blake/ ed40/ c40/ c40b/` (236 Blake Ave — FOUND), `ia881/
-pauline/ reel*/ zdmf/ zuck2/ mar/ rech/`. **`zk/cache/` is NOT idle** — it is the Marapolsky
-lane's frame cache; do not clear it.
+### THE TWO THINGS A NEW COORDINATOR MUST NOT GET WRONG
 
-### THE HEADLINE THIS PASS — the a860 portal was never unblocked, and lane 1's brief was wrong
+**1. `a860-historicalvitalrecords.nyc.gov` was never unblocked.** The allow IS in force, the tunnel
+DOES open, and the **origin** 403s at the Akamai edge (`server-timing: ak_p`, `cdn-cache: HIT`,
+`errors.edgesuite.net`; artifact at `nycvr/body1.html`, whose body is Akamai's, **not** our proxy's
+"no rule or network setting allows this host"). **Three runs have now paid to learn this.** Nobody
+sends a fourth agent, and nobody writes "just unblocked" into another brief.
 
-The run brief told lane 1 that `a860-historicalvitalrecords.nyc.gov` "has just been unblocked" and
-that only a rate limit had stopped earlier agents. **False, and now confirmed three times.** The
-network allow IS in force and the tunnel DOES open; the **origin** refuses at the Akamai edge:
-HTTP 403 on `/` and on `/search`, 393/399-byte Akamai body carrying `server-timing: ak_p`,
-`cdn-cache: HIT` and an `errors.edgesuite.net` reference. I verified the artifact myself
-(`nycvr/body1.html`) — it is **not** our proxy's refusal, whose body reads
-*"agent proxy: no rule or network setting allows this host"*. **This negative PASSES audit.**
-Lane 1 correctly made two requests, did not touch user-agent or client identity, and logged it.
-**Nobody sends a fourth agent at this host, and no coordinator writes "it was just unblocked"
-into another brief.** Also tested: `historicalvitalrecords.nycrecords.gov` does not resolve (502
-CONNECT); `www.archives.nyc` is 200 and is the one reachable member of the set.
+**2. The Zuckerman entry is BLOCKED, not disproved — DO NOT RETRACT IT.** The index row reads
+`Zuckerman | Modes | Oct 1 | 1921 | 12803 | Kings | Z265`. **"Modes" is the GROOM — Moses himself,
+not his father.** The claim under test is that *Moses's parents* are Abraham and Sarah of 254
+Madison Street, and **the index carries no parents at all** (its columns are Last Name, Given Name,
+Month/Day, Year, CtfNum, County, Soundex, ID). Chart 20/21 stands at **LIKELY with its gap named**:
+neither retracted nor promoted. Retracting it off the groom field is the same class of error as the
+1837→1830 misread that manufactured an imaginary generation.
 
-**Consequence that needs a decision, not a retry:** certificate 15818 and licence 12803 were the
-only route to four empty chart positions AND the decisive test of the published
-*Abraham & Sarah Zuckerman, 254 Madison Street* entry (graded **Likely**). That test is now
-**blocked, not failed** — the entry is neither confirmed nor retracted. It must not quietly
-harden into fact while the test is unavailable. Raised to the main session at 15:10.
+### What IS newly solid (publishable, and owed a publishing pass)
+
+- **Cert 15818 = Max Rechtman × Beckie Marapolsky, Kings, 9 Dec 1922 — DOCUMENTED (§15).**
+  Cross-confirmed from both index halves independently; the only two rival R-235 Kings 1922 grooms
+  (Angelo *Rectana* #4651, Sol *Richtman* #8784) named and excluded.
+- **Edward E Gray (b. 26 Jul 1929, d. 16 Jan 2004) was TSGT US Air Force, Ft. Rosecrans —
+  DOCUMENTED (§17).** Birth date matches the New Orleans register to the day; eight rival Edward
+  Grays on the same page excluded; controlled negative on "Gray, Roslyn".
+- **Chart positions 16–19 remain EMPTY and nothing was written into them.** Honest, and correct.
 
 ### Open audit questions
 
-1. **Depth lane has no size gate.** `depth/doris_1.jpg` is **0 bytes** at 15:04. Gray solved this:
-   `gray/grabl.sh` writes to `.tmp` and only promotes when `size > 40000`. Copy it. **And a
-   0-byte file is the honest failure — the dangerous one is the refused archive.org node's
-   valid, well-formed ~2 KB JPEG at 160×110 that opens cleanly. Check pixel dimensions, not that
-   the file opens.** A real frame is ~1700 px wide.
-2. **The inverse trap: a ~1130-byte JSON from the NARA catalog is a REAL zero-hit result**, not a
-   failed fetch. Do not re-run those.
-3. **Lane 1 must not be left reading as finished.** The a860 403 closes one *route*, not the
-   question. Unworked: `www.archives.nyc` finding aids, and whether 15818/12803 exist in any
-   reachable index at all.
-4. **Zuckerman 254 Madison Street — see above.** Blocked ≠ confirmed.
-5. **Gray — three-quarters of the brief is still untouched**: the 1904 estate file and the
-   pre-1894 first marriage (`gray/L49K.json`, the cheapest open target). 1860 in progress now.
-   The 1850 Amite negative is recorded but **still carries no GRADE line**.
-6. **Gray — the asserted mother "Matilda Gray b. 1805" is unsourced**, on a profile with two
-   demonstrably wrong attachments. Not evidence. Watch for it being published as fact.
-7. **Marapolsky — Bessie Rosenberg's father was never searched** (R-251, never run). Two
-   Louis Marapolskys both "54 y" (Kings 1932 #21546; Bronx 1937 #2392) **must not be merged.**
-8. **Russ Morgan's 1943 Wikimedia portrait returned HTTP 429 four times.** If it 429s again, it is
-   rate limiting — **wait, do not parallelise, and do not switch identity.**
+1. **Sarah Zuckerman's soundex death run was never done** — the lane said so itself. It is the
+   difference between a negative and a controlled negative, and it is cheap. Highest-value small job.
+2. **15818 and 12803 are CERTIFICATE numbers, not licence numbers.** Three briefs have said
+   "licence". Stop propagating it.
+3. **Depth lane still has no size gate — 12 zero-byte JPEGs now** (was 7). They are *honest*
+   failures (index probes past the last image), not the 160×110 impostor, but they will be mistaken
+   for data. Copy `gray/grabl.sh`: write `.tmp`, promote only when `size > 40000`.
+4. **The 160×110 trap is NOT firing anywhere — verified by pixel dimensions, not by "it opens".**
+   Gray 1700×2169–2245 and 2412×3835; depth 6124×4684, 4931×3706, 2000×795, 1800×1393. A refused
+   archive.org node returns a clean ~2 KB JPEG at **160×110**; always `identify`, never just open.
+5. **Gray left the 1860 Amite sweep mid-stride** to chase 1903/04 newspapers. Reel 0577 is the
+   right film (§21) and frames 148–280 are already on disk. Do not let the lane read as finished on
+   1860; and the 1850 Amite negative **still carries no GRADE line**.
+6. **Gray re-fetched the killed St. Louis 1850 page once** (`gray/stl1850.jpg`, 15:09). One fetch to
+   read a header is defensible, but that lead was **killed with evidence in the 04:35 audit §1** —
+   do not spend more on it.
+7. **"Matilda Gray b. 1805" is unsourced**, on a profile with two demonstrably wrong attachments.
+   Not evidence. Watch for it being published as fact.
+8. **Marapolsky — Bessie Rosenberg's father was never searched** (R-251). Two Louis Marapolskys both
+   "54 y" (Kings 1932 #21546; Bronx 1937 #2392) **must not be merged.**
+9. **Russ Morgan's 1943 Wikimedia portrait still not attempted** (no commons call anywhere). It
+   429'd four times. **429 means wait** — do not parallelise, do not change client identity.
 
 ### What the next coordinator should check first
 
-- Liveness probe **with epoch sort**. Then `identify` the newest frame in each lane's cache and
-  **read the pixel width**.
-- Has `site/` (publishing) resumed? It was the one lane still down at 15:10.
-- **`iiif.archive.org` is the first route for any archive.org reel** — it defeats node refusal
-  entirely and retires both whole-reel downloads and the 412 MB PDF workaround.
-  **IIIF `_<NNNN>` = `page/n<NNNN>` = log frame (NNNN+1).**
-- **Open any attached "source" and read its printed header before passing it to a lane.** A
-  tree-attached source can be the right title and the wrong record: a genuine 1850 census page for
-  **St. Louis, Missouri** was attached to a Mississippi man and cost a whole false lead.
-- Audit every first claim on four tests: a second agreeing fact beyond the surname; alternatives
-  named and excluded; a grade; and for a negative, a control proving the source was searchable.
-- **Closed hosts — nobody resumes them, nobody routes around them:** `statueofliberty.org`,
-  `stevemorse.org` (403 to proxy), `a860-historicalvitalrecords.nyc.gov` (Akamai 403),
-  `ia902802` node (use `iiif.archive.org`).
+- `date -u`, then the liveness probe **with epoch sort**. Then `identify` the newest frame per lane
+  and **read the pixel width**.
+- **Did the publishing pass happen?** §15 and §17 are owed one; §14 is owed a deliberate
+  **non**-change (Zuckerman must come through still reading LIKELY).
+- **`iiif.archive.org` is the first route for any archive.org reel** — defeats node refusal, retires
+  whole-reel downloads and the 412 MB PDF workaround. **IIIF `_<NNNN>` = `page/n<NNNN>` = log frame
+  (NNNN+1).** And **read the manifest's `summary` field before scanning a census reel** — it names
+  every county on that reel *and the neighbouring reels* (§21).
+- **The inverse trap: a ~1130-byte JSON from the NARA catalog is a REAL zero-hit result**, not a
+  failed fetch. Do not re-run those.
+- **Open any attached "source" and read its printed header before briefing a lane on it.** A genuine
+  1850 census page for **St. Louis, Missouri** was attached to a Mississippi man and cost a false lead.
+- **Closed hosts — nobody resumes them, nobody routes around them:**
+  `a860-historicalvitalrecords.nyc.gov` (Akamai 403), `statueofliberty.org`, `stevemorse.org` (403),
+  `coraweb.sos.la.gov` (403), **`tile.loc.gov` (403 — the image/tile server behind Chronicling
+  America, blocked 15:22)**, `ia902802` node (use `iiif.archive.org`).
+  `historicalvitalrecords.nycrecords.gov` does not resolve. `www.archives.nyc` and
+  `chroniclingamerica.loc.gov` itself DO work — it is only the tile host that refuses, so a
+  Chronicling America hit is findable but its page image may not be fetchable by that route.
 - Known waste, each already paid for once: more than three parallel image fetches; whole-reel
-  downloads when the page endpoint serves one frame; searching C-265 or S-265 in 1900 New York for
-  a child; reporting in chat instead of appending here.
+  downloads when the page endpoint serves one frame; **re-running the 432-groom bride sweep — it is
+  already in this file at lines ~361–370**; searching C-265 or S-265 in 1900 New York for a child;
+  reporting in chat instead of appending here.
 
 ## Zuckerman — four routes tested on 28 December, each with a control
 
@@ -4029,7 +4038,7 @@ Pike County is now the first place to look, ahead of Wilkinson, Franklin and Lin
 and the 1856–1893 woman.
 
 # ============================================================
-## COORDINATOR AUDIT — 28 December, 15:20 UTC
+## COORDINATOR AUDIT — 28 December, 15:10 UTC
 # ============================================================
 
 ### 14. STOP — the "Modes" row does **NOT** retract Abraham & Sarah Zuckerman. Read this before you touch that entry.
@@ -4126,14 +4135,14 @@ When you write either name, write the birth year beside it.
   wait. Do not parallelise it, do not change user-agent or client identity, and do not route
   around it.** One request, then back off.
 
-### 20. Lane health, 15:20 — all three briefed lanes live, publishing still down
+### 20. Lane health, 15:10 — all three briefed lanes live, publishing still down
 
 Gray 15:07 · nycvr 15:08 · depth 15:07 — all writing. **`site/` (publishing/fan chart) has not
 written since 04:41 and did not come back with the others after the restart.** Nothing is being
 published while three lanes generate findings; §15 and §17 both need a publishing pass. That is the
 one real gap in the run and it is flagged to the main session.
 
-### 21. Addendum, 15:24 — Gray lane IS on the right reel, and the reel tells you the county order free
+### 21. Addendum, 15:11 — Gray lane IS on the right reel, and the reel tells you the county order free
 
 Reel 0577 was worth verifying before the stride scan was paid for. It checks out, and the IIIF
 manifest's own `summary` field answers the question the stride scan is asking:
@@ -4292,3 +4301,376 @@ one indexed search is still the cheapest corroboration of certificate 15818 in t
 5. Still worth an order even if the above fails: **Kings 1935 death certificate #24755** (the
    age-68 Abraham Zuckerman), and the parental-generation Rechtman death certificates already
    listed in this file — Frank 1922 #14590 first.
+
+### 22. Correction to my own timestamps, and `site/` is back
+
+**My headings in §14–21 were written ~10 minutes fast** (I labelled 15:20/15:24 what was really
+15:10/15:11 by `date -u`). Now corrected in place. Flagging it rather than quietly fixing it,
+because staleness judgements in this file are made off these labels: **take `date -u` at the top of
+every pass and label from it, not from your sense of elapsed time.**
+
+**§20 is resolved: the publishing lane came back at 15:12** — `site/index.html` (231 KB),
+`site/data.js` (87 KB), `site/tpl.html` (196 KB) all rewritten. All four lanes are now live.
+§15 (cert 15818, Documented) and §17 (Ed Gray, Documented) are the two findings owed a publishing
+pass; §14 is owed a **non**-change — the Zuckerman entry must come through that pass still reading
+LIKELY, neither retracted nor promoted.
+
+**New closed host:** `coraweb.sos.la.gov` — **403, network policy** (Louisiana Secretary of State).
+Add it to the blocked list with `statueofliberty.org` and `stevemorse.org`. Do not retest it.
+
+### 23. Audit of the Zuckerman death-index pass — **PASSES, and it is the best-disciplined work in the run**
+
+Checked against the four tests, and it clears them in a way worth copying:
+
+- **It refused both wrong answers.** Asked to promote on a match and retract on a mismatch, it
+  returned *neither*, because the document could not be read. Matching §14 exactly, and reached
+  independently. The chart 20/21 entry stands at **LIKELY**, untouched.
+- **It tested the weakest link rather than the easiest one.** The hypothesis' named gap is
+  "nothing ties Madison Street to Brooklyn", so it went at *that*, on a reachable source, instead
+  of re-attacking the blocked host. Correct instinct.
+- **The control is real and is stated as such:** soundex Zuckerman 1920–1948 returned 12 rows,
+  **identical to the exact-spelling run**, which is what proves no Zukerman/Sukerman variant is
+  hiding. That is a control, not a reassurance.
+- **It declined a control it had not earned.** *"A soundex run was not done for Sarah; the
+  exact-spelling run is therefore not a controlled negative for her, and I am not claiming one."*
+  **This is the sentence the project has been retracting claims for want of.** Copy this habit.
+- **Alternatives named and excluded,** down to "any of the hundreds of Abraham Zuckermans born in
+  Russia about 1867", with the specific rival Kings 1925 marriages and the other Madison Street
+  Zuckerman households cited.
+- **Grade given and enforced:** Possible, "as a thing to order, not as a fact", with the explicit
+  consequence — *nothing from this table goes into the chart, the artifact or any person's record.*
+
+**The one open item it leaves, by its own admission: Sarah's soundex run.** Cheap, and it is the
+difference between a negative and a controlled negative. Whoever next touches this lane should run
+it and nothing else on this question.
+
+**One correction it made that the next brief must carry: 15818 and 12803 are CERTIFICATE numbers,
+not licence numbers.** Three briefs have now said "licence". Stop propagating it.
+
+### 24. Standing instruction for whoever writes the next lane brief
+
+Two of this run's three briefs contained a factual error that cost real work:
+
+1. *"`a860-historicalvitalrecords.nyc.gov` has just been unblocked"* — it was not; the allow is in
+   force and the **origin** 403s at the Akamai edge. Three runs have now paid to discover this.
+2. *"If the certificate names anyone else, retract"* — correct for the **parents** field, but it
+   primed a reading of the **groom** field, where "Modes" is the expected answer, not a mismatch.
+   A lane following that sentence literally off the index row would have retracted a sound entry.
+
+**Before briefing a lane: open this file, search the host or the record number, and read what is
+already closed.** Both errors above were already answered here before the briefs were written.
+
+### 25. Pass 3, 15:22 — host note and a lane that may have finished
+
+**New closed host: `tile.loc.gov` — 403, network policy.** This is the tile/image server the modern
+Library of Congress uses to serve Chronicling America page images, and the Gray lane hit it at 15:22
+immediately after pivoting to newspapers. **`chroniclingamerica.loc.gov` itself still works** (it is
+recorded reachable at ~line 3046 and the lane's `ca_*.json` searches are returning). So the split is:
+**the search and the OCR text are reachable; the page image by that route is not.** Anyone chasing
+the 1903/04 estate notices should work from the returned OCR text and the `seq-` page references
+rather than paying again to discover the tile host is shut. Do not retest `tile.loc.gov`.
+
+**Lane status, 15:22, epoch-sorted:** `depth/` 15:22 and `gray/` 15:20 are both very active —
+depth is pulling 1910 census images for the Slugg and Gross households (7.5 MB and 8.7 MB single
+pages, legitimate high-res single frames, **not** reel dumps). `nycvr/` 15:12, `site/` 15:12 and
+`fam/` 15:12 have been quiet for ten minutes.
+
+**`nycvr/` has most likely finished rather than stalled**, and should not be re-tasked on a hunch:
+its last log block ends with *"Where this leaves the two marriage records, for whoever picks this
+up"* — a deliberate hand-off, with the host closed, the test left honestly untested, the chart
+positions left empty and the next moves listed. That is a lane concluding correctly, not dying.
+**The one job still open in it is Sarah Zuckerman's soundex death run** (open question 1), which the
+lane itself identified as the gap. If anyone restarts that lane, that is the whole brief — not a
+re-sweep of the groom index, which is already in this file at lines ~361–370.
+
+# ============================================================
+## DEPTH LANE — the confirmed people, 28 December (Gross / Morgan / Slugg)
+# ============================================================
+
+Brief: do not chase missing parents (three other lanes own those). Take people already
+confirmed and get documents nobody has pulled. Appended as the work went, not at the end.
+
+### NEW METHOD — the NARA catalog indexes the 1910 census BY NAME, free, no login
+
+This is the most valuable thing in this run and it should be promoted to SKILL.md.
+
+`https://catalog.archives.gov/proxy/records/search?naId=<id>` and
+`...?q=<phrase>&rows=N` (the existing `gen/nara.py` wrapper) search **the full text of every
+record's `scopeAndContentNote` and of every `digitalObjects[].objectDescription`**. Two series
+turn that into a name index:
+
+1. **`Population Schedules for the 1910 Census`.** Each *item* is one census sheet, and its
+   `scopeAndContentNote` is a complete transcription header plus **every person on the sheet**:
+   `Surname, Given Name; Family Number; Age; Birth Year; Place of Birth`. The item's
+   `digitalObjects[0].objectUrl` is a direct ~8 MB JPEG of the sheet at ~5300x3800 — no login,
+   no `ark:`, no Fold3 wall. The parent *fileUnit* title gives county, city, **ward, division and
+   the district's boundary streets**.
+   So `q='"Gross, Hermina"'` lands on the exact sheet. **Search the surname-comma-given form in
+   quotes**; a bare name search drowns in muster rolls. Two names together
+   (`'"Morgan, Mae" "Morgan, Russel"'`) narrows to a household, when both are indexed.
+   *Coverage is not complete* — several Lackawanna County households that must exist did not
+   surface (see the negative below) — so treat a miss as "not indexed", not "not enumerated".
+2. **`Draft Registration Cards for <State>` (WWII registrations 1, 2, 3, 5, 6; 1940–1945).**
+   Here it is the *image* that is described: every `objectDescription` carries
+   **name, birth date, birth place, registration date and place, residence, race, complexion,
+   eye and hair colour, height, weight, and the named next of kin with their relationship**.
+   One API call returns up to ~1,000 of them, so a file unit such as
+   *"Gross, Darwin – Gross, Pete"* can be read end to end as text in two calls.
+   **The Fourth Registration is a different series** (`Registration Cards of the Fourth
+   Registration`, and per-state variants) and its objects carry **no description at all** —
+   only "Image provided by Ancestry." Those must still be browsed by image as Max Rechtman's was.
+
+Other series that answered a name query the same way, worth remembering: `Index to Petitions for
+Naturalization`, `Alien Case Files` (A-Files — the note gives date of birth, date and port of
+entry and country of birth), `Population Schedules for the 1950 Census`.
+
+### Russ Morgan's WWII draft card — READ IN FULL (new)
+
+Source: FamilySearch published-tree image, `G353-VKS` images/i/2 — *Russ Morgan, "Illinois, World
+War II Draft Registration Cards, 1940-1945"*. Both sides on one frame. Saved at
+`/tmp/claude-0/s/546360136021/scratchpad/depth/russ_dft.jpg`.
+
+> Order number T 10,804 · **Name: Russ — Morgan** (no middle name; he signs *Russ Morgan*)
+> Residence **5555 Sheridan Rd, Chicago, Cook, Ill.** · Mailing address **1585 Broadway, New York
+> City, N.Y.** · Telephone **Longbeach 8500** · Age **37** · **Date of birth April 29 1904** ·
+> **Place of birth Scranton, Pa.** · Person who will always know your address: **Mrs. Russ Morgan,
+> 5555 Sheridan Rd, Chicago** · Employer and place of employment **Edgewater Beach Hotel, Chicago,
+> Cook, Ill.** · in red pencil, *540 N. Michigan Av.*
+> Registrar's report: White · **6 ft · 210 lbs** · eyes **blue** · hair **black** · complexion
+> **ruddy** · *"tiny scar on right side of nose"* · registrar **Jeannette Bent**, Local Board 73,
+> 4554 N. Broadway Rm 324, Chicago · **date of registration Feb 16/42**.
+
+**Audit.** Right man? The surname is common; the second, third and fourth agreeing facts are the
+**Edgewater Beach Hotel** (the band's long Chicago residency), the **1585 Broadway** mailing
+address (the music-business block), and a birth of **29 April 1904 at Scranton** that matches the
+Scranton city birth register entry of April 1904 already read. No second Russ Morgan born that day
+in Scranton and working at the Edgewater Beach could exist. **GRADE: Documented.**
+What it adds beyond the chart: his own hand on his birth date and birthplace — *independent of
+Wikipedia and of the birth register* — his height, weight, colouring and the scar, his Chicago
+address and telephone, and that in February 1942 he was married (the card names only "Mrs Russ
+Morgan", not a given name). 16 February 1942 is the **Third** Registration (men 20–21 and 35–44),
+which is the right one for a man of 37; it is **not** the Fourth Registration.
+*Correction to a line on the chart:* the chart says "Registered for the draft at Chicago,
+16 February 1942" — correct, and now sourced to the card itself rather than to an index entry.
+
+### The Gross household in the 1910 census — FOUND AND READ (new)
+
+Nobody had pulled this. `q='"Gross, Hermina"'` → naId **91562777**,
+*Pennsylvania: PHILADELPHIA County, Enumeration District 358, Sheet No. 2A*; file unit
+*Philadelphia City, **Ward 20; Division 25**, bounded by Columbia Ave, Warnock, Oxford, Fawn*.
+Image: `.../T624-1910_Census/0001/T624_1394/T624_1394/images/0635.jpg`, saved as
+`/tmp/claude-0/s/546360136021/scratchpad/depth/g1910.jpg`.
+
+**House 1646, dwelling 18, family 40 — NORTH EIGHTH STREET, Philadelphia, 15 April 1910:**
+
+| line | name | rel | age | m | yrs mar | children | birthplace | mother tongue | imm | nat | occupation |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 29 | **Gross, Samuel** | head | 40 | M1 | **15** | | Hungary | **Magyar** | **1892** | **Na** | **Salesman, Pictures** |
+| 30 | **Hermina** | wife | 38 | M1 | 15 | **6 born / 6 living** | Hungary | **Magyar** | **1889** | — | none |
+| 31 | **Harry** | son | 13 | S | | | **New York** | | | | at school |
+| 32 | Bertha | dau | 11 | S | | | Pennsylvania | | | | |
+| 33 | Selma | dau | 8 | S | | | Pennsylvania | | | | |
+| 34 | **Norba** | **dau, F** | 6 | S | | | Pennsylvania | | | | |
+| 35 | Julius | son | 4 | S | | | Pennsylvania | | | | |
+| 36 | Edna | dau | 2 | S | | | Pennsylvania | | | | |
+
+Also in the house: roomers Herman Hyson (40, Roumania), Philip Stager (40, Germany), John Snyder
+(22, Hungary), and a servant, Kenneth Perss (F, 17, Hungary).
+
+**What this settles, and what it unsettles.**
+- **"Married 15 years" in April 1910 → married 1894–95.** An independent, third witness to the
+  **2 June 1895 Manhattan marriage**. GRADE: Documented.
+- **Harry's birthplace is New York**, written down sixteen years before the Cleveland licence said
+  the same. The 1900 census's "Pennsylvania" is now outvoted two to one. GRADE: Documented.
+- **Mother tongue Magyar, for both of them** — not Yiddish, not German. This is a real narrowing
+  of the Hungarian search: it points away from the German-speaking west and the Yiddish-speaking
+  north-east Carpathian counties and towards the **Magyarised Jewry of the central and eastern
+  plain**. The same enumerator wrote "Jewish" as the mother tongue of three neighbouring Hungarian
+  households on the same page, so the answer was a real choice, not a default. GRADE: Documented
+  (that they answered Magyar); the inference about the region is **Possible**, no more.
+- **Samuel is "Na" — naturalised — in 1910 and already "naturalized" in 1900.** A pre-1906
+  naturalisation names no town, which is why this line has no town yet.
+- **The arrival years do not agree with each other and should never be quoted as one.**
+  Samuel: **1895** (1900 census) · **1892** (1910 census) · **1886 or 1888** (1930 census, the last
+  digit overwritten). Hermina: **1889** (1910 census). GRADE: the conflict itself is Documented;
+  no single year is better than **Possible**. 1889–1892 is the window the two fuller schedules
+  agree on, and it is consistent with a June 1895 marriage in Manhattan.
+- **A second conflict: children born and living.** 1900 says **5 born / 2 living**; 1910 says
+  **6 born / 6 living**. Both cannot be true — three children cannot un-die. The 1910 figure looks
+  like an enumerator who simply counted the children in front of him. Recorded, not resolved.
+- **"Norba" is entered as a DAUGHTER, sex F**, aged 6. The tree carries this child as
+  **Norbert Gross (`GD1H-B89`), male**. The 1910 schedule disagrees with the tree. Flagged, not
+  resolved — a single enumerator's tick is not proof either way.
+
+### The Gross household in the 1930 census — READ (new)
+
+FamilySearch `GDR3-KLW` images/i/0. **Pennsylvania, Philadelphia City, Ward 20, Block 51**,
+house **1741**, dwelling 117, family 132, 1 April 1930 (saved as `depth/GDR3-KLW_0.jpg`):
+
+- **Gross, Samuel**, head, **owns, home valued $6,000**, no radio, M W **59**, married,
+  **age at first marriage 22**, reads and writes, b. Hungary, father and mother Hungary, mother
+  tongue **Magyar**, immigrated **188[6/8]**, **Na**, **Salesman — merchandise** (code 4590),
+  wage worker, at work, not a veteran
+- **Herminia**, wife, F W **58**, married, age at first marriage **22**, b. Hungary, Magyar,
+  immigrated 18[9]?, **Na**, no occupation
+- **Julius**, son, 24, single, b. Pennsylvania, **Salesman, jewelry** (code 4590)
+- **Bertha**, daughter, 31, married, age at first marriage 21, b. Pennsylvania
+- **Devine, Louis**, son-in-law, 36, b. **New York**, parents Russia, **knitter, sweater factory**
+- **Rita**, 9, b. Pennsylvania, father b. New York and mother b. Pennsylvania — so Rita is
+  **Bertha and Louis Devine's daughter**, i.e. Samuel's granddaughter, not his daughter.
+
+"Age at first marriage 22" for both, at ages 59 and 58, again gives a marriage about 1893–94:
+a **fourth** independent witness to the 1895 marriage, within a year.
+
+**And a piece of family geography worth having.** In April 1930 **Samuel and Hermina were at 1741,
+Ward 20 block 51, while Mae and the four girls were at 1744 North Eighth Street, Ward 20 block 53**
+— the same ward, two blocks apart. Harry's parents and Harry's children were near neighbours.
+
+### Harry Gross in the 1930 census — he is NOT on the sheet with his daughters
+
+The 1930 sheet that carries the four girls (`GDR3-RGD` images/i/1, Philadelphia Ward 20, **Block 53**,
+house **1744 North Eighth Street**, dwelling 53, family 55) **begins at line 1** with
+**Lois 9 (b. Michigan), Doris 7, Roslyn 3, Shirley 1 month**, all entered as *Daughter*. The head
+and wife of family 55 are therefore on the **preceding sheet (side B, lines ~97–100)**, which
+FamilySearch does not expose. FamilySearch's own index calls this "Shirley Gross in household of
+**Lois Gross**" — i.e. the indexer had no head either.
+**So it is still unknown whether Harry was living with Mae and the girls in April 1930**, and the
+earlier note in this file that the 1930 census shows the girls "with father born New York" is
+about **columns 19–20 of the children's own lines**, not about Harry being present. Getting the
+preceding sheet is the next cheap step on this question.
+
+### Harry Gross did NOT register for the WWII draft in Pennsylvania — a CONTROLLED negative
+
+Series `Draft Registration Cards for Pennsylvania`, file units **naId 362406682** and **362407684**,
+*"Gross, Darwin – Gross, Pete" (1 of 2) and (2 of 2)*, **1,964 described images**, every
+description read as text. Registration dates in them run **16 Oct 1940, 1 Jul 1941, 16 Feb 1942,
+30 Jun 1942, 1944, 1945** — i.e. registrations 1, 2, 3, 5 and 6.
+
+**There is no Harry Gross born 1896 in New York anywhere in the run.** The twenty-five Harry
+Grosses in it are, in full: Harry b.1923 Philadelphia; Harry b.1911 New York City (res. Etters,
+York Co., father Joseph); Harry b.1908 Philadelphia; Harry Aduf b.1924; Harry Arras b.1910
+Pittsburgh; Harry Arthur b.1920; Harry Benjamin b.1899; Harry David b.1907 and b.1927; Harry
+Edward b.1909, b.1906 and b.1899; Harry Enos b.1914; Harry Eugene b.1909; Harry Fisher b.1901;
+**Harry Francis b.1907 Etna, Pa.**; **Harry Francis b.1900 Philadelphia**; Harry Frank b.1900
+Philadelphia; Harry Gottlieb b.1899; Harry H b.1909 Russia; Harry Henry b.1909; Harry Irving
+b.1897 Reading; Harry Isadore b.1912; Harry J b.1904; Harry James b.1910; Harry John b.1900;
+Harry Joseph b.1904; Harry Julius b.1897; Harry Leroy b.1921; Harry M b.1910; Harry Milton b.1909;
+Harry Milton Corson b.1900; Harry Robert b.1921 and b.1912; Harry Morris b.1897; Harry Rufus
+b.1902; Harry Willard; Harry William b.1924, b.1923 and b.1921.
+**Note the trap, and do not fall into it: two of them are called HARRY FRANCIS GROSS** — one born
+18 September 1907 at Etna, Allegheny County, wife Jean; one born 10 March 1900 at Philadelphia.
+Neither is ours. This is exactly the "Beware Gross" problem in the flesh.
+
+**Control:** the same run returns Philadelphia men in quantity, including several born in the
+1890s, so the file unit covers Philadelphia and covers men of Harry's age. The negative holds.
+
+**What the negative means.** Harry was living outside Pennsylvania in 1940–42. That fits: he was at
+**1895 East 73rd Street, Cleveland** when he married in 1926, Mae was **head** of the Philadelphia
+household without him in 1940, and he died at **Los Angeles** in 1977. **His WWII card is therefore
+to be looked for in Ohio or California, and because he was born 12 May 1896 — before the
+17 February 1897 cut-off — it is a FOURTH Registration card of 27 April 1942, in the series whose
+images carry no descriptions.** That is a browse, not a search: find the Ohio or California Fourth
+Registration file unit whose title spans *Gross, Ha…* and read the frames.
+
+**His WWI card is a separate question and is not solved either.** FamilySearch carries a
+1917–1918 event for him placed at **Bucks County, Pennsylvania**, which is the shape of a WWI
+draft-registration event, but the card is not among the three sources the published-tree API will
+expose (he has 10 sources and `sourceList` is hard-capped at 3), and WWI cards are not in the NARA
+catalogue. **GRADE: Possible, not Documented** — Bucks County is outside this family's otherwise
+tight Philadelphia geography, and the 1940–45 Pennsylvania run above shows how freely a stray
+Harry Gross attaches itself to this man.
+
+### THOMAS SLUGG FOUND ALIVE IN SCRANTON, 1910 — and the Slugg emigration dated (new)
+
+`q='"Slugg, Mary"'` → naId **91455339**, *Pennsylvania: LACKAWANNA County, Enumeration District 108,
+Sheet No. 3B*; file unit *Scranton City, **Ward 15 (part)**, District 2, bounded by the east
+boundary of Ward 21, Luzerne, South Main Ave, Hampton and Hampton extension*. Image
+`.../T624_1360/T624_1360/images/0247.jpg`, saved as `depth/slugg1910.jpg`.
+
+**House 502 HYDE PARK AVENUE, Scranton, dwelling 59, family 59, 1910** (the street is written
+vertically in column 1 and reads *Hyde Park Ave*; Hyde Park is Scranton's Welsh quarter):
+
+| name | rel | age | cond | yrs mar | children | birthplace | mother tongue | imm | nat | occupation |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Slugg, John** | head | 34 | M1 | 9 | | **Wales** | Welsh | **1887** | **Na** | **machinist, machine shop**; owns the house free |
+| **Mary** | wife | 31 | M1 | 9 | **3 born / 2 living** | Wales | Welsh | | | — |
+| Mary | daughter | 8 | S | | | Pennsylvania | | | | — |
+| David | son | 3 | S | | | Pennsylvania | | | | — |
+| **Slugg, Thomas** | **father** | **65** | | | | **Wales** | Welsh | **1887** | **Na** | **miner, coal mines** |
+
+**Audit — is this Mary Ann Slugg's father?**
+- *Second fact beyond the surname:* the tree's Thomas Slugg (`G6KP-S32`) is born about 1843–1845 in
+  Wales; this man is **65 in April 1910 → born about 1845**. Third: **Scranton**, which is where
+  his daughter married, bore her children and where his wife **Mary James died in 1909 and was
+  buried in Washburn Street Cemetery** — a death already on the chart. Fourth: he is living as
+  *father* in the household of a **John Slugg born in Wales in 1876**, which is the right slot for
+  one of Mary Ann's brothers (the tree has brothers born 1873 Wales, 1878 and 1881 Maesteg).
+  Fifth: the grandchildren are **Mary** and **David**, the family's own repeating names.
+- *Who else could it be?* An unrelated Welsh Slugg family in the same small city. The surname is
+  rare enough that an entire printed Wiltshire register series holds none of it (see the Slugg
+  audit above), and Scranton is not a place a second one would independently appear.
+- **GRADE: the household is Documented; that its Thomas Slugg is Mary Ann's father is LIKELY.**
+  What would settle it: his death record or his stone, or John Slugg's marriage naming his parents.
+
+**What it adds.** The Slugg family **crossed from Wales in 1887** and were naturalised; Thomas was a
+**coal miner** — which puts the two sides of Mae Morgan's ancestry, Morgan and Slugg, in the same
+Lackawanna pits; and the family home in 1910 was **502 Hyde Park Avenue**. Mary Ann, born 1875,
+would have been **twelve** when the family emigrated.
+Also on the same page, two Welsh **Morgans** households (John Morgans 46 and Elizabeth 48, both
+Wales, with Maude 20, Hayden 15 and John 13; and Jane Morgans 40, Wales, with Edith 12, Ethel G 5)
+living three doors from the Sluggs. **No relationship is claimed** — Morgans is the commonest
+Welsh surname there is — but anyone working the Charles J. Morgans lane should know they are there.
+
+### Thomas Morgan's 1927 Luzerne County licence — re-read, fuller than the earlier note
+
+`K6F5-BQB`/`K6F5-B7M` images/i/2 (the same frame for both parents; it is a *derived* source, not
+their own marriage). **Application no. 16208, Luzerne County**, sworn 14 September 1927, licence
+issued and married **14 September 1927** by **H. L. Coughnour of Nanticoke**:
+groom **Thomas Morgan**, **electrician**, **6 Loomis Park, Hanover Twp**, age 28, **born Scranton,
+Pa.**; father **"Eleager"**, mother **Mary**, mother's maiden name **Slugg**; **residence of both
+parents Hanover Twp, Pa.**; **father's occupation Sect[ion] Foreman**, mother's **H.K.**
+(housekeeper); **father's birthplace Scranton, Pa.**, **mother's birthplace Wales**.
+Bride **Sarah Warlow**, **teacher**, 311 E. Union St, Nanticoke, 33, b. Nanticoke; father
+**William** (deceased), mother **Mary**, maiden name **Vivian**, of Nanticoke; father born Wales,
+mother born England.
+New against the existing note: Eleazer's **birthplace stated by his son as Scranton** (not merely
+"Pennsylvania"), Mary Ann's as **Wales**, both parents' residence, and Mary Ann's occupation.
+**This is NOT Eleazer and Mary Ann's own marriage record**, which is still unfound.
+
+### Negatives and blocks recorded on this pass
+
+- **`upload.wikimedia.org` and `commons.wikimedia.org` are both rate-limiting this container.**
+  `commons.wikimedia.org/w/api.php` returns the plain-text *"You are making too many requests to
+  the API"* notice; `upload.wikimedia.org` returns **HTTP 429** with an HTML error body.
+  A previous agent saved two of those error pages **as `site/russ_raw.jpg` and `site/r.jpg`** —
+  3,641-byte HTML files with a `.jpg` name. They are **not referenced by `index.html`**, so nothing
+  on the published chart is broken, but **delete them rather than publish them**. The correct
+  Commons path is `/wikipedia/commons/2/22/Russ_Morgan.jpg` (md5 of the filename begins `22`); the
+  earlier `1/16/` guess was simply a wrong hash and returns 400, not 429. Retry later, once.
+- **`chroniclingamerica.loc.gov` no longer serves its own API.** Every path 308-redirects to
+  `www.loc.gov/chroniclingamerica/...`, which 404s. The live endpoint is
+  `https://www.loc.gov/collections/chronicling-america/?q=<terms>&fo=json&c=<n>`; use **`q`**, not
+  `qs` (with `qs` the result count is the whole collection and the filter is silently ignored —
+  a classic silent-filter bug, so **run a control**). `pagination.of` is pages, not hits.
+  *Result for this family:* `q="Russ Morgan"` returns about **2,070 pages**, but they are
+  overwhelmingly **radio schedules and dance-hall listings** in Waterbury, Lewiston, Montana and
+  Omaha papers, 1936–1950. `"Russ Morgan" "Nanticoke"` returns **zero**. No Scranton or
+  Wilkes-Barre paper of his era is in the collection, so **Chronicling America will not produce
+  the Scranton obituary that would name his sister Mae.** Low-yield; do not spend a session on it.
+- **1950 census, Philadelphia.** The six enumeration districts touching **Wallace Street in Ward
+  24** — 51-906, 51-911, 51-913, 51-914, 51-915, 51-916 — were each tested with `name=Gross`.
+  Nothing that could be Mae's household (one "Ross Ch", one "Rose Sheodare R"). The 1950 index is
+  OCR of handwriting and records roughly the head only, so this is a **weak** negative; it means
+  Mae was probably no longer at 3831 Wallace Street, not that she is absent from the census.
+- **The "Alien Case File (A-File) for Hermina Gross"** in the NARA catalogue (naId 647494305) is
+  **not our Hermina**: date of birth 13 August 1875, entered the United States 1 June 1907. Ours
+  was born April 1872 and was married in Manhattan in 1895 with a child born in 1896. Ruled out.
+- **FamilySearch `sourceList` is still hard-capped at three.** Confirmed again on three further
+  endpoints, all 404 with a JSON body: `/published/persons/<PID>/sources`,
+  `/published/persons/<PID>/sourceList`, `/published/sources/<PID>`. Harry Gross has 10 sources and
+  Russ Morgan 13; seven and ten of those are unreachable. This is why Harry's WWI card and Russ's
+  1923 passport application and 1923 Pennsylvania marriage cannot be opened from here.
+- **Harry's Los Angeles death index re-read** (`GD5N-43Z` images/i/1): *Index to Deaths, printed
+  04-10-78, page 48* — **GROSS HARRY F, 02 04 1977, certificate 4577, office number 00042950** and
+  **GROSS HOWARD F, 02 04 1977, certificate 4577, office number 00042960**. Two office numbers, one
+  certificate: it is a clerical doublet, now seen on the page rather than inferred.
