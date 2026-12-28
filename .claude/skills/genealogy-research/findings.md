@@ -7419,3 +7419,228 @@ placed in his county.
 `finding.mdah.ms.gov` and `mdah.ms.gov` (the statewide groom-indexed marriage cards 1801–1925),
 `interment.net`, `roadsidethoughts.com`. **FamilySearch individual ARK record pages read fine
 without login; FamilySearch *search* is a login wall.**
+
+# ============================================================
+## MARTIN "MARTY" MORROW — he is almost certainly MARTIN MOROPOLSKY of 595 Watkins
+## Street, Brooklyn. The coordinator's Mos/Morowitz hypothesis is REFUTED with controls.
+## 28 December, living-relatives lane
+# ============================================================
+
+Lane: the two living relatives the family names — **Martin "Marty" Morrow**, said to be a cousin
+of Albert Richman, b. ~1934, veteran, married in California, moved there ~1964; and **Steve Altman
+of Aurora**, said to connect through Martin. No addresses, telephone numbers or other personal
+details of any living person were collected, looked for, or are recorded here.
+
+### THE BRIEF'S ROUTE 1 NO LONGER EXISTS — `1940census.archives.gov` is retired
+
+`https://1940census.archives.gov/` and every path under it answer **HTTP 302 to
+`https://www.archives.gov/research/census/1940/research/census/1940/faqs`**, a static FAQ. The
+name index that site carried in 2012 is gone. **There is no free name-indexed 1940 census reachable
+from this container.** The 1940 schedules are still readable *by enumeration district* through the
+NARA catalog proxy (findings §"NEW METHOD", `q="1940 Census Population Schedules - New York -
+Kings County - ED 24-XXXX"`), so a 1940 household can be read only once its ED is known.
+**Do not brief another agent to search 1940 by name.**
+
+### THE HYPOTHESIS "Morrow = Mos(k)owitz / Morowitz" IS DEAD. Both directions, with controls.
+
+**Direction 1 — from the bride side.** I looked up, by certificate, the **groom of every
+Marapolsky-class (M614) bride in the whole New York City index**, which no previous pass had done.
+`POST /records-search/groom_lookup.php` with `CertNbr, County, Year`:
+
+| bride | date, county, cert | **groom** |
+|---|---|---|
+| Miropolsky Klara | 27 Dec 1907 Manh 491 | Kozakoyitz, Sam |
+| Meropol Sara | 18 Dec 1908 Manh 23405 | Goldstein, Morris |
+| **Marapolsky Becky** | **21 Apr 1909 Manh 8395** | **Abraham, Louis** |
+| Meropol Clara | 6 Mar 1909 Manh 5256 | Steinberg, Morris |
+| Mirapolski Sara | 12 Nov 1909 Manh 23877 | Greene, Ben (index gives Nov 17) |
+| Miropolsky Vely | 13 Jan 1910 Bronx 123 | Schotehon, Abraham |
+| Meropol Esther | 7 Jan 1912 Manh 1710 | Beiss, Alexander |
+| Miropol Fannie | 15 May 1915 Manh 10807 | Brichky/Brichry, Jacob (two rows, one man) |
+| Miropolsky Dora | 13 Mar 1916 Bronx 905 | Katz, Michel |
+| Miropolsky Jennie | 11 Jun 1916 Bronx 1786 | Bookbinder, Philip |
+| Miropolsky Matilda | 7 Feb 1929 Bronx 1252 | Feldman, Irving |
+| Meropol Gertrude | 24 Dec 1933 Bronx 9405 | Glaser, Barney |
+
+**Not one is a Moskowitz, Morowitz, Mosowitz or Morrow.**
+
+**Direction 2 — from the groom side.** All **20 Morowitz grooms** in the index 1888–1937 were
+listed and the bride of every Kings one, plus every one in the 1922–1935 window, looked up:
+Gross Mary, Aaron Anna C, Finkelstein Gussie (twice — the same couple, licence 1914 and
+certificate 1915), Rosen Helen, Kahn Sally, Adlowitz Bella, Rosenberg Golda, Weiner Bertha,
+Fine Beatrice, Portnoy Sarah, Seitave Roslyn, Weiner Mary. **No Marapolsky-class bride.**
+And all **97 Morrow grooms 1920–1937**: the given names are Scots-Irish almost without exception
+(Carl, Leland, Oliver, Cornelius Earl, Russell Paul, Forrest, Washington M, Dewey, Clovis,
+De Lorma). **No Brooklyn Morrow groom in the window has a Jewish given name.**
+
+**Control:** the method returned a named counterparty for every certificate tried, including
+cert 8395, whose groom (**Louis Abraham**) independently confirms the bride-side row this file
+already held. The negative is a result, not a failure to search.
+
+**An index artifact worth knowing:** Kings cert **789 of 1931** returns *two* brides — McGrath
+Elizabeth (Jun 20) and Weiner Bertha (Jan 11). The groom row (Harry Morowitz, Jan 11) matches
+Weiner by date. **A certificate number is not unique in this index; match on the date too.**
+
+### THE M614 SWEEP IN THIS FILE WAS INCOMPLETE — it missed the spelling that mattered
+
+§"German Genealogy Group, soundex M614" lists the Miropol-family rows **selected by eye**, and the
+eye missed **Moropolsky** in every index. Re-run with a regex instead (`opol|apol|ropol|rapol`),
+the M614 universe gains: grooms **Meerapol Joseph 1911**, **Moropolsky Louis 1926 Manh 20192**,
+**Moropolsky Phillip 1933 Queens 2753**, **Moropolsky Irving 1937 Kings 1475**; brides Mearopol
+Charlotte 1909, Morapoli Elizabeth 1923 (Italian); naturalisations **Moropolsky Louis, Julia, Anne,
+Ida**, Meeropolsky Leon/Max, Meeropol Adele/Max, Myropolsky Tamara, Maropol John; deaths Merropol
+Nathan 1918 and — found only by *exact* search — **Moropolsky Jacob, 50y, Kings, 22 Mar 1944,
+cert 6652**.
+
+**And a methodological correction that matters for every negative taken from this site:**
+**the GGG soundex runs are capped at about 500 rows.** The deaths and naturalisations soundex runs
+hit the cap, which is why Jacob Moropolsky's 1944 death is absent from the soundex result but
+present in the exact-spelling result. **A soundex negative from this site is worthless unless the
+row count is well under 500 or the run was split by year.** Exact-spelling searches are sound.
+
+### THE FIND: a Martin of exactly the right age in a Marapolsky-class Brooklyn household
+
+**1950 census, Kings County, ED 24-1754, sheet 13, lines 1–3, 595 Watkins Street, apt 3 rear,
+dwelling/household serial 127.** Image
+`1950census/43290879-New_York/43290879-New_York-036106/43290879-New_York-036106-0013.jpg`.
+Read from the image, not the index:
+
+- **Moropolsky, Phillip** — head, W M **44**, married, born **England** (coded 210),
+  **not naturalised** ("no"), working.
+- **— , Julia** — wife, W F **31**, married, born **Russia** (155), **naturalised "yes"**,
+  keeping house. Sample line 2: in the same house a year ago; **father born Russia, mother born
+  Russia**; earned $200 in 1949.
+- **— , Martin** — **son**, W M **15**, never married, **born New York**.
+
+ED 24-1754 = Brooklyn AD 13, Tract 920 part, bounded by Lott Ave., Stone Ave., Hegeman Ave.,
+Watkins — the Brownsville/East New York border, about half a mile south of 236 Blake Avenue.
+
+**And Phillip's own marriage, which the Kings-focused sweep missed because it is in QUEENS:**
+**Moropolsky, Phillip × Cohen, Julia — Queens County, 6 August 1933, certificate 2753.**
+(GGG groom index; bride confirmed by `bride_lookup.php` on the same cert.) A son born about
+1934–35 sits exactly where that marriage puts him.
+
+### WHAT THIS MEANS, AND WHERE THE FAMILY'S MEMORY IS WRONG
+
+**"Morrow" is almost certainly a shortening of MOROPOLSKY — which is Becca's own maiden surname,
+not a Mos(k)owitz at all.** The coordinator's hypothesis had the right instinct (an Americanised
+name) and the wrong source name.
+
+**That moves the blood link from Martin's mother to Martin's father.** The family says *Martin's
+mother was a sister of Becca*. The records say Martin's mother was **Julia Cohen**, and the
+Marapolsky-class name is his **father's**. If Martin is Albert's cousin at all, it is because
+**Phillip Moropolsky was a brother of Beckie Marapolsky** — i.e. the generation is right and the
+sex of the connecting sibling is what memory inverted. Family memory inverting which parent carried
+the surname is a commonplace; it is also exactly the kind of thing this file exists to catch.
+
+**A third reading of "Mosowitz" that nobody has tested.** The family may be remembering **Becca's
+mother's maiden name**, not Becca's own and not Martin's. A grandmother's maiden name attaching
+itself to the wrong woman two generations later is ordinary. **Kings certificate 15818 settles it
+in one line** — it names Becca's mother.
+
+### GRADES — and I am not grading these higher than the evidence
+
+- **Phillip Moropolsky × Julia Cohen, Queens, 6 Aug 1933, cert 2753** — **Documented.**
+  Two independent index sides (groom search, bride lookup by certificate).
+- **Phillip, Julia and son Martin Moropolsky at 595 Watkins St, Brooklyn, April 1950** —
+  **Documented.** Read from the census image.
+- **Martin Moropolsky is the family's "Martin Morrow"** — **LIKELY, not documented.**
+  Agreeing facts: the given name; age 15 in April 1950 → born about Apr 1934–Apr 1935, against a
+  family-stated age of 92 (born ~1934); born New York; Brownsville/East New York, the Richmans'
+  own quarter of Brooklyn; the surname is the same rare M614 class as Becca's maiden name; and
+  Moropolsky → Morrow is the obvious shortening.
+  **Who else it could be:** a genuine Morrow family. New York had many, and Brooklyn's 1950 index
+  returns 633 sheets with a Morrow-like token. **The control I ran is weak and I will say so:**
+  no Brooklyn 1950 sheet carries both a Morrow and a Martin in its OCR names (the three that do
+  are Martino, Martini and a Smith Martin) — **but the 1950 OCR index records roughly one name per
+  household, the head, and drops children**, so a son Martin in a Morrow household would usually
+  not be indexed at all. That control cannot carry the claim. What carries it is the name shape
+  plus the age plus the neighbourhood plus the family's own "cousin" statement.
+- **Phillip Moropolsky was a brother of Beckie Marapolsky (hence Martin and Albert are first
+  cousins)** — **POSSIBLE. Not more.** For it: same rare surname class, same borough, right
+  generation (Phillip b. ~1905/06, Becca b. ~1900), and the family's independent claim of
+  cousinhood. Against it, and it is a real conflict: **Phillip was born in England and Becca in
+  Russia.** That is survivable — a Russian-Jewish family that halted in Britain on the way to New
+  York produces exactly this — but it is an unexplained gap, not a supporting fact.
+  **No record yet names both of them, or names the parents of either.**
+- **A consistency check that passes:** the 1950 census records Phillip as **not naturalised**, and
+  the GGG naturalisation index (EDNY, SDNY, Bronx) holds **no Phillip Moropolsky** — while it does
+  hold his wife **Julia Moropolsky**, declaration **1939-Sep-06 no. 284587** and petition **1942,
+  vol 1285 no. 358074**, matching her "yes" in the same column. Two records agreeing on a detail
+  neither was consulted for.
+
+### THE BROOKLYN MOROPOLSKY CLUSTER — recorded so the next pass starts here
+
+- **Moropolsky, Louis** — married **Ida Rothenstein**, Manhattan, 26 Jun 1926, cert 20192;
+  declaration **1925-May-29 no. 92153** EDNY; **petition 1928, vol 321, no. 93950** EDNY.
+- **Moropolsky, Anne** — petition **1931 no. 152634** EDNY.
+- **Moropolsky, Ida** — petition **1952 no. 485839** EDNY (very likely Louis's wife).
+- **Moropolsky, Irving** — married **Adele Cohen**, Kings, 17 Jan 1937, cert 1475.
+  (A second Moropolsky marrying a Cohen four years after Phillip did. Noted, not interpreted.)
+- **Moropolsky, Jacob**, 50y, died **Kings, 22 Mar 1944, cert 6652** — born about 1894.
+- **Miropolsky, Aaron**, head, 27, born New York, with wife Sylvia 24 and daughter Selma 4 —
+  **1950 census, Kings ED 24-3551** (Sutter Ave./Amboy/Blake Ave./Herzl, Brownsville), image
+  `…-053845-0022.jpg`. Born about 1922–23; a cousin generation, unplaced.
+- Already in this file: **Marapolsky Louis, 54y, died Kings 7 Nov 1932, cert 21546.**
+  **Do not merge him with Moropolsky Louis above without evidence** — and remember this file's
+  standing warning that there are two Louis Marapolsky/Marpolsky deaths both aged 54.
+
+### STEVE ALTMAN OF AURORA — NOT WORKED, and here is why, honestly
+
+The brief says to work him only once Martin is placed. Martin is placed **Likely, not
+Documented**, and Altman is a living person said to connect *through* Martin — i.e. through
+Martin's marriage (California, about 1964 or later) or through his children. **Every record that
+would make that link is either restricted because the people are living or behind a login:** the
+California Marriage Index 1960–1985 is on Ancestry and FamilySearch only. I did not substitute
+people-search sites, and I collected nothing personal about him. **Aurora, Colorado or Aurora,
+Illinois was never established** — and if it is Aurora, Illinois, the whole Brooklyn premise for
+this family deserves re-examination, because nobody has checked whether Martin's people were ever
+a Chicago family rather than a Brooklyn one.
+
+### NEXT, RANKED — and the first two are one errand for the user
+
+1. **NYC Historical Vital Records, `a860-historicalvitalrecords.nyc.gov`, in a human browser**
+   (403 to every automated client — see the CLOSED block; do not send an agent):
+   - **Queens, Marriage, 1933, certificate 2753** — Phillip Moropolsky × Julia Cohen.
+     **This names Phillip's parents.**
+   - **Kings, Marriage, 1922, certificate 15818** — Max Rechtman × Beckie Marapolsky.
+     **This names Becca's parents**, and it is already top of the standing list.
+   **If the two sets of parents match, Martin and Albert are documented first cousins and the
+   whole question closes.** If they do not, the cousinhood runs through a different Moropolsky and
+   this lane restarts from the cluster above. One trip, two certificates, both answers.
+2. **Kings death certificate 6652 of 1944 — Jacob Moropolsky, 50.** A Brooklyn death certificate
+   names the deceased's parents. Same portal, same trip. Third data point on the cluster's parents.
+3. **Louis Moropolsky's 1928 EDNY petition, vol 321 no. 93950.** A post-1906 petition names the
+   wife **and every child with birth date and birthplace**. If Louis is of the parental generation,
+   that one page lists his children — and would show whether Phillip is among them. NARA New York,
+   paper, not digitised.
+4. **Phillip was an alien in 1950, so he filed an Alien Registration Form (AR-2) in 1940–41** —
+   USCIS Genealogy Program, paid, by the user. It gives place and date of birth and date of
+   arrival, which is the cheapest route to the England question.
+5. **Find the household in the 1940 census.** Needs the 1940 ED for Watkins St between Lott and
+   Hegeman; derive it by reading NARA's 1940 Kings ED description sheets, since the ED finder at
+   `stevemorse.org` is 403 here. Martin would be 5 and the 1935-residence column would say whether
+   they were in Queens.
+6. **England.** Phillip was born there about 1905/06. **`www.freebmd.org.uk` is refused by this
+   container's network policy** (403 at the proxy, "no rule allows this host") — a free,
+   login-free England & Wales birth index that would confirm a Moropolsky birth and give the
+   registration district. **Worth a host allow; it is the only cheap route to the England gap.**
+
+### Site edits I would make, but have NOT made — there is one writer
+
+I have written nothing to `f_body.html`, `data.js` or `f_tail.js`, and I have not published.
+What I would change:
+
+- **Add a person card for Martin Moropolsky / "Marty Morrow"**, living, with **no birth date
+  beyond "about 1934"**, no place of residence, and the relationship chip graded **Possible**,
+  not Likely — the *identification* is Likely but the *link to this family* is only Possible, and
+  the publishing protocol says to grade the link, not the person.
+- **Add Phillip Moropolsky and Julia Cohen** with the 1933 Queens certificate and the 1950 census
+  as sources, both `Documented`. Record type is **certificate**, not licence.
+- **Do NOT attach either of them to Becca in the chart yet.** There is no record naming both.
+  A dotted "claimed cousin — unproven" edge at most.
+- **Open questions:** add "Is Phillip Moropolsky (b. England ~1906) a brother of Beckie
+  Marapolsky?" and "Aurora, Colorado or Illinois?"; and amend the Becca entry to note that the
+  family's "Mosowitz" may be **her mother's** maiden name.
+- **Correct the CLOSED block**: `1940census.archives.gov` is retired, and the M614 soundex runs
+  in this file are capped at ~500 rows and incomplete.
