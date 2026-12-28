@@ -56,5 +56,12 @@ for(const f of fs.readdirSync(dir).filter(f=>/\.(jpg|jpeg|png)$/i.test(f))){
 }
 ok('image files are images');
 
+// 7. Local-vs-live drift. Four edits have been applied straight to the live page before now;
+//    a whole-file publish from a stale local copy deletes them with no warning.
+try{
+  const st=JSON.parse(fs.readFileSync(p.join(__dirname,'stale.json'),'utf8'));
+  if(st&&st.live_version) bad('local build is STALE against live '+st.live_version+' — '+st.before_publishing_locally);
+}catch(e){ ok('no stale marker: local build is in step with live'); }
+
 console.log(fail?`\nFAILED: ${fail} problem(s). Do not publish.`:`\nPASS${warn?` (${warn} warning)`:''}`);
 process.exit(fail?1:0);

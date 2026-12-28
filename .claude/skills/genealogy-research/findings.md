@@ -6225,3 +6225,56 @@ too. Checking took four requests; acting on it would have cost a session.
 **What IS genuinely undone, and is what this run therefore did:** the *breadth* of the harvest.
 Per-person indexes 0–2 had been pulled for only about a dozen people, ad hoc, inside single lanes.
 Walking the whole connected tree and taking all three from everyone had not been done.
+
+## THE 1895 MANHATTAN MARRIAGE — this route is now CLOSED, with a control
+
+The brief named *"the 1895 Manhattan marriage of Samuel Gross and Hermina Krausz — the single most
+wanted document in the project"* as the main target. **It cannot be reached through the published-
+source image service. The collection it sits in carries no images at all.**
+
+The lead looked excellent and was worth chasing: the title scan showed that **all four Hungarian
+great-great-grandparents, who this file had recorded as "names with no records at all", do each
+carry a source**, and in every case it is that marriage register —
+
+| PID | person | slot | source title |
+|---|---|---|---|
+| `9HW3-QSQ` | Nachmen Gross | i=0 | Nachmen **in entry for Sam Gross and Hermona Krausz**, *"New York, New York City Marriage Records, 1829-1940"* |
+| `9HW3-QS8` | Sarah Leah Markowitz | i=0 | Sarah Markowitz, same entry (i=1: Leah Gross in entry for **Sigmond Klein and Berla Gross**) |
+| `9HW3-QSK` | Harry Krause | i=0 | Harry, same entry |
+| `9HW3-QS1` | Ella Grunfeld | i=0 | Ella Grunfeld, same entry |
+| `GDR3-KLW` | Samuel Gross | i=1 | Sam Gross, same collection |
+| `GDR3-GHJ` | Hermina Krause | i=1 | Hermona Krausz, same collection |
+| `GD1H-766` | Bertha/Berla Gross | i=1 | Berla Gross, same collection |
+| `GD1H-ZZL` | Sigmund Klein | i=1 | Sigmond Klein, same collection |
+
+**Every one of those slots returns HTTP 404 with an empty body.** Eight personas, two separate
+register entries, retried after a 20-second pause.
+
+**The control that makes this a result and not an absence:** in the *same* requests, **index 0 of
+`GDR3-KLW`, `GDR3-GHJ`, `GD1H-766` and `GD1H-ZZL` all returned HTTP 200** with full-resolution
+census sheets (5967×4268 and 3912×3704). The service was answering normally for those exact PIDs,
+in the same seconds, and discriminating per index. This is not rate limiting and not a blocked PID.
+A third discriminator: `GDR3-KLW` / `GDR3-GHJ` index 2 (*Philadelphia City Births 1860-1906*)
+returns **403**, i.e. restricted — so the service distinguishes 200 / 403 / 404 per slot and 404
+here means **this source has no image behind it**.
+
+**Conclusion: FamilySearch's *"New York, New York City Marriage Records, 1829-1940"* is an
+index-only collection on this service** — it is derived from the city clerk's index, and the
+certificate images live only at the NYC Municipal Archives, which is **already in the CLOSED block
+as 403-to-this-container, confirmed three times**. So both routes to certificate **8864** are now
+closed, for two different and independent reasons. **Do not send another agent at either.**
+The document remains exactly what line ~5330 says it is: a one-page lookup for a human with a
+browser. **Nothing about the four great-great-grandparents' Hungarian birthplaces is obtainable
+here.**
+
+**What the negative did still buy** (and it is not nothing): the four great-great-grandparents are
+no longer "names with no records at all". Each is a **named, indexed field of a specific register
+entry**, which is the evidentiary standing already argued at line ~513 — now confirmed persona by
+persona, from their own profiles rather than from the children's titles. **GRADE: unchanged,
+Documented as indexed parent fields; still no image, still no birthplace.**
+
+**One dedupe trap found while doing this.** `GD1H-766` i=0, `GD1H-ZZL` i=0 and `GD5N-43Z` i=0 are
+all **1933440 bytes, 3912×3704 — the same file**: the 1900 Philadelphia census sheet, served once
+per person in the household. Likewise `GDR3-KLW` i=0 and `GDR3-GHJ` i=0 are both 4923722 bytes,
+5967×4268, and identical to `depth/x_GD1H-LHS_0.jpg` from an earlier pass. **Count images by
+checksum, not by file, or a household of six reads as six documents.**
