@@ -3019,3 +3019,892 @@ vol 70B no. 34532; Maropol/Meropol John, SDNY.
 petitioner's wife **and every child with birth date and birthplace**. If the Louis who petitioned
 in Brooklyn in 1912 is the Louis who died in Brooklyn in 1932 aged 54, and if he is Becky's father
 rather than her brother, that petition names her. Not digitised; NARA New York.
+
+---
+
+# Edward Emmitt Gray of Amite County (chart 24) — parent hunt, 28 December
+
+Lane: find the parents of **Edward Emmitt Gray** (FamilySearch **LRLV-9DZ**), chart positions 48/49.
+Previously unworked. Working notes appended live.
+
+## NEW ENDPOINT — `iiif.archive.org` serves archive.org page images with no node redirect
+
+This is the fix for "the item's `iaNNNNNN` node is not allowed, so the item is unreachable".
+`https://archive.org/download/<id>/page/n<N>_w1700.jpg` 302s to `iaNNNNNN.us.archive.org`
+(403 here). **`iiif.archive.org` does not**, and serves the same page at any width:
+
+```
+https://iiif.archive.org/image/iiif/2/<id>%2f<id>_jp2.zip%2f<id>_jp2%2f<id>_<NNNN>.jp2/full/<W>,/0/default.jpg
+```
+`<NNNN>` is the zero-padded 4-digit frame number, 1-based-as-filed (`_0200.jp2` = the manifest's
+200th image). The short form `https://iiif.archive.org/iiif/<id>%24<N>/full/<W>,/0/default.jpg`
+redirects to the long one and also works. Page count:
+`https://iiif.archive.org/iiif/3/<id>/manifest.json` → `len(items)`.
+At `w=1700` a census sheet is ~650–740 KB and is legible down to 850 px wide.
+`ia-fts.archive.org` (full-text search API) is **403 here**; `openlibrary.org`, `hathitrust.org`,
+`mdah.ms.gov`, `accessgenealogy.com`, `sites.rootsweb.com`, `files.usgwarchives.net`, `msgw.org`
+are all **403 — network policy**. Do not retest them. `chroniclingamerica.loc.gov` IS reachable.
+
+## 1850–1880 Mississippi census reels on archive.org, and where Amite County is
+
+- 1850 (M432): `populationschedu0368unix` … `0389unix`. **Reel 0368 = Adams, Amite, Attala,
+  Bolivar**, 436 frames. The reel-to-county map is in the item's `description` (all 22 reels are
+  listed in every one of them).
+- **Amite County 1850 = frames 107–~250 of `populationschedu0368unix`.** Frames 60/90/100/105 are
+  Adams (Ass't Marshal J. Warner); 106 is a blank header; **107 is the first Amite sheet**
+  (Sept 1850, Ass't Marshal **Henry Flowers**, who enumerated the whole county); 240 is still
+  Amite (written p.189 / printed sheet 95); **260 is Attala** (Ass't Marshal E. H. Saunders).
+  Printed sheet numbers run **continuously across the reel**, not per county: Adams ends at
+  printed 52, Amite starts at printed 53. Written page = frame − 51 in the Amite run.
+- 1860 (M653) Mississippi: `populationschedu582unit` … `604unit`.
+  1870 (M593): `populationschedu0720unit` … `0729unit`. 1880 (T9): `10thcensus06NNunit`.
+
+## CORRECTION to the 27-December audit note, and to the brief I was given
+
+I re-pulled the 1900 census image (`.../published/sources/L49K-WTC/images/i/0/image.jpg`,
+4020×3956) and read the birth-date cell at 6× magnification. **The 27-December audit is right and
+the brief is wrong.** Amite Co., ED 26, sheet 6 (supervisor's dist. 7), enumerated 8 June 1900 by
+Thomas S. Cockerham, household **113/109**, line 35:
+**"Gray Edward, Head, W M July 1830, age 69, M 6"** — father Mississippi, mother Mississippi.
+The year digits are unambiguously 1-8-3-0 and the age is unambiguously 69.
+**The card does NOT disagree with itself**: July 1830 + 8 June 1900 = age 69. So:
+- the brief's "born July 1837, aged 60, the enumerator's error" is **not what the page says**;
+- publishing-protocol.md's example "says born July 1830 and aged 60" is also **mis-stated** — the
+  age on the page is 69, and the conflict is not internal to the census at all.
+- The real conflict is **census (July 1830) vs Find A Grave gravestone index (July 1837)**, which
+  is also what the FamilySearch tree carries. 1850 "Emmit Gray age 11" is a mis-attached
+  St Louis record and proves nothing (see 27 Dec audit).
+**Consequence for this search: he is age 19–20 in 1850 and 29–30 in 1860 if the census is right,
+and 12–13 / 22–23 if the stone is right. Both windows must be swept.** Grade the birth year
+**unresolved**; the only contemporary self-reported source says 1830.
+
+# ============================================================
+## RECHTMAN PARENTS LANE — resumed after container restart (28 December, ~04:30 UTC)
+# ============================================================
+
+### A new free image source that changes what is reachable: NARA `medialz` naturalisation microfilm
+
+The NARA catalogue proxy (`catalog.archives.gov/proxy/records/search`) indexes **item-level cards**
+for whole naturalisation index microfilm publications, each with a free, login-free JPEG. No key,
+no account. The ones that matter here, all confirmed serving images:
+
+| film | what it indexes | path fragment |
+|---|---|---|
+| **M1164** | **EDNY** (Brooklyn) petitions — index cards, 1865 to at least 1950 | `microfilm-publications/M1164-Pet_Index_EastDistOfNY_Jul1865-Sep1906/M1164_NNN/images/NNNN.jpg` |
+| **M1674** | all NYC courts to 1906, soundex | `dc-metro/rg-064/537437876/M1674/M1674-0221/…tif` |
+| **M1675** | **SDNY DECLARATIONS OF INTENTION — the index** | `partners/philadelphia/rg-021/59580301/M1675-NaturalizationIndex-NYSouthernIntentions/M1675_NNN/NNNN.jpg` |
+| **M1676** | SDNY petitions — index | `partners/philadelphia/rg-021/4757903/M1676-NaturalizationIndex-NYSouthernPetitions/M1676_NNN/NNNN.jpg` |
+| **M1677** | **WDNY** (Buffalo) petitions — index | `partners/philadelphia/rg-021/5722478/M1677-Pet_Index_WestDistOfNY_1907-1966/M1677_NNNN/NNNN.jpg` |
+
+Search them with the ordinary catalogue query — the card titles are
+`"SURNAME, Given - Born: YYYY, Naturalized: YYYY"`, so a surname+given query finds them directly.
+**`ancestorNaIds=` is silently ignored by this proxy endpoint** — filter the results yourself on
+the `objectUrl` path. Images are ~1500×1000 greyscale JPEGs, ~650 KB, and read cleanly at
+`-resize 1300x -normalize`. One card = one image read.
+
+### Max Richman in the EDNY index — ALL FIVE candidate certificates now read. None is our Max.
+
+The log recorded three read (1928, 1930, 1936) and two outstanding. Both outstanding ones are now
+read as images, so **this route is exhausted**:
+
+| img (M1164_111) | name | address | age | admitted | petition | cert |
+|---|---|---|---|---|---|---|
+| 2885 | Max Richman | — | 24 | 1928 | 93584 | *(read earlier)* |
+| 2866 | Max Richman | 260 Siegel Street | 32 | 25 Feb 1930 | 137418 | *(read earlier)* |
+| 2696 | Max Richman | 195 Roebling Street | 38 | 14 Jan 1936 | 208531 | *(read earlier)* |
+| **2533** | **RICHMAN Max** | **1550 Sterling Place, Brooklyn** | **38** (b. ~1904) | **26 Jan 1943** | **338762** | 5339372, A.R. 1882206 |
+| **2825** | **RICHMAN, MAX** | **154-156 South 3rd Street, Brooklyn** | **66** (b. ~1877) | **18 Feb 1944** | **400026** | 5744133, A.R. 3283192 |
+
+Our Max was **49 in April 1942** (born October 1893) and lived at **236 Blake Avenue**. The 1943
+man is fifteen years too young; the 1944 man is sixteen years too old and lives in Williamsburg.
+**Neither is him, and neither is the elder Max of 60 East 95th Street** — who was already recorded
+"Na" in the 1940 census and so cannot be naturalising in 1944, and whose stated birth year (1879)
+is two years off the 1944 man's anyway.
+
+Also read: **RICHMAN, MAX AARON**, EDNY petition 23765 vol 97, **admitted 25 Feb 1921**, cert
+1407055 (`partners/nyc/rg-021/71962618-M1164/025/2109.jp2`). The card carries **no age and no
+address**, so it cannot be ruled in or out — but "Max Aaron" is a middle name our Max never used
+on any of his six known records. **Grade: Possible, and untestable without the petition itself**
+(EDNY vol 97 no. 23765, NARA New York, not digitised).
+
+**Control for the whole run:** the same index plainly returns Richman and Rechtman cards in
+quantity, including Rebecca Rechtman's (1944, already known), so these are real negatives.
+
+**M1164 coverage extends past 1944** — control: `RICHMAN, Sarah - Born: 1903, Naturalized: 1950`
+is in M1164_111. So "our Max naturalised in Brooklyn federal court after 1944" is *also* excluded,
+not merely untested.
+
+### A Rechtman nobody had seen: WOLF RECHTMAN, naturalised Brooklyn 1906
+
+`M1164_013/images/1179.jpg`, read as an image. **RECHTMAN, WOLF — U.S. District Court, Brooklyn,
+naturalised 30 June 1906, volume 84 record 419; 297 Broome Street, New York City; grocer; born
+March 1875; former nationality Empire Russia; arrived New York, 15 May 1900**; witness Harris
+Faden, 105 Essex Street, grocer.
+He is **not** in the German Genealogy Group's EDNY list (which begins after 1906), so this is a
+genuinely new man. **No town of origin is given, so nothing connects him to Turov.** Of the
+parental generation by age (b. 1875) but he arrived in 1900, nine years before the Turov cohort.
+**Grade: unconnected. Recorded so nobody rediscovers him and over-reads him.**
+
+### A SECOND Max Rechtman declaration, in Buffalo — new, and it was not in the log
+
+German Genealogy Group naturalisation index, exact surname Rechtman, 1900–1960, 29 rows. Alongside
+the known **Max | 7B | 2979 | Declaration | 1910 | USDC-NY-Southern District**, the same index
+holds **Max | Volume 7 | Record 2403 | Declaration | 21 November 1913 | USDC-NY-WESTERN District**
+(Buffalo), and a matching index card exists on film **M1677** (`M1677_0014/1697.jpg`,
+"Rechtman, Max, Year: [BLANK]").
+So there are **at least three** adult Max Rechtmans in New York State in this period, not two.
+**This is a warning, not a lead:** it widens the field the surname alone can pick out.
+
+### CONTROLLED NEGATIVE — Albert's 1930/31 birth cannot be found in any free index
+
+- **German Genealogy Group births index stops in 1909.** Control: `Surname=Cohen, GivenName=Albert,
+  1928–1935` returns **zero rows**, while `Surname=Rechtman, 1900–1965` returns seven, the latest
+  **Max Rechtman, born 18 March 1908, Manhattan, cert 16726**. The index is searchable and simply
+  has no 1930s coverage. (The seven: Fannie 1901 Manh #4835; Abe 1902 Manh #10072; Samuel 1902
+  Manh #12358D; Tammie 1906 Manh #54908; Gussie 1907 Manh #60451; Viola 1907 Manh #61809; Max
+  1908 Manh #16726.)
+- **Reclaim The Records' `reclaimtherecords` collection on archive.org (1,000+ items, listed in
+  full) contains no New York CITY birth index.** It has the **New York STATE** birth index
+  1881–1942 — and that item's own description says in terms: *"this index does not contain lists
+  of births from New York City"*. Its NYC holdings are the **Geographical** birth index, which
+  ends at **Manhattan 1910–1914 / Brooklyn 1908–1910**, plus marriage indexes, Hart Island burials
+  and voter lists.
+- Therefore **the NYC birth index 1910–1965 is not free anywhere reachable from here.** It exists
+  on FamilySearch ("New York, New York City Births, 1910–1965") and Ancestry, both login-walled.
+  **This is a task for the user's own FamilySearch account**, and it is cheap: one indexed search
+  on `Albert Rechtman` OR `Albert Richman`, born New York 1930–1931, returns the certificate
+  number, and the certificate names **both parents, the mother's maiden name and the father's
+  birthplace**.
+
+**Promote to SKILL.md if it holds twice:** Reclaim The Records' archive.org collection
+`collection:reclaimtherecords` is a free, login-free, 1,000-item index of state vital indexes —
+NY, NJ, MD, MA, MO, NE, ID, MS, WY, CT, KY, HI, OH, SD, WI — downloadable as images and some as
+CSV. Query it with
+`https://archive.org/advancedsearch.php?q=collection%3Areclaimtherecords&fl[]=identifier&fl[]=title&rows=1000&output=json`.
+
+## COORDINATOR AUDIT — 28 December, 04:35 UTC
+
+Written by the coordinator. **Agents: this is why you re-read this file on resume.** Four lanes
+were live and all four writing within 90 seconds of this pass. One **false lead is killed below
+before anyone published from it**, one earlier coordinator ruling is **disproved**, and one lane
+is holding three records in its own dump that it has not yet acted on.
+
+### 1. KILLED — the "1850 census" attached to Edward Emmitt Gray is St. Louis, Missouri
+
+**Gray lane: do not transcribe `sourceList[0]`. It is not his household and it is not Mississippi.**
+
+The FamilySearch profile **LRLV-9DZ** (Edward Emmitt Gray, b. July 1837 Amite Co., d. 3 Jan 1904)
+carries exactly three attached sources, and the first is titled
+*Emmit Gray, "United States, Census, 1850"* — `ark:/61903/1:1:MDZG-JKG`, with a free image at
+`https://ancestors.familysearch.org/service/tree/tree-data/published/sources/LRLV-9DZ/images/i/0/image.jpg`.
+That is the exact document this lane is chartered to find, so I fetched and read it rather than
+pass it on unchecked.
+
+**HTTP 200, 2412 × 3835 px, 859 KB — a genuine 1850 Schedule I.** Its printed header, read at the
+top of the sheet, says: *"Free Inhabitants in **3rd Ward, City of St. Louis** in the County of
+**St. Louis** State of **Missouri**, enumerated by me on the **2nd day of November 1850**."*
+First household on the page: Bridgette Caray, 16, F, Ireland. **Missouri, not Mississippi.**
+
+**Is the image simply mis-indexed against the source list?** No — I tested the mapping.
+`images/i/1` → **HTTP 404**, `i/2` → **HTTP 404**, `i/3` → **HTTP 400**. Only `i/0` exists, and
+sources 1 and 2 both carry `sourceImageLink: None`. The mapping is one-to-one and correct, so the
+St. Louis page **is** what the tree attached as his 1850 census.
+
+**It is not an isolated slip.** Source 2 on the same profile is *Eddie Gray, "United States, Social
+Security Numerical Identification Files (NUMIDENT), **1936–2007**"* — attached to a man who died
+**3 January 1904**. Impossible. **Two of this profile's three sources are demonstrably wrong.**
+
+**Therefore, and this is the operative instruction:**
+- **The asserted mother — `parent: [{"name": "Matilda Gray", "birthDate": "+1805",
+  "identifier": "PJ5P-Z4C", "published": false}]` — is NOT evidence.** It is a lone unsourced,
+  unpublished tree assertion hanging on a profile with two bad attachments. Treat as **Possible at
+  best**, and say "an unsourced FamilySearch tree assertion" in any write-up, never "his mother".
+  The daughter **Emma Matilda Gray** (b. 10 Mar 1895) is a naming echo, which is suggestive and is
+  not corroboration — a granddaughter's middle name cannot source a grandmother.
+- **The 1850 Amite County enumeration is still unfound.** Nothing has been read. The brief stands
+  exactly as written.
+
+**What in the blob IS worth keeping (each still needs its own source):** death **3 Jan 1904**, age
+66 — internally consistent with b. July 1837 ✓; burial **Woodlawn Cemetery, Summit, Pike Co., MS**;
+marriage to **Lula Driver Hicks** (L49K-WTC, 1862–1903) **12 March 1894, Amite** — note the event
+carries **`sources: 0`**, it is unsourced; residence 1900 **"Beat 4 (part of), Amite, Mississippi"**,
+which is a real locality and hands you the 1900 ED for free; and in `gray/L49K.json` a lifespan
+**1856–1893** among the related persons — consistent with the brief's **pre-1894 first marriage**,
+a wife who died in 1893 and prompted the March 1894 remarriage. **That 1856–1893 woman is the
+cheapest open target in the lane** and she is already in your downloaded data.
+
+**Two dead fetches in your own directory:** `gray/lula_1.jpg` and `gray/lula_2.jpg` are **0 bytes**
+(04:23:59); `lula_0.jpg` succeeded at 4020 × 3956. Three parallel, which is within the cap — but do
+not read "only one image exists" off this. Two fetches failed; that is not the same as absent.
+
+### 2. DISPROVED — §2 of the 03:50 audit. The page endpoint works for reel 1183
+
+My predecessor ruled that `14thcensusofpopu1183unit` lives on node `ia601400`, that this container
+refuses it, that **"the page endpoint cannot work for it at any width or any number of retries"**,
+and told the Zuckerman lane to pull the **412 MB PDF** through `/cors/` instead (~26 min).
+
+**That directive was wrong, the lane ignored it, and the lane was right.** Measured on disk now:
+
+| file | dimensions |
+|---|---|
+| `zuck2/cache/14thcensusofpopu1183unit_1009.jpg` | **1968 × 1374** |
+| `zuck2/cache/14thcensusofpopu1184unit_72.jpg` | **2020 × 1442** |
+| `zuck2/big/i1184_71.jpg` | **4040 × 2884** |
+
+Thirty real frames are cached off **both** reels, including the `n1008_w4000` render (7872 × 5496)
+behind the sheet-20B entry above. **No 412 MB PDF exists anywhere in the scratchpad** — the largest
+file under `zuck2/` is 1.9 MB and the whole cache is 16 MB. The waste was avoided.
+
+**Promote this correction, because the rule as written will cost someone 26 minutes:** a refused
+`d1` node in `https://archive.org/metadata/<id>` **does not** prove the page endpoint is dead for
+that item. Keep the metadata call as a cheap hint; **do not conclude unreachability from it.**
+Fetch one frame and `identify` it — that is the only test that settles it, and it costs one call.
+The predecessor's single 0-byte probe at `n200_w1700` was transient and was generalised too far.
+
+### 3. The inverse trap: a **1130-byte** JSON is a REAL result, not a failure
+
+Counterpart to the 2 KB/160×110 JPEG placeholder. `rech/p1.json`, `rech/v550747482.json`,
+`rech/v550748049.json` — and the older `e_24-2142/3/4.json`, `sdny.json`, `t884.json`,
+`n_2238477.json` — are all exactly **1130 bytes**, and every one of them decodes to a well-formed
+NARA catalog response reading `{"body":{"hits":{"total":{"value":0,...},"hits":[]}...}`.
+
+**That is a genuine zero-hit search, correctly executed. Nobody re-run these thinking they failed.**
+And the converse: a 1130-byte NARA response is a **negative**, so it still owes a control showing
+the query shape returns hits when the record does exist.
+
+### 4. Marapolsky lane — the control passes, and three records in your own dump need acting on
+
+**Control, and it is a good one:** the M614 dumps contain the literal target surname, so the index
+is searchable and the soundex code is right. `mar/brides.txt` line 253 reads
+**`Marapolsky | Beckie | Dec 9 | 1922 | 15818 | Kings | M614 | 2052564`** — this **independently
+re-derives Kings County marriage certificate 15818 of 9 December 1922** from a different index than
+the one that first produced it. Two sources, same certificate number. That is real corroboration.
+
+Three things sitting unused in the five files:
+
+- **`Marapolsky | Becky | Apr 21 | 1909 | 8395 | Manhattan | M614 | 966890`** — a **second, earlier
+  Becky Marapolsky marriage**. Max's Rebecca cannot be her (she would be a child in 1909). **Name
+  this rival and exclude it explicitly** in anything you publish, or the two Beckys will be merged
+  by the next reader. She may well be an aunt, and if so her 1909 licence names *her* father —
+  a Marapolsky of the parental generation.
+- **`Marapolsky | Louis | 54 y | Nov 7 | 1932 | 21546 | Kings | M614 | 3908508`** — born ~1878,
+  died in Kings. **The strongest father candidate anywhere in this dump**, and a Kings death
+  certificate names the deceased's own parents.
+- **THE TRAP, which will cost you a retraction if you miss it:**
+  **`Marpolsky | Louis | 54 y | Mar 1 | 1937 | 2392 | Bronx | M614 | 4380376`** — *same given name,
+  **same recorded age of 54**, different borough, five years later.* Two different men, or one
+  index error; it cannot be one man. **Do not merge them, and do not cite "Louis Marapolsky, 54"
+  without saying which certificate.**
+
+**Half this lane's brief has not been started.** `grep -ic rosenb` returns **0 across all five
+files** — necessarily, since Rosenberg is **R-251**, not M614. **Bessie Rosenberg's father has not
+been searched at all.** Say so plainly rather than letting the lane read as finished.
+
+### 5. Zuckerman — both entries published tonight PASS
+
+The 254 Madison Street schedule (frame 1009) is graded correctly and for the right reason: it calls
+itself *"verification of the pointer, not a second independent source"* and holds the Moses→Abraham
+link at **Likely** while grading the reading **Documented**. The sheet is self-verifying — its own
+printed header reads "Sheet 20 B", so the frame arithmetic is confirmed rather than merely derived.
+The Israel Zukerman entry grades **Possible**, states the case *against* at more length than the
+case for, and ends "Do not add Israel to the tree." Both are exactly what the publishing protocol
+asks. No change requested.
+
+### 6. Collisions — none this pass
+
+The four lanes are on four different hosts: Gray on `ancestors.familysearch.org` + Amite County
+sites, Marapolsky on the NYC vital-index dumps, Rechtman on the NARA catalog API, Zuckerman on
+archive.org. Nothing is being fetched twice. `zk/`, `ia881/`, `pauline/`, `far/`, `fam/m65/`,
+`reel*/` are idle spent lanes — **do not restart them**; M-650 and F-660/662 are swept to
+exhaustion and recorded negative above.
+# ============================================================
+## COORDINATOR STATE — 28 December, 15:10 UTC
+*(ONE block, this one place, edited IN PLACE. Everything else a coordinator writes is APPENDED at
+the end, because four lanes append concurrently. Search for the heading, never a line number.)*
+# ============================================================
+
+**Rewritten at the START of every pass, before any other work — four coordinators have now been
+killed without warning (two five-hour rate limits, two container restarts). If you are new, this
+section is your whole handover.** Then read `## COORDINATOR AUDIT` sections and
+`## CLOSED — DO NOT REPEAT` (~line 647). Do not re-derive any of it.
+
+**Three structural facts, each learned by losing a coordinator to it:**
+
+1. **You cannot message the research agents.** In-process subagents; `SendMessage` returns *"no
+   agent named X is reachable"*. **This file is the coordinator's only channel.** Every agent
+   re-reads it on resume, so an audit appended here is an audit that arrives.
+2. **APPEND ONLY. Never rewrite the tail.** Lanes append while you work. `head -n N > tmp && mv`
+   would destroy a lane's finding. Edit THIS block with a targeted string replacement only, and
+   re-check the file's mtime after writing.
+3. **The clock-sort trap, which has now caught two coordinators including me.** Do NOT rank lanes
+   with `-printf '%TH:%TM'| sort -r`: a file from **22:41 yesterday** outranks **04:41 today** and
+   a spent lane reads as the freshest. I mis-read `site/` that way at 15:05 this pass.
+   **Sort on `%T@` (epoch), always.**
+
+### The 04:39–15:02 gap was the SESSION, not the lanes
+
+Every lane stopped between 04:39 and 04:56 and resumed 15:02–15:05. That is a container restart,
+not four simultaneous stalls. **Do not treat the 10-hour hole in this file as lane failure and do
+not re-task anyone over it.**
+
+### Lanes live at 15:10 UTC (epoch-sorted)
+
+| lane | dir | last write | state |
+|---|---|---|---|
+| **1. Municipal Archives** — Kings 15818 (1922), 12803 (1921) | `nycvr/` | 15:02:20 | LIVE. **Premise of its brief is dead — see below.** Pivoted to `www.archives.nyc` (200) |
+| **2. Gray** — Edward Emmitt Gray's parents, b. Jul 1837 Amite Co. | `gray/` | 15:04:36 | LIVE and the healthiest lane. On **reel 0577 = 1860 Mississippi**, coarse stride 2→480 to locate Amite. Frames verified 1700×2169+ |
+| **3. Depth** — Harry/Doris Gross, Russ Morgan, Gross–Krausz town | `depth/` | 15:04:51 | LIVE, just started. FamilySearch person JSON + Doris images. **One 0-byte fetch already — see Q1** |
+| publishing / fan chart | `site/` | 04:41:44 | **NOT yet resumed.** Last wrote before the restart |
+
+**Liveness probe:** `find /tmp/claude-0/s/546360136021/scratchpad -newermt '-15 minutes' -type f`
+
+Idle, spent, **do not restart**: `fam/m65/` (M-650 swept to exhaustion, negative), `far/`
+(Farrar F-660/662, negative), `blake/ ed40/ c40/ c40b/` (236 Blake Ave — FOUND), `ia881/
+pauline/ reel*/ zdmf/ zuck2/ mar/ rech/`. **`zk/cache/` is NOT idle** — it is the Marapolsky
+lane's frame cache; do not clear it.
+
+### THE HEADLINE THIS PASS — the a860 portal was never unblocked, and lane 1's brief was wrong
+
+The run brief told lane 1 that `a860-historicalvitalrecords.nyc.gov` "has just been unblocked" and
+that only a rate limit had stopped earlier agents. **False, and now confirmed three times.** The
+network allow IS in force and the tunnel DOES open; the **origin** refuses at the Akamai edge:
+HTTP 403 on `/` and on `/search`, 393/399-byte Akamai body carrying `server-timing: ak_p`,
+`cdn-cache: HIT` and an `errors.edgesuite.net` reference. I verified the artifact myself
+(`nycvr/body1.html`) — it is **not** our proxy's refusal, whose body reads
+*"agent proxy: no rule or network setting allows this host"*. **This negative PASSES audit.**
+Lane 1 correctly made two requests, did not touch user-agent or client identity, and logged it.
+**Nobody sends a fourth agent at this host, and no coordinator writes "it was just unblocked"
+into another brief.** Also tested: `historicalvitalrecords.nycrecords.gov` does not resolve (502
+CONNECT); `www.archives.nyc` is 200 and is the one reachable member of the set.
+
+**Consequence that needs a decision, not a retry:** certificate 15818 and licence 12803 were the
+only route to four empty chart positions AND the decisive test of the published
+*Abraham & Sarah Zuckerman, 254 Madison Street* entry (graded **Likely**). That test is now
+**blocked, not failed** — the entry is neither confirmed nor retracted. It must not quietly
+harden into fact while the test is unavailable. Raised to the main session at 15:10.
+
+### Open audit questions
+
+1. **Depth lane has no size gate.** `depth/doris_1.jpg` is **0 bytes** at 15:04. Gray solved this:
+   `gray/grabl.sh` writes to `.tmp` and only promotes when `size > 40000`. Copy it. **And a
+   0-byte file is the honest failure — the dangerous one is the refused archive.org node's
+   valid, well-formed ~2 KB JPEG at 160×110 that opens cleanly. Check pixel dimensions, not that
+   the file opens.** A real frame is ~1700 px wide.
+2. **The inverse trap: a ~1130-byte JSON from the NARA catalog is a REAL zero-hit result**, not a
+   failed fetch. Do not re-run those.
+3. **Lane 1 must not be left reading as finished.** The a860 403 closes one *route*, not the
+   question. Unworked: `www.archives.nyc` finding aids, and whether 15818/12803 exist in any
+   reachable index at all.
+4. **Zuckerman 254 Madison Street — see above.** Blocked ≠ confirmed.
+5. **Gray — three-quarters of the brief is still untouched**: the 1904 estate file and the
+   pre-1894 first marriage (`gray/L49K.json`, the cheapest open target). 1860 in progress now.
+   The 1850 Amite negative is recorded but **still carries no GRADE line**.
+6. **Gray — the asserted mother "Matilda Gray b. 1805" is unsourced**, on a profile with two
+   demonstrably wrong attachments. Not evidence. Watch for it being published as fact.
+7. **Marapolsky — Bessie Rosenberg's father was never searched** (R-251, never run). Two
+   Louis Marapolskys both "54 y" (Kings 1932 #21546; Bronx 1937 #2392) **must not be merged.**
+8. **Russ Morgan's 1943 Wikimedia portrait returned HTTP 429 four times.** If it 429s again, it is
+   rate limiting — **wait, do not parallelise, and do not switch identity.**
+
+### What the next coordinator should check first
+
+- Liveness probe **with epoch sort**. Then `identify` the newest frame in each lane's cache and
+  **read the pixel width**.
+- Has `site/` (publishing) resumed? It was the one lane still down at 15:10.
+- **`iiif.archive.org` is the first route for any archive.org reel** — it defeats node refusal
+  entirely and retires both whole-reel downloads and the 412 MB PDF workaround.
+  **IIIF `_<NNNN>` = `page/n<NNNN>` = log frame (NNNN+1).**
+- **Open any attached "source" and read its printed header before passing it to a lane.** A
+  tree-attached source can be the right title and the wrong record: a genuine 1850 census page for
+  **St. Louis, Missouri** was attached to a Mississippi man and cost a whole false lead.
+- Audit every first claim on four tests: a second agreeing fact beyond the surname; alternatives
+  named and excluded; a grade; and for a negative, a control proving the source was searchable.
+- **Closed hosts — nobody resumes them, nobody routes around them:** `statueofliberty.org`,
+  `stevemorse.org` (403 to proxy), `a860-historicalvitalrecords.nyc.gov` (Akamai 403),
+  `ia902802` node (use `iiif.archive.org`).
+- Known waste, each already paid for once: more than three parallel image fetches; whole-reel
+  downloads when the page endpoint serves one frame; searching C-265 or S-265 in 1900 New York for
+  a child; reporting in chat instead of appending here.
+
+## Zuckerman — four routes tested on 28 December, each with a control
+
+**1. WWI draft registration for Moses Zuckerman b. 1 June 1896 — NOT REACHABLE FREE.**
+Born 1 June 1896 he turned 21 four days before registration day, so he belongs to the **first
+registration, 5 June 1917** (men 21-30 on that date). NARA's catalogue holds the WWI cards only
+as **named sample items** — *World War I Draft Registration Card for* Irving Berlin, Ben Kubelsky,
+Fletcher Henderson, Simon Alexander Haley and ~30 others. **Control: the catalogue search plainly
+returns WWI draft registration card items, so the query works; the bulk series (M1509) is simply
+not digitised there.** archive.org has no M1509 reels either (`title:"draft registration"` →
+40 items, all unrelated). The cards are on Ancestry, FamilySearch and Fold3, all behind accounts.
+**Hand-off:** this is a one-lookup job for the user on FamilySearch — *Moses Zuckerman, b. 1 June
+1896, New York City*, 1917 first registration, a Manhattan local board (if he was still at 254
+Madison Street, Ward 7, 1st A.D.).
+
+**2. The 1925 New York State census — NOT ON ARCHIVE.ORG.** No `newyorkstatecensus*` items; the
+only "New York State Census" hits are two JSTOR articles. **Control: archive.org demonstrably
+holds New York census microfilm in quantity — the entire 1920 federal series and 269 reels of
+1930 — so the collection search works and the 1925 gap is real.** The 1925 state census is
+digitised only by Ancestry and FamilySearch. **Hand-off, now with a precise pointer the project
+did not have before:** the 1920 schedule gives the household's ward as **Ward 7, Assembly District
+1**, and the 1925 state census is filed by **A.D. and E.D.** — so the user wants *New York State
+Census 1925, New York County, A.D. 1*, the election districts covering Madison Street between
+Montgomery and Jackson.
+
+**3. Abraham Zuckerman's 1911 naturalisation — a real coverage gap, named.**
+The 1920 schedule's column 15 gives **naturalised 1911**, so a petition exists, and a post-1906
+petition **names the wife and every child with birth dates and places**. That document would name
+Moses and his 1 June 1896 birth in the father's own file, closing the gap without the marriage
+licence. The free index is the Italian/German Genealogy Group naturalisation database
+(`germangenealogygroup.com/records-search/naturalizations.php`). Searched **Zuckerman soundex,
+given name Abraham, all locations: 24 rows** (a passing control), **none is a 1911 naturalisation
+of a man born about 1866**. The nearest is *Abraham Zuckerman, b. 26 Sep 1875, petition
+1905-Oct-17, SDNY vol 144 no 169* — ten years too young.
+**But the index does not cover the court he most likely used.** Its complete location list is
+Bronx, Clinton, Essex, Nassau, Queens, Richmond, Suffolk (×4), Westchester, and the federal
+districts of NY, NJ and Puerto Rico. **New York County and Kings County state courts are absent.**
+A Manhattan resident naturalising in 1911 most often went to the **New York County Supreme Court**
+or the Court of Common Pleas — exactly what this index omits. So this is **not** a negative on
+Abraham; it is a negative on two federal districts and ten counties, with the likeliest court
+unsearched. Those records are at the NYC Municipal Archives / NARA New York.
+
+**4. NARA AAD (NUMIDENT) — still unreachable, and now we know why.** `aad.archives.gov` **is** on
+this environment's allowed-hosts list, so the proxy is not the obstacle: the site itself answers
+**HTTP 403 Forbidden** to `/aad/` and to any series page. Correct the older note that reads
+"blocked from this environment" — it is blocked *by NARA*, and no network change will fix it.
+
+### The New York City death index, swept for Moses — he did not die in the city before 1949
+
+`germangenealogygroup.com/records-search/deaths.php`, Zuckerman **soundex**:
+- Given name **Moses**, all boroughs, all years: **two rows, both excluded** — Moses Zuckerman,
+  22y, 4 Dec 1882, Manhattan, cert 442805; Moses Zuckerman, 59y, 6 Oct 1918, Bronx, cert 6830.
+  Our Moses was alive in April 1942.
+- **Kings County, 1942-1948, every Zuckerman-soundex death: 70 rows.** Of those, six are aged
+  42-54: Max 47 (1943), **Morris 46 (3 Sep 1943, cert 18381)**, Ben 50 (1944), Herman 53 (1945),
+  Sadie Zagoren 48 (1947), Ira 51 (1947). **No Moses.**
+- **Control, and it is the important part: the index runs to 1948 and no further.** Zuckerman
+  deaths by year 1935-1948 are 11, 14, 25, 17, 24, 16, 16, 16, 22, 16, 19, 16, 22, 16 — dense and
+  continuous, then nothing. So the sweep is real for 1891-1948 and silent after it.
+
+**Therefore: Moses Zuckerman died in 1949 or later, or outside New York City.** That is a new,
+sourced fact and it reshapes the burial search — a **post-1948** Jewish burial, so the cemetery's
+own online records (which are far better after 1950) are the right place, not a pre-war register.
+
+**The one near-miss, named so nobody re-finds it and gets excited:** *Morris Zuckerman, 46,
+died Kings County 3 September 1943, certificate 18381*. Moshe anglicises to Morris as well as
+Moses, and this is the right borough. **Against it:** he was **Moses** on his own draft card in
+April 1942, and on 3 September 1943 a man born 1 June 1896 is **47 years 3 months**, not 46.
+**GRADE: not a match. Possible only if the age is wrong by a year.** Do not treat it as his death.
+
+## 1850 Amite County READ IN FULL — only two Gray households, neither is Edward's parents
+
+Method: `iiif.archive.org`, 1700-px frames of `populationschedu0368unix`, name column
+(x 140–600, y 340–2200) cropped and montaged **10 frames per image**; the surname is legible at
+that density. ~15 montage reads for the county.
+
+**Reel structure (important, and not what the description implies).** The reel is spliced, not in
+clean county order:
+- frames 1–106 Adams (J. Warner)
+- **frames 107–135 Amite** (Henry Flowers) — a partial RETAKE, printed sheets 53–67
+- frames 136–155 Adams again (J. Warner, printed 44–52)
+- **frames 156–242 Amite, the complete run** (printed 53–96). Frames 156–184 duplicate 107–135
+  **exactly** (verified: f157 = f108 line for line, f181 = f132 line for line; offset **+49**).
+- frames 243 onward Attala (E. H. Saunders). Frame 242 carries the enumerator's sworn
+  certification "State of Miss, Amite County", which is the end of the county.
+So the unique Amite content is frames 107–135 **plus** 185–242. All of it was read.
+
+**Every Gray/Grey household in Amite County in 1850 — there are exactly two:**
+
+1. **Household 192/192** (frame 132, duplicate at 181), printed sheet 66, Oct 1850:
+   **Andrew Gray, 73, M, Farmer, real estate $300, born NORTH CAROLINA**;
+   **Susana Gray, 47, F, born GEORGIA**; James Simpson, 19, M, farmer, b. Amite Co. Miss.
+   No children in the house.
+2. **Household 268/268** (frame 191), Nov 1850:
+   **George Gray, 22, M, "Waggon Maker", born PENNSYLVANIA**; **Elizabeth Gray, 20, F, born
+   KENTUCKY**. No children, no real estate.
+
+**There is no Edward/Emmit Gray of any age in Amite County in 1850**, at 12–13 (stone's 1837) or
+at 19–20 (census's 1830). Control for this negative: the method found both Gray households blind,
+and it separately picked out the Graves families (frames 125–126, 199, 229) and Gresham/Griffin
+neighbours, so the eye is reading the right column and the right letters.
+
+Near-misses deliberately recorded so nobody re-finds them as "Gray": **Graves** (Alfred, Meridian,
+Sarah, Emily, Rebecca, Henrietta, Emma — frames 125/126; Zachariah — frame 199; Benjamin, F.R.,
+Emily, M.&E.C. — frame 229) and **Gresham/Griffin/Gordon**.
+
+**What this does NOT settle.** Andrew Gray (b. ~1777 NC) with a wife of 47 is an old man on a
+second marriage; a son born 1830 would have been 20 and could already have left. He is the only
+Gray landholder in the county and the only Gray old enough to be Edward's father. But the 1900
+census says Edward's **father was born in Mississippi and his mother in Mississippi**, which fits
+neither Andrew (NC) nor Susana (GA), and neither George (PA) nor Elizabeth (KY). So:
+- either Edward's parents were outside Amite in 1850 (or dead),
+- or the 1900 parents'-nativity answer is wrong,
+- or Edward was not born in Amite at all (the tree's birthplace is unsourced).
+
+## COORDINATOR AUDIT, continued — 28 December, 04:42 UTC
+
+*(Addendum to the 04:35 audit above. Appended, not inserted — this file is being written
+concurrently by four lanes, so the coordinator appends and never rewrites. See COORDINATOR STATE
+at line ~3322, which is kept current in place.)*
+
+### 7. **`iiif.archive.org` defeats node refusal entirely. Promote this to SKILL.md.**
+
+The Gray lane has been pulling 1850 population-schedule frames through an endpoint nobody else
+here is using, and **it solves the problem §2 has now cost two coordinators and one lane**.
+From `gray/grab.sh`:
+
+```
+https://iiif.archive.org/image/iiif/2/<id>%2f<id>_jp2.zip%2f<id>_jp2%2f<id>_<NNNN>.jp2/full/1700,/0/default.jpg
+```
+
+**I tested it against the exact reel whose node this container refuses** —
+`14thcensusofpopu1183unit`, whose `d1` is `ia601400`, the item that returns the 2 KB / 160×110
+placeholder:
+
+```
+HTTP 200    441,117 bytes    1700 x 1187
+```
+
+**`iiif.archive.org` is a single stable host and is not subject to per-item ia-node refusal.** It
+also reaches *inside* `_jp2.zip` for one member — so the 1.34 GB zip whose member path is recorded
+here as broken is in fact usable a frame at a time, and **the 412 MB PDF workaround is retired.**
+Width is a parameter (`/full/1700,/`). **This is now the FIRST route to try for any archive.org
+reel**, ahead of `page/n<N>_w<width>.jpg`.
+
+**FRAME NUMBERING — calibrated against a known page, do not guess.** I read the printed header off
+IIIF `_1009` of reel 1183: *New York · New York · Manhattan · Supervisor's District 1 ·
+**Enumeration District 17** · **Sheet No. 1 A***. The Zuckerman entry above independently records
+that **ED 17 begins at "frame 1010" = `page/n1009`**. The two agree, so:
+
+> **IIIF `_<NNNN>` is the same 0-based index as `page/n<NNNN>`.**
+> **Both are one LESS than the "frame" numbers used in the Zuckerman entries above:**
+> log frame *F* = `page/n(F-1)` = IIIF `_(F-1)`.
+
+**Zuckerman lane: every frame number you already hold transfers unchanged — use the `n<N>` value
+as the jp2 index.** Abraham Zuckerman's sheet 20B is IIIF **`_1008`**.
+
+**Two more things in `gray/grab.sh` worth copying into every lane.** It gates each fetch on
+`sz > 50000 → keep, else rm + echo FAIL`, which **rejects the 2 KB placeholder automatically** —
+better than a manual dimension check because it cannot be forgotten. And it skips any frame already
+on disk (`[ -s "$f" ] && continue`), so a re-run resumes instead of re-paying.
+
+**`gray/r368/` is NOT the waste pattern it resembles.** 102 MB there is ~155 separate 1700 px
+frames accumulated one at a time, not a whole-reel download. Correct practice; do not flag it.
+
+**Live proxy refusals observed this pass** — `ia903203` and `ia902802`, both `connect_rejected`
+403 — confirm a lane is still routing through per-item nodes. **Switch to IIIF and they stop.**
+Per the proxy's own warning: **do not probe other ia hosts looking for one that answers.**
+
+### 8. One broken file the publishing lane may not have noticed
+
+`site/russ_raw.jpg` — **3,642 bytes, no decodable dimensions.** A failed image fetch. Do not put
+it on the fan chart; re-fetch it or drop it.
+
+### 9. Note on log hygiene, for whoever coordinates next
+
+Between 04:32 and 04:42 the lanes appended 69 lines to this file. **A coordinator must therefore
+append only.** Rewriting the tail with `head -n N file > tmp && mv tmp file` would have silently
+destroyed a lane's finding; that command was attempted on this pass and correctly refused.
+Update COORDINATOR STATE **in place with a targeted edit**, and append everything else.
+
+
+## THE DEATH MASTER FILE, SWEPT PROPERLY FOR MOSES — a decisive negative (28 December)
+
+The earlier DMF sweep (26 December) scanned for the given names MORRIS, HELEN and BESSIE under
+ZUCKERMAN. **It never looked for MOSES, and it never looked for the birth date.** Re-run tonight
+over all three parts of the 31 May 2013 Death Master File (`archive.org/download/DeathMasterFile/
+Death%20Master%20File%2031%20May%202013%20ssdm{1,2,3}.zip`, ~560 MB each, hosts `ia601604` /
+`ia801604`, downloaded and deleted one at a time), matching on **(a) any surname Z·CKERMAN with
+given name MOSES / MOSE / MOSHE / MOISE / MORRIS / MORITZ, (b) any Zuckerman born 1895-1897, and
+(c) anyone at all born exactly 1896-06-01**:
+
+- **Moses Zuckermans in the whole file: three.** Born 1914-01-15 (d. 1999), 1907-04-05 (d. 1974),
+  1899-01-19 (d. 1982). **None is ours.**
+- **Zuckermans born in 1896: forty.** Not one born 1 June.
+- **People born exactly 1 June 1896 whose surname begins with Z: twenty-three.** Zadravecz, Zeppa,
+  Zimmerman, Zanetti, Zinni, Zeh, Zoller, Zajicek, Zully, Zahora, Zenari, Zachary, Zinn, Zajork,
+  Zaeh, Zollicoffer, Zarling, Zopfi, Zell, Zeller, Zwicker, Zimmerman, Zimmerman. **No Zuckerman.**
+
+**Control: emphatic.** The file plainly holds Zuckermans (40 born in 1896 alone, hundreds overall)
+and plainly holds people born exactly 1 June 1896 (several hundred across all surnames). The
+search works. **Moses Zuckerman, born 1 June 1896, is not in the 2013 Death Master File.**
+
+**What that means, stated carefully.** The DMF is SSA's record of deaths *reported to SSA*, and it
+is thin before about 1962 and near-complete after it. Put beside the New York City death index,
+which runs 1891-1948 and does not hold him either, the two negatives bracket him:
+
+> **Moses Zuckerman most probably died between 1949 and the early 1960s** — after the NYC index
+> stops and before the DMF becomes reliable. **GRADE: LIKELY, as an inference from two controlled
+> negatives, not a record.** The alternatives, in order of plausibility: he died in that window;
+> he died elsewhere than New York City after 1948; or SSA holds him under a different birth date.
+
+This is the first thing the project has ever had on when Moses died, and it **re-aims the burial
+search**: a Jewish burial in or near New York City, **1949-1962**, not a pre-war one.
+
+### Two further routes tested tonight and found not to settle it
+
+- **1950 federal census, Kings County.** The `1950census.archives.gov` API returns, besides the
+  useless OCR layer already recorded here, a **volunteer `transcribe` layer that is accurate**
+  (e.g. OCR "Khegman Pranche" → transcription "Blanche Kliegman"). Pulling every page of
+  `state=NY&county=Kings&name=Zuckerman` (464 sheets) yields **41 transcribed Zuckermans** across
+  the borough — Esther, Isac, Joan, Rae, Pauline, Ida, Arthur, Florence, Joseph, Rochelle, Ella,
+  Kate, Max, Marilyn, Martha, Robert, Ada, Sam, Arlene, Dave, Frances, Isadore, Rebecca, Joel,
+  Laura, Nathan, Renee, Sylvia, Bernice, Fred, Ruth, Jack, Gerald, Shirley. **No Moses, no Bessie.**
+  **This negative FAILS its control and must not be relied on:** the 1946 Brooklyn telephone
+  directory alone lists about a hundred Zuckerman households, so 41 transcribed names for the whole
+  borough means the volunteer layer covers only a small fraction. Coverage, not absence.
+  Also searched the four 1950 EDs that straddle Buffalo Avenue between Bergen and Park Place
+  (**24-3457, 24-3458, 24-3469, 24-3470**) name by name: no Zuckerman — same coverage caveat.
+- **Brooklyn telephone directory, 1946** (`archive.org/cors/brooklynnewyorkc1946newy/
+  brooklynnewyorkc1946newy_djvu.txt`, 11.5 MB of OCR, grep-able in one call — a cheap technique
+  worth reusing; archive.org has these for **1946-1967**). About a hundred Zuckerman listings,
+  **no Moses and no Mose**; the Mo- run goes Mendel, Meyer, **Moe** (218 Linden Blvd), Morris
+  (1530 Bay Ridge Pkwy), Murray. **Control FAILS for the address test**: the whole directory
+  contains the word "Buffalo" nine times, so Buffalo Avenue households are essentially absent from
+  it and "no Zuckerman on Buffalo Avenue" proves nothing. Worth noting only as unweighted colour:
+  a **Jacob Zuckerman on Hopkinson Avenue** and a **Meyer Zuckerman at 307 Sheffield Avenue**, both
+  in Brownsville, a mile or two from 201 Buffalo Avenue, and Abraham's two other sons were named
+  Jacob (b. 1901) and Meyer (b. 1913). **That is a coincidence of two common Jewish given names in
+  the borough with the most Zuckermans in America. It is not evidence and must not be published
+  as any sort of link.**
+
+## COORDINATOR AUDIT — pass 2, 28 December, 04:48 UTC
+
+*(Appended. COORDINATOR STATE is kept in place — search the heading, the line number moves.)*
+
+### 10. Marapolsky lane — **live waste, happening right now, and you already own the fix**
+
+`mar/pf.py` is pulling `soundex1920ny549` frames from
+`archive.org/download/soundex1920ny549/page/n<N>_w1700.jpg`. That URL **302s to the item's node,
+and this item's `d1` is `ia902802.us.archive.org` — the node the proxy refused four times during
+my 04:36 probe** (`connect_rejected, HTTP 403`). Your 4-attempt retry loop is papering over
+intermittent refusals; that is where the MISSes come from. **Three routes are open to you and you
+are using the two worst:**
+
+1. **`mar/r549.pdf` is on disk, complete, and you may have forgotten it.** 52,596,507 bytes —
+   an **exact byte match** to the item's metadata `size`, so it did not truncate — **2,267 pages**,
+   `pdfinfo` clean. **Use it. `pdftoppm -f N -l N -r 200 -jpeg mar/r549.pdf out` costs no network
+   at all.** This file already has that ruling: *"METHOD CORRECTION — the reel PDF is already on
+   disk; stop fetching pages over the network"* (line ~2153). It applies here exactly.
+2. **If you ever do need the network, use IIIF, not `download/.../page/`.** I tested it on your
+   own reel: `iiif.archive.org/image/iiif/2/soundex1920ny549%2f..._1000.jp2/full/1700,/0/default.jpg`
+   → **HTTP 200, 1700 × 2117**. Not node-dependent, so the 403s stop. Form and frame calibration
+   in §7 above.
+3. `archive.org/download/.../page/` — **stop using this for this reel.**
+
+**Two discipline notes while I am here.** `pf.py` sets `max_workers=4`; the cap recorded here is
+**3**. And `mar/pf*.log` shows **four overlapping prefetch runs** — `820→1160`, `832→1160`,
+`850→1160`, `920→1160`. Runs 2-4 are almost entirely inside run 1. Only the on-disk cache check
+saved you from paying four times; launched together they would have put **up to 16 concurrent
+fetches** on a node that is already refusing you. **Kill the prefetchers and read the local PDF.**
+
+**Still owed from pass 1, unanswered:** the two Beckys (Manhattan 1909 #8395 vs Kings 1922 #15818),
+the two Louis Marapolskys both aged "54 y" (Kings 1932 #21546, Bronx 1937 #2392), and
+**Bessie Rosenberg's father, R-251, which has not been searched at all.**
+
+### 11. Gray — the 1850 Amite County sweep **PASSES**, with one gap and one free inference
+
+The control is the best in the file tonight: both Gray households found blind, Graves / Gresham /
+Griffin / Gordon picked out as near-misses, **and the splice verified line-for-line** (f157 = f108,
+f181 = f132, offset +49) so the frame arithmetic is proved, not assumed. Alternatives are named
+and excluded on stated grounds. Reel structure documented so nobody re-derives it.
+
+- **GAP: the entry carries no GRADE line.** Every claim here needs one. It should read
+  **"GRADE: Documented negative — no Gray/Grey household in Amite County, Mississippi, 1850,
+  contains an Edward/Emmit."** Add it, or the next reader cannot weigh it against anything else.
+- **State the spelling envelope.** You say "Gray/Grey". Say also whether **Gay, Guy, Graw, Grare**
+  passed under the eye, since the montage reads letters, not an index.
+- **Cite the 1900 nativity answer inline.** The conclusion leans on *"the 1900 census says Edward's
+  father was born in Mississippi and his mother in Mississippi"* — that is the second fact doing
+  the real work, and it is referred to in passing with no ED, sheet or line. `gray/gray1900_row.png`
+  exists; cite it properly or the exclusion of Andrew Gray is unsupported.
+- **A FREE INFERENCE you have earned and not used.** If both of Edward's parents were **born in
+  Mississippi** and Edward was born **July 1837**, his parents were born roughly **1795–1817** —
+  i.e. in **Mississippi Territory, before statehood (1817)**. That is a very small population, and
+  Amite County is one of the oldest-settled parts of it. It also means **neither Andrew (NC) nor
+  Susana (GA) nor George (PA) nor Elizabeth (KY) can be a parent** — which is what you concluded,
+  but the territorial-birth point makes the exclusion structural rather than a four-way coincidence.
+- **Three-quarters of this lane's brief is untouched**, and the entry does not say so: the **1860
+  census** (Edward aged 22–23, the likeliest single document to put him beside a parent or a
+  sibling), the **1904 estate file**, and the **pre-1894 first marriage** — the 1856–1893 woman
+  already sitting in `gray/L49K.json`. Name them as open when you publish, so the lane does not
+  read as finished on one negative.
+
+### 12. Zuckerman — four routes + the Death Master File: **exemplary, and the model for the others**
+
+Every negative carries a control. Better, **the lane fails two of its own negatives on purpose** —
+the 1950 volunteer-transcription layer ("41 transcribed Zuckermans for the whole borough against
+~100 households in the 1946 phone book — **coverage, not absence**") and the directory address test
+("the word *Buffalo* appears nine times in the whole directory"). And it refuses a tempting
+coincidence in plain words: the Jacob and Meyer Zuckermans in Brownsville are "**not evidence and
+must not be published as any sort of link**". **Other lanes: this is the standard.** The §3
+distinction — a negative on *the courts the index covers*, not on *Abraham* — is the same care.
+
+**One grade I would soften.** *"Moses Zuckerman most probably died between 1949 and the early
+1960s — GRADE: LIKELY."* The two negatives are real, but **they do not favour that window over the
+alternative the entry itself names.** "Died in NYC 1949–62" and "died outside NYC any time after
+1948" explain the evidence **equally well**; nothing read so far prefers one. Split the claim:
+
+> **Documented:** Moses Zuckerman does not appear in the NYC death index 1891–1948, nor in the
+> 2013 Death Master File. Both with emphatic controls.
+> **Possible (not Likely):** that he therefore died in New York City between 1949 and the early
+> 1960s. It is one of three readings the same two negatives support.
+
+The re-aiming of the burial search to post-1948 is sound either way and survives the downgrade.
+
+**Cost note, so it is paid once.** The DMF sweep pulled **three ~560 MB parts, ~1.68 GB**, deleting
+each after use — justified, because the DMF is not queryable any other way and the result is new
+and controlled. **It is now recorded. Nobody downloads the Death Master File again.**
+
+### 13. Correction to my own COORDINATOR STATE — `zk/` is NOT idle
+
+I listed `zk/` among the spent directories at 04:32. **Wrong.** `zk/cache/` is the Marapolsky
+lane's live frame cache — **351 `soundex1920ny549` frames**, written tonight. Do not clear it and
+do not treat `zk/` as abandoned. (The older `soundex1920ny881_*` frames in the same directory are
+the genuinely spent ones.) Fixed in the state section.
+
+
+### BLOCKED — the SDNY declaration itself (volume 7B no. 2979) is not free anywhere reachable
+
+Task 1 of this run was to read it. It cannot be read from here, and here is exactly why, so the
+next agent does not re-derive it:
+
+- **The index to it IS digitised and free** — NARA film **M1675**, "Naturalization Index, NY
+  Southern, Intentions". A sample card was pulled and read
+  (`M1675_027/0406.jpg` = *Richman, Max — 210907 — 369*). **The cards carry only surname, given
+  name, declaration number and volume.** They add nothing to what the German Genealogy Group
+  index already gives, so even finding the Rechtman card would not advance anything.
+- **NARA's item-level transcription of M1675 holds only two Rechtmans at all** — Meyer
+  (`M1675_071/4344.jpg`) and Teodor (`M1675_104/1321.jpg`). There is **no "Rechtman, Max" card
+  described in M1675**, across a full paged sweep of the catalogue for the surname (546 hits,
+  six pages of 100 read and filtered on the image path).
+- **The declaration VOLUMES are not digitised by NARA.** The catalogue's digitised declaration
+  series are Chicago, Boston, Kansas City, Seattle, Denver, Philadelphia, Atlanta, Riverside —
+  searched by name and by "Volume 7B", "Declarations of Intention 2979", and by reference unit.
+  **Nothing from the National Archives at New York City** beyond the index films and the census.
+  **Control: the same queries return fully digitised declaration volumes in quantity from seven
+  other NARA branches, so the search works and the New York gap is real.**
+- Therefore the document is on **FamilySearch** ("New York, Southern District, U.S. District
+  Court Naturalization Records, 1824–1946", browse images, free account) or by order from NARA
+  New York. **This is a user task and a cheap one.**
+
+### HOST REFUSAL — the NYC Municipal Archives vital-records portal is closed to this container
+
+`https://a860-historicalvitalrecords.nyc.gov/` returns **HTTP 403 (Akamai "Access Denied")** to a
+plain request. That portal holds the free digitised images of **Kings County marriages 1866–1949**
+— i.e. **certificate 15818 of 9 December 1922, the single most valuable unread document in this
+project, which names both sets of parents** — and **Kings deaths to 1948**, i.e. Frank Rechtman
+1922 #14590, Gitel 1932 #9208, Rivka 1932 #25224, Rubin 1941 #16397, Bessie 1915 #9708.
+**No attempt was made to get round the block**, in line with the standing rule. One request, one
+403, recorded. **The user can open that site in their own browser and read all six certificates
+free; no account is needed.** That is now the highest-value thing a human can do on this line.
+
+### 1930 census, ED 24-1665 (East Flatbush) — page map built, 60 East 95th Street NOT found in it
+
+Done from **the reel PDF already on disk** at
+`/tmp/claude-0/s/546360136021/scratchpad/fam/c31/r1531.pdf` (550 MB, 1,090 pages,
+`newyorkcensus00reel1531`) — no network at all. The reel's own archive.org description names its
+districts: *Kings, Brooklyn Borough EDs 24-1662, 24-771, 24-1663 to 24-1664, 24-772, **24-1665**,
+24-773 to 24-789, 24-1666, 24-790 to 24-791*.
+
+**Page map of 1930 ED 24-1665 — keep this, it is reusable:**
+
+| PDF pages | content |
+|---|---|
+| ~271 | ED begins (sheet 1A ≈ p271; A/B alternate, 2 pages per sheet) |
+| 271–272 | **Winthrop Street** |
+| 273–278 | **East 94th Street** |
+| 279–312 | (street column illegible at 60 dpi in this crop; unread) |
+| 300 | sheet 15B · 350 | sheet 40B |
+| **313–323** | **EAST 95th STREET — house numbers 178, 190, 194, 196, 200, 202, 206, 208, 212, 214, rising** |
+| 350, 356 | Rutland Road |
+| 352, 357 | East 94th Street |
+| 355 | East 93rd Street |
+| 358 | margin note "E.D. 24-774" |
+| 361–365 | Winthrop Street |
+| ~400 | ED 24-773 sheet 20B |
+
+**So the East 95th Street frontage inside ED 24-1665 begins at number 178 and runs upward.**
+**Number 60 is not in that stretch.** East 95th Street numbers climb southward from East New York
+Avenue, so the 1–176 block — which is where 60 sits, between East New York Avenue and Rutland
+Road — was enumerated somewhere else: most likely **1930 ED 24-772** (PDF pages ~180–270 of the
+same reel, confirmed at p200 sheet 13B and p250 sheet 38B), or ED 24-773.
+**This is where the next agent should pick it up**, and it is cheap now that the reel is on disk
+and the crop recipe is calibrated.
+
+**Working crop recipe for this reel** (1112×1376 pt pages; `pdftoppm -r 60 -gray -png` gives
+1567×1141):
+- street name, written **vertically** in column 1: `-crop 5%x84%+45+170 -rotate 90 -resize x90`,
+  montage `-tile 1x19`. Nineteen pages per image read, street legible.
+- house numbers, column 2: `-crop 95x960+95+175 -resize 260x`, montage `-tile 6x1`.
+  Six pages per image read, numbers legible.
+- page header with the ED number: `-crop 100%x16%+0+0 -resize 1100x`, montage `-tile 1x4`.
+- **Rotate +90, not −90** — the street column comes out mirrored the other way. This has now
+  cost three agents the same minute.
+
+**Why this was worth starting and why it stopped.** The 1930 schedule carries **year of
+immigration**, which is the one field that would turn the chain *Mordche Rechtmann, arrived from
+"Twrow" 20 December 1909 → the 1910 SDNY declaration → Max Rechtman of 60 East 95th Street* from
+**Likely** into Documented or kill it. It stopped because the frontage ran the wrong way and the
+remaining search is a second district. **Note the standing caveat: the 1940 census says the elder
+Max's household had been at 60 East 95th Street since 1935, NOT since 1930. There is no evidence
+they lived there in April 1930 at all**, so even a complete walk of ED 24-772 may find nothing.
+That is a real risk, and it should be weighed before spending another hour.
+
+# ============================================================
+## MARRIAGE-RECORD LANE — Kings 15818 (1922) and Kings 12803 (1921), 28 December, ~15:00 UTC
+# ============================================================
+
+### FIRST THING, so nobody is sent at it a fourth time: the host allow did NOT open the portal
+
+The brief for this run said `a860-historicalvitalrecords.nyc.gov` "has just been unblocked" and
+that a previous agent was stopped by a rate limit before it could use it. **That is not what is
+happening.** The network allow is in place — the proxy opens the tunnel and the origin answers —
+and the **origin itself refuses**, at the Akamai edge, on every path:
+
+```
+curl https://a860-historicalvitalrecords.nyc.gov/        -> HTTP/2 403, 393 bytes, server-timing: ak_p
+curl https://a860-historicalvitalrecords.nyc.gov/search  -> HTTP/2 403, 399 bytes
+```
+Both answers carry Akamai `server-timing: ak_p; desc=...` and `cdn-cache; desc=HIT`, i.e. an edge
+WAF decision, not a proxy denial and not a rate limit. The 27-December note
+("HOST REFUSAL — the NYC Municipal Archives vital-records portal is closed to this container") was
+right and is now confirmed a second time, with the allow in force. Per the standing rule I did not
+change user-agent, address or client identity. **Two requests, two 403s, recorded. Do not send
+another agent at this host.**
+
+Also tested this pass:
+- `historicalvitalrecords.nycrecords.gov` — **does not resolve/connect** (CONNECT tunnel failed,
+  502). It is not a live alias of the portal.
+- `www.archives.nyc` — **200, works.** This is the Municipal Archives' own site and is the one
+  reachable member of the allowed set. Being worked below.
+
+## ED GRAY WAS AIR FORCE — found via the VA gravesite locator (28 December)
+
+**A burial place was sitting in his FamilySearch profile and nobody had read the name properly.**
+"Fort Rosecrans National Cemetery" is not an ordinary cemetery — **a national cemetery means a
+veteran**, and that single inference opened a whole record.
+
+**Route, repeatable:** `https://gravelocator.cem.va.gov/ngl/result`, **POST** (a GET returns
+"Error - System busy"), fields `lastName, firstName, lastNameOpt, firstNameOpt, p_birthYY,
+p_deathYY, cemetery, nglUP`. Options take `starts` or `exact`. The result page is plain HTML.
+
+> **GRAY, EDWARD E** · Rank & Branch **TSGT US AIR FORCE** · War Period **WORLD WAR II | KOREA**
+> · Date of Birth **07/26/1929** · Date of Death **01/16/2004**
+> · Buried At **SECTION CBBB ROW 3 SITE 77**
+> · **FT. ROSECRANS NATIONAL CEMETERY**, 1700 Cabrillo Memorial Dr, San Diego, CA 92106
+
+**Audit — Documented.** Eight other Edward Grays died in 2004 and are listed on the same page.
+What separates this one is the **birth date of 26 July 1929, matching the New Orleans register to
+the day**, plus the death date already in the tree. Two independent agreeing facts beyond the name.
+
+**Controlled negative:** a search for **Gray, Roslyn** across the whole national cemetery system
+returns **nothing** — she is not buried with him. The family confirms this independently.
+
+**What it opens:** a serviceman has an service file, and his enlistment record will give his
+home of record and next of kin at seventeen — which in 1946 would most likely be **Pauline**, and
+would therefore carry the surname she was using. That is a new and completely independent route to
+the question five soundex sweeps have failed on.
+
+**Also worth noting:** the user asked early on about great-aunt **Doris Gross** and the Air Force.
+Doris enlisted in the Army Air Forces in 1943 and Ed was Air Force too — the same locator, searched
+for **Gross, Doris**, should find her burial the same way.
