@@ -48,6 +48,17 @@ else{
   }
 }
 
+// 6b. Duplicate SOURCE keys. `va` was defined twice; the second won, so every fact citing it
+//     rendered the generic locator and the Fort Rosecrans plot detail never reached the page.
+//     Scope the scan to the S object: a key may legitimately appear in both S and P.
+{
+  const seg=data.slice(data.indexOf('const S={'), data.indexOf('const C='));
+  const ks=[...seg.matchAll(/(?:^|[,{])\s*([a-z0-9_]+):\[/g)].map(x=>x[1]);
+  const seen={},dup=new Set(); for(const k of ks){ if(seen[k]) dup.add(k); seen[k]=1; }
+  if(dup.size) bad('duplicate source keys, the later silently shadows the earlier: '+[...dup].join(', '));
+  else ok('source keys are unique');
+}
+
 // 6. Nothing in the publish folder that is not what its extension says.
 const {execSync}=require('child_process');
 for(const f of fs.readdirSync(dir).filter(f=>/\.(jpg|jpeg|png)$/i.test(f))){
