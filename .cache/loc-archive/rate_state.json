@@ -1,7 +1,7 @@
 {
   "hosts": {
     "archive.org": {
-      "last_ts": 1798471921.6158943
+      "last_ts": 1798473201.7268672
     },
     "chroniclingamerica.loc.gov": {
       "breaker_reason": "Cloudflare challenge (HTTP 403)",
@@ -10,6 +10,12 @@
     },
     "data.labs.loc.gov": {
       "last_ts": 1798471789.5214949
+    },
+    "ia-fts.archive.org": {
+      "last_ts": 1798471931.432725
+    },
+    "ia802800.us.archive.org": {
+      "last_ts": 1798472023.3356414
     },
     "id.loc.gov": {
       "last_ts": 1798471789.666652

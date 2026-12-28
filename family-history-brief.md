@@ -107,6 +107,28 @@ brother **David, b. 1923**.
 - Father a coal-mine foreman who drummed; mother a vaudeville pianist — **neither is named**
   in any source found. Wikipedia: <https://en.wikipedia.org/wiki/Russ_Morgan>
 - Co-wrote "You're Nobody till Somebody Loves You"; four Top Ten songs in 1949.
+- **28 Dec — a contemporary first-person profile found, and it still names nobody.** *Radio and
+  Television Mirror*, **July–Dec 1942**, "Facing the Music" / "RUGGED INDIVIDUALIST"
+  (archive.org `radiotelevi00macf`, a **Library of Congress** Packard Campus holding; OCR lines
+  57718–57930). Russ speaking: *"the rugged ex-coal miner from Scranton, Pa.", at 38*; a weak lung
+  in childhood sent him to a wind instrument, *"Russ' father … bought the ailing child a trombone
+  and made him practice diligently. The parents helped teach the boy. **Before becoming mining
+  people, the Morgans had been small-time vaudevillians**"*; his coal-mine concerts annoyed
+  *"Russ' dad, **a stern Welshman**, and he banned the boy from the mines and **saw to it that his
+  son couldn't work in any other near-by pits**"*. That last clause is a **foreman's** reach and
+  matches Thomas Morgan's 1927 licence independently. **No parent and no sibling is named.**
+- **His own household, from the same article:** married **twice**, first marriage ended in
+  divorce; wife **Shirley Gray**, formerly his secretary; children **John Gray Morgan aged 2**
+  (b. c. 1940 — the Jack Morgan who led the band after 1969) and **David Huw aged 3 months**
+  (b. c. mid-1942; *Huw* is the Welsh Hugh); homes at **Long Beach, Long Island** and **a sizable
+  Pennsylvania farm**; 6 ft 6 in, 215 lb; playing the Edgewater Beach Hotel, Chicago, on the Blue
+  network. **Note and do not build on it:** his wife's maiden name **Gray** has nothing whatever to
+  do with the Mississippi **Gray** line in this tree.
+- **Portrait still not obtained.** `File:Russ Morgan.jpg` on Wikimedia Commons — the one
+  public-domain photograph this project may legitimately use — returned **HTTP 429** again on
+  28 Dec, with Wikimedia's own body text ("You are making too many requests to the API"), after
+  five 429s the day before. **This needs a human to open
+  <https://commons.wikimedia.org/wiki/File:Russ_Morgan.jpg> and save the file.**
 
 ---
 
@@ -154,7 +176,8 @@ Keep them written down so nobody re-opens them:
 | Later California indexes | archive.org | **The California death index only runs to 1970**; no 1971+ file and no California marriage index is available. If Becky died after 1970 she is outside it. |
 | Pennsylvania death index | archive.org | Not available, so the family's belief that Moses and Bessie died in Pennsylvania cannot be tested from open sources. |
 | Social Security Death Master File | archive.org, 1.7 GB, US deaths 1962+ | Downloading at the end of the session; the one index that would catch **Becky, David or Bernice** if they died in or after 1962, anywhere in the country. |
-| Chronicling America / PA newspapers | Morgan, Gross, Richman | loc.gov returns 520 to everything; panewsarchive drops the connection. |
+| Chronicling America / PA newspapers | Morgan, Gross, Richman | **Re-measured 28 Dec and the picture has changed.** `chroniclingamerica.loc.gov` now answers a **Cloudflare 403 challenge** (the legacy JSON search endpoint itself is retired — it 404s); `www.loc.gov` is not attempted at all, because the LoC toolkit hard-refuses it until an official `LOC_USER_AGENT` allowlist exception exists; `panewsarchive.psu.edu` still **resets the TLS handshake** after the proxy tunnel opens (origin-side block, not a rate limit); `nyshistoricnewspapers.org` and `lantern.mediahist.org` are **not allowed hosts**. **But the papers were found elsewhere — see the next row.** |
+| **Internet Archive newspaper mirror — THE ROUTE THAT WORKS** | *The Scranton Tribune*, 1894–1902 | IA mirrors NDNP runs as one item per issue (`per_the-scranton-tribune_the-scranton-tribune_<YYYY-MM-DD>_1`), **2,790 issues, complete 1894–1902**, with OCR served from the **apex** host at `https://archive.org/stream/<id>/<lccn>-<lccn>-<date>-ed-1_djvu.txt` (`/download/` and `/cors/` 302 to node hosts the proxy refuses). Also `per_scranton-wochenblatt_*`, 2,277 issues 1869–1907. **No Mississippi, Brooklyn or modern-Philadelphia title exists in that set, and there is no cross-item full-text search available to this container** — issues must be reached by date. |
 | **EDNY naturalisation index** | Every spelling of the surname, Max and Becky, 1900–1960 | **Candidate files found** — see open question 1. |
 | 1950 census, Jacksonville FL | All 31 Gray households | Ed already gone to CA; parents not identifiable. |
 | 1950 census, Scranton PA | All Gross households | **No Mae Gross in Scranton in 1950.** |
@@ -189,8 +212,11 @@ FamilySearch Family Tree profile: **GDR7-6CS**.
   Golden Gate National Cemetery, San Bruno, section MA site 286. Almost certainly Rose's sister.
 - Albert Richman: no veterans-cemetery burial. Neither Max Richman in the register is ours.
 
-**Corrections from Rose's memorial, read in full:** Russ Morgan was **Mae's** uncle, not Rose's,
-so he sits a generation further back than first recorded. Doris was living at **Loomis**, near
+**Corrections from Rose's memorial, read in full:** ~~Russ Morgan was **Mae's** uncle, not Rose's,
+so he sits a generation further back than first recorded.~~ **THIS LINE IS WITHDRAWN — see
+"The Morgan line" below.** The Scranton birth registers make Russ Morgan **Mae's younger
+brother** (so Rose's uncle), and the memorial reading was wrong. Struck through rather than
+deleted so the error stays legible, but it must not be read as current. Doris was living at **Loomis**, near
 Sacramento — which is how Rose met Ed, stationed at Mather Field nearby. Rose and Ed were married
 twenty years. Rose took a master's in psychiatric nursing at UCSF and worked with veterans at the
 Palo Alto VA — the hospital where Ed later died.
@@ -268,13 +294,44 @@ University of Pennsylvania, bur. Chelten Hills. Children: Lois Mae b. Detroit 26
 
 Parents: **Eleazer Morgan** b. April 1872 **Pennsylvania** (K6F5-BQB) — coal mine foreman and
 former band drummer — and **Mary Ann Slugg** 1875–1933 (K6F5-B7M), b. Monmouth, Wales.
-Eleazer's parents: **Charles J. Morgans** b. March 1844 Wales, d. 31 Oct 1900 Scranton
-(Washburn Street Cem.), and **Selena Parfitt** chr. Bedwellty, Monmouthshire — married
+**Both halves of that description are now independently corroborated** by a *Radio and
+Television Mirror* profile of Russ, **July–Dec 1942** (archive.org `radiotelevi00macf`, a
+Library of Congress Packard Campus holding): Russ's father *"banned the boy from the mines and
+saw to it that his son couldn't work in any other near-by pits"* — a **foreman's** reach, not a
+face-worker's, matching Thomas Morgan's 1927 licence ("Sect. Foreman") from forty years
+earlier; and *"Before becoming mining people, the Morgans had been small-time vaudevillians …
+The parents helped teach the boy"*, which is a first-person source for **both** parents having
+been performers. The article calls the father *"a stern Welshman"* but **names no parent and
+no sibling** — it does not test Mae's parentage.
+Eleazer's parents: **Charles J. Morgans** b. March 1844 Wales, **d. 31 Oct 1900 Scranton,
+bur. Washburn Street Cemetery 2 Nov 1900 — NOW SOURCED** (both facts carried 0 sources until
+28 Dec; two funeral notices in **The Scranton Tribune, 2 and 3 November 1900**, read as page
+OCR, give "Charles J. Morgan ... who died Wednesday evening" — the 1 Nov masthead dates that
+Wednesday to **31 October 1900** — with "Interment in Washburn street cemetery". *Grade:*
+the death and burial are **Documented**; that this man is our Charles J. Morgans is **Likely**,
+on middle initial + date + cemetery + West Scranton. The two notices disagree on his street,
+"102S Pine street" against "the house on Price street" — **publish neither address**), and
+**Selena Parfitt** chr. Bedwellty, Monmouthshire — married
 Bedwellty 14 Jan 1865, emigrated 1869. Charles's parents: **unknown, swept and not found**.
 
 Selena's line: William Parfitt 1815–1869 (G353-PFM) m. **Louisa Henrietta Shore** 1817–1866 of
 **Chelwood, Somerset**; above them William Parfitt b. c.1780 + Ann Tipping, m. 1805
 Llangattock-Vibon-Avel; and John Shore 1796–1867 of Marksbury, Somerset + Elizabeth Parfiet.
+
+**NEW 28 Dec — two more Sluggs in West Scranton in the 1890s, from the newspaper page.**
+*The Scranton Tribune*, **19 September 1895**, under "Another Miner Injured.": *"**William J.
+Slugg, of Sherman avenue**, was terribly injured yesterday in **Greenwood mine**. A piece of roof
+fell upon him … the injuries were chiefly along the spinal column. The leg was also badly crushed.
+He is resting quietly and will probably recover."* Sherman Avenue is in **Hyde Park**, blocks from
+**502 Hyde Park Avenue** where Thomas and John Slugg were living in 1910 and from **463 N. Rebecca
+Avenue** where Eleazer Morgan's household was in 1896, and he is in the family's trade. **Grade:
+the accident is Documented; that he belongs to this family is Likely (the surname is rare enough
+that a whole Wiltshire register series holds none of it); that he is Mary Ann's brother
+specifically is POSSIBLE ONLY — he fits an uncle or cousin as well, no age is given, and no
+"William" is attached to this family in any record yet. Do not put him on the chart.** Separately,
+*The Scranton Tribune* of **27 July 1896** lists a **"John Slug"** among the first bassos of a new
+Welsh political song club — one letter off **John Slugg** (b. Wales 1876, the 1910 head of
+household), in a list whose OCR also mangles Ebenezer, Emrys and Abrams. **Grade: Possible.**
 
 **Thomas Slugg** (G6KP-S32) was **English** — b. c.1845 **Westbury, Wiltshire**, chr. 16 Aug 1846
 St John and St Mary, Cardiff. Line: Samuel Slugg chr. 1822 Trowbridge → Thomas b. 1795 →
@@ -297,8 +354,8 @@ surname their anchor record used.
 
 GGG's NYC index has no Moses Zuckerman. So: pull **all 432 grooms** matching Zuckerman by
 soundex 1915–1935, then look up **every bride**. Three married a Bessie. One is
-**"Zuckerman, Modes" — Kings County, 1 October 1921, licence 12803 — bride BESSIE ROSENBERG.**
-Modes is a clerk's Moses. **Licence 12803 of 1921, Kings County** at the NYC Municipal Archives
+**"Zuckerman, Modes" — Kings County, 1 October 1921, certificate 12803 — bride BESSIE ROSENBERG.**
+Modes is a clerk's Moses. **Certificate 12803 of 1921, Kings County** at the NYC Municipal Archives
 names both sets of parents — the single highest-value document left on this side.
 
 Endpoints: POST to `/records-search/grooms_searchresults.php` with
@@ -587,6 +644,22 @@ what it would yield.
 | **NARA AAD** (`aad.archives.gov`) | 403 | WWII Army enlistment file (1938–1946) for **David Richman**; Korean War era records for **Albert**. |
 | **NARA Catalog API** | Needs an `x-api-key`; the public endpoints return the SPA shell | 1940 and 1950 census **page images** by enumeration district. |
 | **web.archive.org** | The environment's allowlist tool **refuses this host outright** | <https://web.archive.org/web/20120216203842/http://www.russmorganorchestra.com/russ.html> — the band's own biography, cited by Wikipedia, and the likeliest place to find **Russ Morgan's parents' names**. |
+
+### Newspaper sweep escalations — added 28 December, each one pre-filled
+
+The 28 Dec newspaper sweep (full working in `.claude/skills/genealogy-research/findings.md` §28)
+reached *The Scranton Tribune* 1894–1902 through the Internet Archive and got two real finds out of
+it. Everything below is what that sweep could **not** reach, with the exact action for a human.
+
+| What it would answer | Exact action |
+|---|---|
+| **Unlocks the whole of Chronicling America, 1770–1963, for every future agent.** This is the single highest-leverage item on the project. | Apply for a Library of Congress User-Agent allowlist exception at <https://ask.loc.gov/dataservices> — choose *loc.gov JSON/YAML API*. Put the issued string in a **git-ignored `.env`** as `LOC_USER_AGENT=...`, `chmod 600`. The toolkit then stops refusing `www.loc.gov` on its own. Takes about ten minutes. |
+| **Edward Emmitt Gray's obituary (d. 3 Jan 1904, Amite Co.) and Lula Gray's (d. 14 Mar 1903, Pike Co.) — an obituary would name his parents or surviving siblings, which is the open question on that line.** | *The Southern Herald*, Liberty, Mississippi, **LCCN `sn87007277`** (1866–current; a 1910 issue is confirmed digitised). Browse <https://www.loc.gov/item/sn87007277> for the 1903–04 calendar, then read the issues for the weeks of **14–28 March 1903** and **3–17 January 1904**. Also *The Enterprise-Journal* / earlier McComb City titles for Pike County. **There is no Mississippi county paper of any kind in the Internet Archive `per_*` newspaper set**, so this cannot be done from a container without the allowlist above. |
+| **Russ Morgan's parents by name** | <https://web.archive.org/web/20120216203842/http://www.russmorganorchestra.com/russ.html> — the band's own biography. `web.archive.org` is refused by this session's network policy and the live domain **no longer resolves**, so this is browser-only now. |
+| **The 1969 obituary's survivors list** (would name Mae if she were living — she was not, she died 1957 — but would name the other siblings) | *The Indiana Gazette* (Indiana, Pa.), **8 August 1969, page 8**, "Bandleader Russ Morgan Dead At 64" — the wire obituary Wikipedia cites. Newspapers.com. |
+| **Whether William J. Slugg is Mary Ann Slugg's brother** (new lead, §28d) | **1900 census, Sherman Avenue, West Scranton** — reachable free by the NARA catalogue name index that §27(c) established: search `q='"Slugg, William"'`. No login needed. |
+| **Brooklyn Rechtman wedding notices** (Betty Hirschbach, Belle Krellenstein, both married by 1940 — a wedding notice names parents) | *Brooklyn Daily Eagle* via Brooklyn Public Library (free, covers to 1955) and **nyshistoricnewspapers.org**, which runs the same Open-ONI software as Chronicling America and has a working JSON search API — **but the host is not allowed to this session.** Search **Rechtman, Richman, Reichman** separately, and **Gray / Grey** separately on the Mississippi line. |
+| **The Russ Morgan portrait for the chart's circular frames** | Open <https://commons.wikimedia.org/wiki/File:Russ_Morgan.jpg> in a browser and save the file. Wikimedia has 429'd this container six times across two of its hosts; the compliant fix (a contact address in the User-Agent) is deliberately **not** something the assistant will fake. |
 
 ### Behind a paywall or an account, never attempted
 

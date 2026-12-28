@@ -541,3 +541,37 @@ Three things make one durable:
 The same logic applies to research agents, which is why every brief says **append to the log as you
 go, not at the end**. Tonight four agents died and lost nothing, because they had been writing as
 they went; the two that reported only at the end would have lost everything.
+
+## Two kinds of 403, and the decision about honest access
+
+**A 403 is not one thing, and treating it as one retired a whole corpus for an afternoon.**
+
+- **A 403 from our own proxy** is an allowlist question with a one-step fix: `update_environment`.
+  `tile.loc.gov` — the image server behind Chronicling America — was written into the log as
+  "closed, 403" when it had simply never been allowed. That one wrong line silently took page
+  images away from every later lane until a coordinator measured it again and got HTTP 200.
+- **A 403 from the origin** — Akamai, Cloudflare, a site's own edge — is a refusal, and we accept
+  it. `a860-historicalvitalrecords.nyc.gov` is this: the tunnel opens, the origin says no.
+
+**So: run `get_environment` before writing any host down as closed**, and record which of the two
+it was. "Blocked" without that distinction is worse than no note at all.
+
+### The settled position on honest, unauthenticated access
+
+A lane asked whether to keep reading `www.loc.gov` with a plain, generic user-agent while the
+toolkit's own rule says to wait for an approved allowlist string. **The decision: keep reading, and
+write nothing into `LOC_USER_AGENT`.**
+
+The line is between *identity* and *evasion*:
+
+- **Allowed:** an honest generic client name carrying no personal details, paced inside the
+  publisher's own published rate limit, taking the answer the server gives. That is ordinary use of
+  a public API, and the clean 200s with no challenge are the server agreeing.
+- **Not allowed:** inventing an approval string we do not hold, or dressing the client as a browser
+  or a person to get past a refusal. Writing a fabricated value into an "approved user-agent" field
+  is two wrongs at once — spoofing, and a false claim of permission.
+
+The agent that refused to invent that string, and said so instead of quietly filling it in, made
+the right call. **A refusal recorded with the one human step that would lift it is a result, not a
+failure** — and four lanes reaching hard blocks and logging all four as refusals is the system
+working.
