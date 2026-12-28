@@ -514,3 +514,30 @@ and has every agent re-read that file on resume will not. So: audits are appende
 published, correct it in the artifact *and* strike it through in the log where it stands, leaving
 the error legible with its correction attached. A claim silently deleted is a claim that will be
 rediscovered and believed again.
+
+## Keeping a coordinator alive
+
+A coordinator is the only agent whose loss is silent. A research agent that dies stops producing
+files and the gap is obvious; a coordinator that dies leaves everyone believing the work is still
+being watched. Tonight one was lost to a rate limit and another to a container restart, and in
+both cases the main session carried on assuming audits were happening.
+
+Three things make one durable:
+
+- **Its state lives in the log, not in its head.** The coordinator keeps one section,
+  `## COORDINATOR STATE — <timestamp>`, and **rewrites it at the start of every pass**, before it
+  does any checking: which lanes are live, each lane's last activity, every open audit question,
+  and what the next coordinator should look at first. Written at the end of a pass, it is lost
+  exactly when it is needed.
+- **A watchdog outside the agent.** Schedule a message back into the session — `send_later` — that
+  checks the timestamp on COORDINATOR STATE and respawns the coordinator if it has gone stale, then
+  schedules the next check so the chain does not break. The agent cannot monitor its own death;
+  something outside it must.
+- **A brief that assumes a stranger will read it.** The replacement has none of the original's
+  context, so the brief must carry the lanes, the closed work, the known time-wasters and the
+  audit standard in full. If a coordinator can only be resumed by the session that spawned it,
+  it is not durable.
+
+The same logic applies to research agents, which is why every brief says **append to the log as you
+go, not at the end**. Tonight four agents died and lost nothing, because they had been writing as
+they went; the two that reported only at the end would have lost everything.

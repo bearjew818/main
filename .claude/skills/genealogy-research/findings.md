@@ -2822,3 +2822,120 @@ never read); **M-655** — the run at 5155 onward holds Morman and Moreman, and 
 rendering of the same sound; and **M-600**, which takes *Marr, Mara, Moore-* forms if the second
 syllable was dropped by the enumerator. Note also that the Mississippi soundex files a daughter
 under no card of her own, so every one of these is a household sweep, not an index lookup.
+
+## THE 1920 SCHEDULE BEHIND THE CARD — READ. Manhattan ED 16, sheet 20B, line 74 (28 December)
+
+**Located exactly where the soundex card said it would be, and it is the same household.**
+`14thcensusofpopu1183unit`, **frame 1009** (0-based `n1008`). Rendered at
+`https://archive.org/download/14thcensusofpopu1183unit/page/n1008_w4000.jpg` → 7872 × 5496 px.
+Sheet navigation inside ED 16: frame 1000 = sheet 16A, and A/B alternate one page per frame, so
+sheet 20A = 1008, **sheet 20B = 1009**; ED 17 begins at frame 1010. ED 16 ends at sheet 20B with
+the enumerator's note *"Here ends the enumeration of district 16."*
+
+**Header.** State New York · County New York · *7th Ward* · New York City, **Manhattan Borough**
+· **Ward of city 7, 1 A.D.** · Supervisor's District 1 · **Enumeration District 16** · **Sheet 20 B**
+· enumerated **10 January 1920** · enumerator Samuel Bolt.
+
+**Lines 74-79, 254 Madison Street** (house number written in column 2 on line 74 as `254`; the
+street name "Madison Street" is written vertically in column 1 across this block, "Clinton Street"
+across the block above it):
+
+| Line | Name | Rel. | Sex/race/age/cond. | Imm. | Cit. | Nat. yr | Birthplace | M. tongue | Father b. | Mother b. | Occupation |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **74** | Zuckerman, **Abraham** | **Head** (home **rented**) | M W **54** M | **1894** | **Na** | **1911** | Russia | Yiddish | Russia / Yiddish | Russia / Yiddish | **Cap maker** |
+| 75 | — **Sarah** | Wife | F W **50** M | **1895** | **al** (alien) | — | Russia | Yiddish | Russia / Yiddish | Russia / Yiddish | none |
+| **76** | — **Moses** | **Son** | M W **23** **S** | — | — | — | **New York** | — | **Russia / Yiddish** | **Russia / Yiddish** | **Jeweler — bench worker** |
+| 77 | — **Jacob** | Son | M W **19** S | — | — | — | New York | — | Russia / Yiddish | Russia / Yiddish | **Salesman, jewelry** |
+| 78 | — **Hanna** | Daughter | F W **14** S | — | — | — | New York | — | Russia / Yiddish | Russia / Yiddish | none; **at school** |
+| 79 | — **Meyer** | Son | M W **7** S | — | — | — | New York | — | Russia / Yiddish | Russia / Yiddish | none; **at school** |
+
+Neighbours in the same block: line 72 Blum, Jacob (boarder) and line 73 Finekey/Fineberg, Harry
+(boarder) at **227 Madison**; line 80 begins a new family at **272/273 Madison** (Shumofsky,
+Charley, 47, Russia, dry goods dealer). Everybody on the page is Russian-Jewish, Yiddish mother
+tongue.
+
+### What the schedule adds that the index card did not
+
+1. **Moses Zuckerman's trade in 1920: jeweller, bench worker.** His brother Jacob is a *jewelry
+   salesman*. Two brothers in the same trade. This is the first occupation ever recorded for
+   Moses and it is the cheapest handle for every later record — a 1925 state census, a 1930 or
+   1940 Brooklyn schedule, a city directory, a union or landsmanshaft list.
+2. **Sarah arrived in 1895, Abraham in 1894** — not the same year. Abraham came first and sent for
+   her, the ordinary pattern. **This is a quiet confirmation, not a problem:** Moses was born
+   1 June 1896 in New York City, which requires his mother to have been in America by mid-1896.
+   An 1895 arrival fits; a 1897 arrival would have broken the identification outright.
+3. **Both parents of all four children are recorded as born in Russia, Yiddish-speaking.** So a
+   Moses Zuckerman born in New York in 1896 to Russian-born Yiddish-speaking parents is exactly
+   what the 1942 draft card's "born U.S.A., New York City" implies.
+4. **Abraham was naturalised, Sarah never was.** Column 14 reads **Na** (the soundex card was
+   transcribed here as "Pa"; the schedule's glyph is *Na*, naturalised, with year **1911**).
+   **A naturalisation in 1911 means a federal petition file exists** — SDNY or EDNY — and a
+   post-1906 petition names the wife and **every child with their dates and places of birth**.
+   For a man naturalised in 1911 with a son born 1 June 1896, that file would state the son's
+   birth date in so many words. **This is now the cheapest document that could make the link
+   Documented without the 1921 marriage licence.**
+5. The family **rented**. Abraham is a **cap maker** — the Lower East Side garment trade.
+
+### AUDIT
+
+**Right record?** Four independent agreements with the index card: volume/ED/sheet/line
+(206/16/20/74) land on a Zuckerman head; the head is Abraham, 54, Russia, immigrated 1894,
+naturalised 1911; the wife is Sarah, 50, Russia; the children are Moses 23, Jacob 19, Hanna 14,
+Meyer 7, all born New York; the address is 254 Madison Street. The card and the schedule are two
+views of one enumeration, so this is **verification of the pointer, not a second independent
+source for the identification**. Said plainly: it proves the card was read correctly. It does not
+by itself prove this Moses is our Moses.
+
+**Does it disagree with itself?** No. The one difference from the card — Sarah's immigration year
+1895 against Abraham's 1894 — is a field the soundex card does not carry for wives, not a conflict.
+
+**Does it contradict anything published here?** It contradicts **one method claim**, already
+retracted above: that the 1920 schedules are unavailable free. The identification is unchanged.
+
+**Who else could it be?** Nobody new. Samuel Zuckerman of 311 Madison Street remains the named
+rival and is unaffected — his schedule is vol 206 ED 3 sheet 18 line 44, a different reel page,
+and his children are still Morris 20 and Beatrice 17.
+
+**GRADE: the schedule reading is DOCUMENTED.** The *link from this household to our Moses*
+stays **LIKELY** — the named gap is unchanged: nothing yet ties 254 Madison Street to Brooklyn,
+to Bessie Rosenberg or to 201 Buffalo Avenue.
+
+## ISRAEL ZUKERMAN, 215 MADISON STREET — schedule read (28 December)
+
+`14thcensusofpopu1184unit`, **frame 72** (`n71_w4000`) = Manhattan **ED 24, sheet 6 B**, Ward 7,
+enumerated **7 January 1920**, enumerator Harry Papish. The card's pointer (vol 207 · ED 24 ·
+sheet 6 · line 65) is exact.
+
+| Line | Name | Rel. | Sex/age/cond. | Imm. | Cit. | Read/write | Speaks Eng. | Birthplace | Father / Mother b. | Occupation |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 65 | **Zukerman, Israel** | Head (**rented**) | M W **50** M | **1894** | **al** | **No / No** | **No** | Russia / Yiddish | Russia / Yiddish · Russia / Yiddish | **Leather-goods worker, shop** (wage) |
+| 66 | — **Gussie** | Wife | F W **45** M | **1894** | al | No / No | No | Russia / Yiddish | Russia / Yiddish · Russia / Yiddish | none |
+| 67 | **Zitron, David** | Boarder | M W **20** S | — | — | Yes / Yes | Yes | **New York** | Russia / Yiddish · Russia / Yiddish | Hat maker, factory |
+
+House number is carried from line 59 above: **215 Madison Street**, dwelling 7, family 113.
+Note the spelling on the schedule is **Zukerman**, one *c*.
+
+**AUDIT of the "probable brother of Abraham" lead.**
+*For:* same street (215 vs 254 Madison), same birthplace (Russia), same mother tongue, **same
+year of arrival — 1894**, and Israel's wife also arrived 1894 while Abraham's wife arrived 1895,
+so the two couples were migrating in the same window.
+*Against, and this is substantial:* Israel is **illiterate in any language and speaks no English
+after 26 years**; Abraham reads, writes, speaks English and **took out citizenship in 1911**.
+Israel is a **leather-goods worker**, Abraham a **cap maker**. Their ages differ by four years.
+Nothing on either page names a parent, a birth town, or any connection between the two households.
+*Who else could it be:* in 1920 Manhattan a Russian-Jewish Zuckerman aged ~50 who arrived in the
+1890s and lived on the Lower East Side is a type, not an individual — the same Z-265 run holds
+**seven** Zuckerman households on Madison Street alone.
+**GRADE: POSSIBLE, no better.** "Same street, same arrival year" is one coincidence of two common
+values in a dense immigrant block. It is worth keeping as a lead and is **not** evidence of kinship.
+**Do not add Israel to the tree.** What would settle it: Abraham's 1911 naturalisation file (a
+witness is often a brother), or a landsmanshaft/burial-society plot holding both families.
+
+**Incidental, and new:** an **eighth** Zuckerman household on Madison Street that the Z-265 run
+list does not carry — **ED 24, sheet 6 A, lines 45-50 + 6 B line 51, family 110, 217 Madison
+Street**: *Zukerman*, head, M 50, arrived **1903**, alien, illiterate, **tailor**; wife **Bessie**
+50, arrived 1906; sons **Harry** (~20, arrived 1906), **Abe** 17 (1906), **Daniel** 11, **Hyman**
+11, **Isidore** 8 (born New York). **The head's given name was written, struck through and
+overwritten, and is not legible** — which is a plausible reason the household is missing from the
+soundex list, since the soundex card is filed by the head's given name. No Moses in it; arrival
+1903 puts it in a different migration cohort from Abraham. Recorded for completeness, not pursued.
