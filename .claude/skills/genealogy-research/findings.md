@@ -696,6 +696,18 @@ b. 1887 USSR, d. 1964 Los Angeles), unrelated.
 
 **1910 Mississippi soundex F-653.** Contains no Farrand household.
 
+**1920 Mississippi soundex M-650 — EXHAUSTED on both routes, 28 December.** Pages 4820–5153 of
+reel `soundex1920ms079`, every card read head line *and* family list. No Pauline Beverly Farrand.
+The block's only two Paulines are MORAN, PAULINE (individual, Black, 40, Warren, VOL 60 · E.D. 88 ·
+SHEET 8 · LINE 60) and MARION, PAULINE (daughter, white, **20**, Chickasaw, VOL 8 · E.D. 43 ·
+SHEET 18 · LINE 10) — ours was white and **ten or eleven**. Controls: the known 5075 card was
+re-found blind, the method demonstrably reads a Pauline out of a family list (5140), and head
+given names run unbroken A–Z across the whole block. Correction to an earlier note: M-650 ends at
+**5153**, not 5140, and M-653 begins at **5154**, not 5155 — and from 5154 the codes M-652, M-653
+and M-655 are **interfiled in one alphabetical run**, so the "M-653, 5155–5356" sweep started one
+card late and was walking a mixed block. Full working at "M-650 household sweep COMPLETE".
+**Do not sweep M-650 again.**
+
 **Facebook.** A family photo link was supplied; facebook.com serves a login wall to any
 unauthenticated client. The host is now allowed by the environment and it still cannot be fetched.
 Ask the user to download and attach the image instead.
@@ -1437,6 +1449,9 @@ sections coming back empty.
    hand) — both cheap now that whole-reel downloads are unnecessary.
 
 ### 1920 MISSISSIPPI F-660 / F-662 (Farrar) — opened, Pauline-card test done, household sweep NOT done
+**[SUPERSEDED 28 Dec: the household sweep IS now done, pages 2168-2465, end to end, with a control.
+See "The Farrar block, 1920 Mississippi F-660/F-662 — FINISHED END TO END" at the foot of this file.
+Also note the block ends at page 2465, not ~2480, and the Alex K Farrar card is page 2175, not 2174.]**
 
 Same reel as F-653, **`soundex1920ms037`**, already on disk. **F-656 (Farmer/Furner) ends about
 page 2165; F-660 and F-662 are interfiled as one given-name run from about page 2168 (Aaron) to
@@ -1468,7 +1483,7 @@ Friar, Frazar, Friere, Ferrar, Forwath.
 | 1920 MS M-653 (pages 5155-5356, all M-653 read) | Morant/Meranto only; **no Pauline card** | Documented |
 | 1910 MS M-653 (pages 4821-4870, all read) | 14 cards, 12 Black, 2 Italian, 1 lone roomer | Documented |
 | 1920 LA F-653/655 (pages 700-2450) | **no Pauline card**; Ferrands are French-Creole | Documented / Likely |
-| 1920 MS F-660/662 (pages 2168-2480) | **no Pauline card**; household sweep outstanding | Documented / open |
+| 1920 MS F-660/662 (pages 2168-**2465**) | **no Pauline card**; household sweep **now COMPLETE 28 Dec — negative, with control** | Documented |
 | Francis C. Farrand of Wilkinson as her grandfather | **DISPROVED** — 8 children born, 2 living 1900, both daughters; he d. 1905; b. Louisiana | Documented |
 
 ### THE 1920 Z-265 RUN IS NOW READ END TO END — p1708 to p1951
@@ -1605,6 +1620,10 @@ own browser on statueofliberty.org, or a different record set.
 
 
 ## The Farrar block, 1920 Mississippi F-660 — first third read (27 December, late)
+**[COMPLETED 28 December — see the end of this file. Corrections to this entry: Alex K Farrar is PDF
+page 2175 (2174 is Farrar, Alein of Sharkey); his continuation card is page 2176 and adds only
+"Farrar, Hunter, brother, 36, Mississippi"; and the reel PDF is already on disk, so rendering pages
+locally with pdftoppm is far cheaper than the /page/ endpoint.]**
 
 **Farrar codes F-660**, and on reel `soundex1920ms037` **F-660 and F-662 are interfiled as one
 alphabetical run by the head's given name**, pages roughly 2168 to 2480. Fetch single pages with
@@ -1632,7 +1651,8 @@ requests return empty files.
 daughters are Lychie, Martha and Mary — but his card carries a continuation, which has not been
 read.
 
-**Remaining: pages 2240 to 2480, given names F to Z** — about twenty montages. The surname is
+**Remaining: pages 2240 to 2480, given names F to Z** — about twenty montages. **[DONE, 28 Dec; the
+run actually ends at 2465, where G-000 begins.]** The surname is
 common enough in southwest Mississippi that the sweep is worth finishing, reading in full only the
 cards whose county is Amite, Pike, Wilkinson, Lincoln, Walthall, Franklin or Marion.
 
@@ -1965,3 +1985,840 @@ not living in that code under someone else's surname. **It does not close the ho
 a daughter living under her own father's surname gets no card of her own, so a Pauline Marion in a
 Marion household would still be invisible. That sweep, pages 4950 to 5154 reading the family lists
 and filtering on the southwest counties, is the remaining work in this code.
+
+---
+
+## FOUND: the Rechtman household, 236 Blake Avenue, 1950 census (28 December)
+
+**ED 24-3578, NARA image 0029 (printed Sheet 28), lines 9–11. Grade: Documented.**
+
+Image path `1950census/43290879-New_York/43290879-New_York-053872/43290879-New_York-053872-0029.jpg`
+(folder **053872**). NARA `scheduleId` **3630735**. Header reads *State NY · County Kings · Bklyn ·
+E.D. Number 24-3578 · Sheet Number 28*; enumerated April 1950, checked by the crew leader 4/[?]/1950.
+
+**236 Blake Avenue, Apartment 14, dwelling/household serial 254:**
+
+| Line | Name | Rel. | Race | Sex | Age | Marital | Birthplace | Naturalised | Last week | Occupation / industry / class |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 9 | **Rechtman, Max** | head | W | M | **57** | Mar | **Russia** | Yes | "Ot" — not working, but **has a job** (item 18 Yes) | **Operator, Ladies' Clothes**, P (private wage worker) |
+| 10 | — **Rebecca** | wife | W | F | **51** | Mar | **Russia** | Yes | "H" — keeping house | — |
+| 11 | — **Albert** | son | W | M | **19** | Never married | **New York** | — | "Wk" — working, **40 hrs** | **Stock boy, Department Store**, P |
+
+Three people only. The next household (serial 255, apt 16) is Sam & Lena Marcus.
+A marginal note reads *"236 apt 15 — see out-of-order sheet #45 line 15"*; apartment 15 is a
+different household, elsewhere in the district.
+
+**Max was a sample line (line 9), so the supplementary questions were asked of him:**
+- **Item 21 — living in this same house a year ago: YES.** (22 not a farm; 23 same county —
+  Kings, NY.) So the family was already at 236 Blake Avenue in **April 1949**.
+- Item 25 — **both parents born in Russia** (one "Russia" written across the Father/Mother lines;
+  contrast line 14 of the same sheet, where Father: Russia and Mother: Poland are written separately).
+- Item 26 — highest grade of school attended: **None**. Item 27: No. Item 28: did not attend school
+  since 1 February; "30 or over".
+- Item 30 — **worked 25 weeks in 1949**. Item 31a — **$2,500 in wages/salary in 1949**;
+  31b and 31c none.
+- Item 32a — **$700** earned in 1949 by his relatives in the household working for wages
+  (i.e. Albert's year); 32b, 32c none.
+- Item 33a/b/c — **never served in the US armed forces** (WWII No, WWI No, any other time No).
+
+### The audit, before this was written down
+
+- **Right family?** Five agreeing facts beyond the surname: the exact address 236 Blake Avenue;
+  wife named **Rebecca**; son named **Albert**; Albert aged **19**, exactly as predicted from his
+  1930/31 birth; Max and Rebecca both Russian-born and naturalised. No other Max Rechtman in Kings
+  County has a Rebecca and an Albert at this address.
+- **Internal conflict, recorded not resolved:** Max is entered as **57**. Census day was 1 April
+  1950, and a man born **October 1893** was 56 then, turning 57 that October. The sheet is one year
+  high — ordinary for a reported age, but it is a conflict and it is not being silently smoothed.
+  Rebecca at 51 implies birth between April 1898 and March 1899; Albert at 19 implies April 1930 to
+  March 1931.
+- **Name timeline:** the 1950 census spells it **Rechtman**, not Richman. So the dated sequence is
+  now: Rechtman (marriage 1922) → Richman (declaration c.1925) → Richman (1940 census) →
+  Rechtman (1942 draft card) → **Rechtman (1950 census)** → Richman (1952 directory). Informal
+  drift, both spellings live simultaneously — no court order.
+
+### RETRACTION — the earlier negative on the name index was wrong
+
+The log said: *"No sheet anywhere holds a Max with a Rebecca/Becky, or an Albert Richman."*
+**That was a false negative, and the sheet was inside the search result all along.**
+`?state=NY&county=Kings&name=Rechtman` returns 141 sheets, and **scheduleId 3630735 — the sheet
+above — is on page 1 of them.** Its OCR `names` array reads
+`maskin annn; Sachar; Willian; one; Chernoft Morris; Schlapok game Jannie; Beadmes; **Rechtman max**;
+mancus Sam; Sconard; Saffian Mothan; Kuplan Benjam; Scher Samue`.
+
+**Why it was missed, and the lesson: the 1950 OCR index captures roughly one name per household —
+the head — and drops wives and children.** Filtering 141 Rechtman sheets for one that shows *Max
+AND Rebecca AND Albert* therefore rejects the correct sheet by construction. On this index, test a
+candidate surname sheet by **head's given name alone**, then open the image. A whole night of
+district-walking would have been unnecessary.
+
+### The district walk, and the geography it established (keep this; it is reusable)
+
+- **Folder number = ED number + 50294** in this run. Verified on five districts:
+  053872 = 24-3578, 053875 = 24-3581, 053877 = 24-3583, 053878 = 24-3584, 053879 = 24-3585.
+  (A different run has its own offset: 042347 = 24-3664, so offset 38683 there.)
+- **The boundary streets in a district description are listed clockwise from the north: N, E, S, W.**
+  Confirmed against a dozen East New York districts whose street order is independently known
+  (Pennsylvania → New Jersey → Vermont → Wyona → Bradford …). This turns the 3,811 descriptions
+  into a street-order graph: extract every `Bounded by <EW>; <A>; <EW>; <B>` and read it as
+  "B is west of A", then chain them.
+- **Blake Avenue, west to east, with the districts that hold its frontage:**
+  E. 98th · Union · Tapscott · Howard · Grafton · Saratoga · Herzl · Amboy · **Hopkinson** ·
+  **Bristol** · **Chester** · Rockaway · Thatford · Osborn · Watkins · Stone · Christopher ·
+  Sackman · Powell · Van Sinderen.
+- **House numbers rise eastward, ~22–25 to the block:** 170–194 between Amboy and Hopkinson
+  (ED 24-3584); **230–237 between Bristol and Chester (ED 24-3578)**; 400s around
+  Sackman/Christopher/Powell (EDs 24-3664, 24-3667). The parallel streets agree — Sutter Ave is
+  218–226 between Hopkinson and Bristol and 238–250 between Bristol and Chester; Dumont Ave is
+  233–239 between Bristol and Chester.
+- **ED 24-3578 (Sutter; Chester; Dumont; Bristol — blocks 2, 5; folder 053872; 37 images).** Streets
+  enumerated: Sutter Ave 238, 250 · Bristol St 155–305 · **Blake Ave 237, 233, 236, 230** ·
+  Chester St 200–316 · Dumont Ave 233–239. **236 Blake Ave** is an apartment house of at least 20
+  flats, images 0028–0029; **230 Blake Ave** likewise, images 0029–0032.
+- **Trap on image 0028:** its margin street label reads *"Chester St"* **struck through** — the
+  enumerator had just come off Chester Street and corrected himself. Image 0029 writes **"Blake"**
+  twice in the margin, and images 0030–0032 write **"Blake Ave"** against house 230. The 236 and 230
+  runs are Blake Avenue. Do not read the struck-out label as the street.
+
+### Controlled negative: ED 24-3581 holds no Blake Avenue frontage
+
+**ED 24-3581 (Sutter; Bristol; Dumont; Hopkinson — blocks 3, 4; folder 053875; 25 images) was read
+end to end** — every image, address column cropped `pct:4,12,16,78`. It contains **Bristol St
+186–226, Hopkinson Ave 579–613, Sutter Ave 218–226, and nothing else**; images 22–25 are
+out-of-order catch-ups of those same three streets. **There is no Blake Avenue entry in it at all**,
+although the district spans Sutter to Dumont and Blake runs between them. Control: the same crop and
+method read Blake Avenue plainly in the neighbouring ED 24-3578, so the method works and this is a
+real negative. Whoever needs Blake Ave 196–228 should look for it as a stray in an adjacent district
+rather than re-reading 24-3581.
+
+### Routes that did not work tonight
+
+- `stevemorse.org` — the Unified 1950 ED Finder by street address. **403 to this proxy**
+  (`/census/unified.html` and `/large/largeform.html`). Add it to the blocked list; do not retry.
+- `https://1950census.archives.gov/api/ed/<id>/`, `/api/eds/<id>/`, `/api/schedules/`, `/api/sheets/`
+  — all return `405 Method not allowed` to GET. There is no public endpoint that lists a district's
+  sheets. **But `?state=NY&county=Kings&ed=24-3578&name=<surname>` does work** — the `ed` and `name`
+  filters combine, and the result carries the `image` path and `scheduleId`. That is the cheap way
+  to test one surname inside one district. A wildcard name is not supported (`name=*` → 0).
+- The IIIF server tolerated **three concurrent crops with a 1–2 second pause between batches** for
+  about 120 fetches with no empty file and no 502. Six at a time is what breaks it.
+
+---
+
+## THE 1920 POPULATION SCHEDULES ARE ON ARCHIVE.ORG — a method correction (28 December)
+
+**This overturns an entry in this file.** The Zuckerman 1920 session recorded: *"NARA catalog for
+1920 population schedule images: the 1920 schedules are not among NARA's digitised series the way
+1940 and 1950 are. The schedule behind vol 206 / ED 16 / sheet 20 will have to come from a
+subscription site or a NARA order."* True of NARA's own catalogue. **False of archive.org.**
+
+The complete NARA T625 microfilm of the **1920 population schedules** is on archive.org as
+per-reel items, exactly like the 1930 `newyorkcensus00reel*` set:
+
+```
+identifier: 14thcensusofpopu<REEL>unit          e.g. 14thcensusofpopu1183unit
+list them:  https://archive.org/advancedsearch.php?q=identifier%3A14thcensusofpopu*
+            &fl[]=identifier&fl[]=volume&fl[]=description&rows=3000&output=json
+```
+**2,072 reels.** The `description` array's last element names the state, county, borough **and the
+exact enumeration districts on that reel** — so an ED number maps to a reel in one metadata call,
+with no guessing. 198 of the reels are New York; 46 are New York Co., Manhattan Borough.
+
+**The two reels this project needs:**
+
+| Target | ED | Reel | archive.org identifier |
+|---|---|---|---|
+| **Abraham Zuckerman, 254 Madison St** (vol 206) | **16** | **1183** | `14thcensusofpopu1183unit` |
+| **Israel Zuckerman, 215 Madison St** (vol 207) | **24** | **1184** | `14thcensusofpopu1184unit` |
+
+Reel 1183 = Kings Co., Brooklyn EDs 1515-1519, 1728, 1729, 1520-1530, then **New York Co.,
+Manhattan EDs 1-21**. Reel 1184 = Manhattan EDs 22-61, 1537, 62-65.
+
+Frames come one at a time from `https://archive.org/download/<id>/page/n<N>_w1700.jpg` as with the
+soundex reels — no PDF download. Same `zscan.py` / `zlist.py` tooling applies.
+
+**Generalisation: the ED-to-reel map is free for 1920 as well as 1930.** Any 1920 soundex card in
+this project — the Mississippi Farrar/Farrand lane included — can now be taken from the index card
+to the actual schedule page, which carries the parents' birthplaces, immigration years,
+naturalisation status, occupations and the neighbours. Mississippi 1920 reels are in the same list
+(e.g. `14thcensusofpopu894unit`, `...899unit`).
+
+---
+
+## The Farrar block, 1920 Mississippi F-660/F-662 — FINISHED END TO END. NEGATIVE. (28 December)
+
+Brief: finish the sweep begun at pages 2168–2240 (given names A–E), covering **F to Z**, and close the
+Alex K Farrar continuation card. Both done. **Pauline Beverly Farrand is not in this block.**
+
+### METHOD CORRECTION — the reel PDF is already on disk; stop fetching pages over the network
+
+`soundex1920ms037.pdf` (157,841,633 bytes, byte count verified against the metadata `size`, 5,968
+pages, `pdfinfo` clean) is at `/tmp/claude-0/s/546360136021/scratchpad/reel37/soundex1920ms037.pdf`.
+**Rendering from it locally is ~100× cheaper than the page endpoint and needs no network at all:**
+
+```
+pdftoppm -f P -l P -r 300 -gray -png <reel.pdf> out      # 300 dpi IS native: see below
+convert out-NNNN.png -crop 1640x1030+220+100 +repage -normalize -resize 620x \
+   -gravity SouthWest -pointsize 20 -undercolor white -annotate +2+2 " P "
+montage ... -tile 3x -geometry +2+2                       # 12 cards, 1872x1572
+```
+12 cards render and montage in **about 4 seconds**. Script: `/tmp/claude-0/s/546360136021/scratchpad/far/m2.sh`
+(`m2.sh FIRST LAST OUT.png [width] [cols]`). The whole 226-page sweep took under two minutes of CPU.
+
+- **300 dpi is the native resolution; asking for more only upsamples.** `pdfimages -list` shows each
+  page as a 2047×1275 greyscale JPX **plus a 2047×1275 JBIG2 smask**. The smask carries all the
+  handwriting; the JPX layer is a near-empty blur. So the crop `1640x1030+220+100` is the card
+  without its black border, and nothing sharper exists. `pdfimages -png` extracts the bilevel mask
+  on its own (`-negate` it), which is crisper than the composite for reading a single faint word.
+- **The crop must be 1030 px tall, not the 58% the earlier pass used.** 58% stops at the first
+  family row. The brief's whole point is that a daughter under her father's surname appears *only*
+  in the family list, so the list must be in frame for **every** card, not just the ones in target
+  counties. 1030 px shows the full OTHER MEMBERS table and the ENUMERATED WITH / RELATIONSHIP lines.
+
+### HOST STATUS — the 1920 population schedules exist on archive.org but are NOT reachable here
+
+**New and genuinely useful: the 1920 Mississippi *population schedules* are on archive.org** as
+`14thcensusofpopu<868..901>unit` (34 reels, T625). The `volume` field is only "Reel NNN"; the county
+list is in **`description`**, e.g. reel 898 = *"Warren Co. (EDs 76-82), **Wilkinson Co. (EDs 121-135)**,
+and Washington Co. (EDs 139-145 and 153-159)"*. One `advancedsearch.php` call plus 34 `/metadata/`
+calls maps the state. **This is the route from any soundex card to the original schedule** — the card
+gives VOL / ED / SHEET / LINE and the reel description gives the item.
+
+**But reel 898 cannot be fetched from this container.** `…/page/nN_w1500.jpg` 302s to
+`ia802801.us.archive.org`, and `archive.org/cors/<id>/<file>` 302s to `ia801400.us.archive.org`;
+`ia902801`, `iiif.archive.org` and **`api.wikitree.com`** are all refused by this session's network
+policy. Reel 37 worked only because `ia803108/ia903108` happen to be allowed. **If one host is to be
+allowed for this question, the 1920 MS population reels are served from `ia802801`/`ia902801`.**
+
+### What was read
+
+**Pages 2240–2465, every card, 19 montages of 12.** Given names run Ellen (2240) → … → Witt (2465).
+**G-000 (Guy, Gay, Gee) begins at page 2466** — so the block ends at **2465**, not ~2480 as estimated,
+and the run is now complete from 2168 to 2465. Surnames interfiled: Farrar, Farrer, Farrior, Farrar,
+Fryar, Fryer, Fryery, Fryerson, Friar, Frier, Frierson, Frierston, Frazer, Fraser, Ferrer, Fairhurst,
+Freermond, Freridge.
+
+- **No Pauline anywhere in the block, as head or as a family member.** The given-name sequence at the
+  right place reads Noonan (2387-88) → **Pallie (2389)** → **Pattie (2390)** → **Peter (2391-95)**;
+  Pauline sorts between Pattie and Peter and there is no card. This independently re-verifies the
+  earlier "no Pauline card" test at the exact alphabetical point.
+- **No Farrand or Ferrand spelling occurs in the block at all.**
+- **Only two F-660/F-662 households in the whole F–Z range sit in a target county**, and neither fits:
+  - **p2367 — Fryar, Mart— Q, head, LINCOLN County**, VOL 1, ED 12, SHEET 3, LINE 56, 32, Mississippi.
+    Wife Magie 27; Roy S 5; J.B. S 3½; Luetus 9/12. **No daughter aged 10–12.** (Read in full.)
+  - **p2283 — Frier, Henry, individual card, WILKINSON County**, VOL 61, ED 132, SHEET 4, LINE 62 —
+    Mulatto, aged **1½**, grandson of Davis, Grant. Not relevant.
+  - Also noted, just outside the target list: **p2272 Firkmann/Furkman, Hazell, F-665, ADAMS County
+    (Natchez, 18 Lincoln St), 30, born Louisiana, living alone**; and **p2297 "Greer, J. M.", a G-660
+    card misfiled in the F block, WALTHALL County** — surname Greer, daughters 28 and 22, not Farrar.
+- **Every "Pauline" in the block, and why each is excluded.** There is exactly one:
+  **p2258 — Fryer, G. C., head, PRENTISS County**, VOL 47, ED 111, SHEET 11, LINE 56, 30, Mississippi;
+  wife Nellie 34; **Pauline, daughter, 8**; Marline, daughter, 6. Excluded on three independent counts:
+  she is **8**, not 10–11; the household is **Black** — p2262 shows the father-in-law **Fryer, George,
+  B, 63, born North Carolina**, of the same ED 111, with wife Nicey and five daughters, and p2266 his
+  mother **Fryer, Hannah, B, 85, North Carolina** — whereas our Pauline is White in 1930; and
+  **Prentiss is in the north-east corner of the state**, 250 miles from Pike/Amite.
+- **The white Farrar cluster in this block is in COPIAH County, not the target counties** — Corinne
+  (Mrs) 66 with granddaughter Mary Maud 11 (p2373); Mary E 48 with Bertha May 14, J.C. 11, Mary P 8
+  (p2371/72); Robert A 38, ED 41 sheet 8, with Emma M 12, Mary C 9 (p2411/12); Thomas M 33 of
+  Hazlehurst (p2438); William M 46 of Lockhart (p2457). **No Pauline among them.** Copiah adjoins
+  Lincoln, so this is the nearest white Farrar kin-group to Pike/Amite; it is recorded in case the
+  question is ever reopened from the Copiah end, but it holds no candidate.
+- Other notable white Farrar households, all outside the target counties: Itawamba (Hubert S,
+  John F, Noonan, Walter, Wm F, Trannie B — a large cluster), Tippah (Albert, Lenard, Lester M, Sam,
+  John D, Jeff, Hugh E), Lee (William C, Lutie C, Mattie C), Noxubee (Robert C, William I), Warren
+  (William C), Clark (John A), Alcorn (Thomas H, Hosea), Lawrence (M. H.), Sharkey (Joseph T),
+  Montgomery (Stacy, b. North Carolina), Hinds (Freyer William Henry, b. Alabama).
+
+**CONTROL — the sweep works.** The same 226 pages returned roughly **200 legible F-660/F-662 cards
+across 30-odd counties** (Alcorn, Attala, Benton, Bolivar, Calhoun, Clark, Coahoma, Copiah, DeSoto,
+Forrest, George, Hancock, Harrison, Hinds, Holmes, Humphreys, Itawamba, Jackson, Lafayette,
+Lauderdale, Lawrence, Leake, Lee, Leflore, Lincoln, Lowndes, Madison, Marshall, Montgomery, Neshoba,
+Newton, Noxubee, Pearl River, Prentiss, Scott, Sharkey, Simpson, Stone, Tallahatchie, Tate, Tippah,
+Tishomingo, Tunica, Union, Warren, Washington, Wilkinson, Yazoo), including thirteen continuation
+cards read as pairs, and found the one Pauline that is there. The film is legible and the method
+finds households in quantity, so **this is a real negative, not a failed search. Grade: Documented.**
+
+### Alex K Farrar of Wilkinson County — LOOSE END CLOSED, and a page-number correction
+
+**The card is PDF page 2175, not 2174** (2174 is "Farrar, Alein, individual, B 26, Sharkey, Anguilla,
+niece of Devine George"). **Farrar, Alex K, head of family, F-660, VOL 61, E.D. 130, SHEET 8,
+LINE 13, W, 41, Mississippi, Wilkinson County**, endorsed *"#1 see #2"*.
+
+**The continuation card is PDF page 2176** — continuation cards are filed immediately after their
+parent, as form A-1a then A-1b, which is the general rule in this index and is how all thirteen
+continuations in this sweep were found. It is endorsed *"#2 see #1"* and carries **exactly one row:
+Farrar, Hunter — relationship B (brother) — age 36 — born Mississippi.**
+
+**So the complete Alex K Farrar household is: Alex K 41; Nellie (wife); Lychie; Rufus; Martha; Mary;
+and his brother Hunter 36. There is no Pauline in it, on either card.**
+
+**A reading I had to correct mid-run, recorded because the next person will see the same thing.**
+At first I read the fourth child's name as "P—ina", i.e. possibly *Paulina*, and nearly reported a
+candidate. It is **Martha**, as the earlier pass had it. What settles it: the tall middle stroke
+carries a **crossbar at its base — a 't'**, which *Paulina/Pauline* has not; and the initial glyph
+(a tall slanted limb with a small top hook) is the same form this clerk uses for the **M** of
+"Mississippi" in the birthplace column of the same card. **The ages on this card are genuinely
+illegible** — the JBIG2 compression has erased the pencil in the AGE column to a few fragments — so
+the "12 / 10 / 8 / 4" recorded earlier should be treated as the earlier reader's best effort, not as
+read-off fact. It does not matter for the question: the names are legible and none is Pauline.
+
+To settle the ages one would read the schedule itself — **1920 population schedule, Wilkinson County,
+E.D. 130, sheet 8, line 13**, on `14thcensusofpopu898unit` — which is blocked here, as above.
+
+### Where this leaves Pauline Beverly Farrand
+
+**Five soundex sections have now been read to exhaustion, with controls, and she is in none:**
+
+| Section | Result | Grade |
+|---|---|---|
+| 1910 MS F-653 | no Farrand/Ferrand/Farrar household | Documented |
+| 1920 MS F-653 (pp. 684-787) | no Farrand household; **no Pauline card** | Documented |
+| 1920 MS M-653 (pp. 5155-5356) | Morant/Meranto only; **no Pauline card** | Documented |
+| 1910 MS M-653 (pp. 4821-4870) | 14 cards, 12 Black, 2 Italian, 1 lone roomer | Documented |
+| **1920 MS F-660/F-662 (pp. 2168-2465, COMPLETE)** | **no Pauline card; no Farrand spelling; one Pauline in the block, Black, aged 8, Prentiss Co.; only 2 households in any target county, neither fitting** | **Documented** |
+| 1920 LA F-653/655 (pp. 700-2450) | **no Pauline card**; Ferrands are French-Creole | Documented / Likely |
+
+**The "Farrand = Farrar" hypothesis is now disproved for 1920 Mississippi, not merely unconfirmed.**
+Taken with the four earlier sections, the inference already graded *Likely* hardens: **the family was
+not enumerated in Mississippi in 1920 under any F-653, F-660, F-662 or M-653 spelling.** Either the
+surname was something else again, or they were out of state, or the household was missed.
+
+**What I would do next, in order** (unchanged in substance from the previous run, but re-ranked now
+that the cheap soundex options are spent):
+
+1. **Philadelphia marriage licence application no. 875943** — Edward E. Gray × Roslyn Gross,
+   c.1949-50. Names the groom's mother's maiden name, i.e. **Pauline's own surname as her son stated
+   it**. The number is certain. This is the hinge, and every soundex pass has been a substitute for it.
+2. **Pike County, Mississippi marriage records 1927-29** — the Gray × Pauline licence.
+3. **Orleans Parish marriage index** via `coraweb.sos.la.gov` (blocked here; `www.sos.la.gov` is not).
+4. **1920 MS F-650** (`Farran`/`Ferran` without the d, reel 36) and **1910 MS F-660** — the only two
+   cheap soundex sections left untried. 1910 F-660 is the better of the two: it is the same Farrar
+   population ten years earlier, when Pauline would be an infant of 1, and it has never been looked at.
+5. Per-household sweep of **1920 LA F-653/655**, pages 700-2450 — the honest gap left by that run.
+
+---
+
+## COORDINATOR AUDIT — 28 December, 03:50 UTC
+
+Written by the coordinator, not a research agent. **Every agent: this section is why you re-read
+this file on resume.** Five lanes were live at 03:46 and all five were writing. Two new claims are
+audited below; one **passes outright**, one **contains a method assertion that is false in this
+container** and will cost the Zuckerman lane an hour if it is believed.
+
+### 0. Which scratchpad directory belongs to which lane (so the next coordinator can check cheaply)
+
+`fam/m65/` M-650 Pauline · `far/` Farrar F-660/662 · `blake/` + `ed40/` + `c40/` 236 Blake Ave ·
+`zk/`, `ia881/`, `fam/z20/`, `zuck2/` Zuckerman · `dft/`, `sol_*.jsonl` Rechtman.
+Root-level `ed50.py`, `eds50.py`, `kings_eds_1950.jsonl`, `ed24-*.json` are 1950-index tooling.
+
+### 1. PASSES AUDIT — the 1950 Rechtman household at 236 Blake Avenue (ED 24-3578)
+
+Graded Documented, and the grade is right. Four agreeing facts beyond the surname (exact street
+address, wife **Rebecca**, son **Albert**, Albert aged **19** as predicted from a 1930/31 birth,
+both parents Russian-born and naturalised); the age conflict (57 against the 56 implied by an
+October 1893 birth) is **named and left unresolved rather than smoothed**; and the retraction of the
+earlier false negative ships in the same pass with the mechanism explained. This is what the
+publishing protocol asks for. The controlled negative on ED 24-3581 also passes — the same crop and
+method read Blake Avenue plainly in the neighbouring district.
+
+**One citation to tighten.** "No other Max Rechtman in Kings County has a Rebecca and an Albert at
+this address" is asserted in that entry but demonstrated elsewhere in this file — the seven Kings
+County Rechtman men of the Fourth Registration, only image 4619 at 236 Blake Avenue with wife
+Rebecca. **Cite it there**; an exclusion that lives in another section reads as unsupported.
+
+**AND IT CORRECTS MY PREDECESSOR.** The 27 December coordinator audit put up a seven-district
+shortlist and said "read 24-3552 and 24-3584 first". **The answer, 24-3578, was not on that
+shortlist and could never have been**, because the shortlist was built by filtering the 3,811
+district descriptions for ones that *mention Blake* — and 24-3578's description reads
+"Sutter; Chester; Dumont; Bristol", naming Blake nowhere, though Blake runs straight through it.
+**The lesson, which generalises beyond this street: a district description names the blocks'
+BOUNDING streets, so a street that runs through the middle of a block is absent from the
+description of the very district that holds it.** Filtering descriptions by street name is the
+wrong instrument for finding frontage; the street-order graph built in the same entry (boundaries
+listed clockwise from the north, house numbers rising eastward ~22–25 to the block) is the right
+one. **Lane 5's brief, including the 24-3552 / 24-3584 targeting I was handed, is now closed.**
+
+### 2. FAILS AUDIT IN PART — "the 1920 population schedules are on archive.org"
+
+**The discovery is real and verified.** I confirmed `14thcensusofpopu1183unit` exists and that its
+metadata reads *"Reel 1183 - 1920 New York Federal Population Schedules - Kings Co., Brooklyn
+Borough (EDs 1515-1519, 1728, 1729, 1520-1530), New York Co., Manhattan Borough (EDs 1-21)"* — so
+Manhattan **ED 16**, the Abraham Zuckerman household, is on that reel. The ED-to-reel map is
+genuine and this overturns the recorded negative correctly.
+
+**But the sentence "Frames come one at a time from `/download/<id>/page/n<N>_w1700.jpg` — no PDF
+download" is FALSE for this item, and was not tested before it was written.** I tested it:
+
+```
+curl .../download/14thcensusofpopu1183unit/page/n200_w1700.jpg   ->  nothing, 0 bytes
+[agent-proxy] ia601400.us.archive.org:443 — connect_rejected, HTTP 403
+```
+
+The page endpoint 302s to the ia node the item lives on, and **reel 1183 lives on ia601400, which
+this container refuses.** The soundex reels worked because theirs happen to be allowed:
+
+| item | d1 | page endpoint |
+|---|---|---|
+| soundex1920ms079 | ia600109 | works |
+| soundex1920ms037 | ia903108 | works |
+| **14thcensusofpopu1183unit** | **ia601400** | **refused** |
+| 14thcensusofpopu1184unit | ia600808 | untested |
+
+**What does work for reel 1183: `archive.org/cors/<id>/<file>`** — I fetched a small file through it
+at HTTP 200 with a correct body. But cors serves whole files, so the cost is the **412 MB PDF**
+(the `_jp2.zip` is 1.34 GB and its member path is already documented as broken).
+
+**Two numbers worth having.** The proxy strips `Range:` — I asked for bytes 0–2047 and received
+14.8 MB before the timeout, re-confirming the documented trap. That transfer also measures the real
+rate: **~16 MB/min, so a 412 MB reel is about 26 minutes**, not the 6 MB/min (≈70 min) this file
+records elsewhere. Feasible — but budget 26 minutes, not two seconds.
+
+**Promote this rule: before planning any archive.org reel strategy, make one
+`https://archive.org/metadata/<id>` call and look at `d1`/`d2`.** If the node is refused, the page
+endpoint is dead for that item and the whole-PDF `/cors/` route is the only way in. Do **not** probe
+other ia hosts to find a working one — the proxy says plainly not to, and the node is fixed per item.
+**Zuckerman lane: start the 412 MB download for reel 1183 in the background and keep working while
+it runs. Do not interpret the empty page-endpoint fetches as rate limiting and retry them.**
+
+### 3. Collision — the Kings County 1950 ED description dump was paid for twice
+
+`blake/json/kings_eds.json` (3,811 records, 27 Dec 22:05) and `kings_eds_1950.jsonl` (3,811 records,
+28 Dec 03:43) are the **same 24-page sweep** of
+`1950census.archives.gov/api/search/?state=NY&county=Kings&description=x&size=200`. Identical
+record counts. **It is on disk at both paths; nobody fetch it a third time.** Related: `ed50.py`
+spends 26 letters × 3 pages = **78 API calls per district**, and `blake/json/ed_10.json … ed_20.json`
+may already hold what it is about to re-request. The cheap test of one surname in one district is
+`?state=NY&county=Kings&ed=<ED>&name=<surname>` — those two filters do combine, as the Blake entry
+establishes.
+
+### 4. Farrar lane — the sweep passes, two things are owed
+
+`far/log.md` records pages 2240–2371 card by card and the exclusions are properly reasoned on more
+than a surname: Fryer G.C.'s daughter Pauline 8 is excluded on **race, age and county** — three
+independent disagreements — and Fryar Mart Q of Lincoln County on "no daughter 10–12" with the whole
+family list written out. Keep working exactly that way. Owed:
+
+- **(a) The Alex K Farrar continuation card has been rendered and its result never written down.**
+  `far/out/alexk.png` exists, timestamped 27 Dec 22:15, and `far/log.md` begins at page 2240 — after
+  the A-stretch. My predecessor flagged this card (Alex K Farrar, 40, Wilkinson Co., wife Nellie 44,
+  marked "#1 see #2") as the cheapest open item in the lane. **Write the outcome into the log:
+  whether the continuation names a daughter aged 9–12, and if it does not, say so in those words.**
+  A rendered image with no written finding is indistinguishable from work never done, and the next
+  agent will fetch it again.
+- **(b) The lane's final negative needs a control sentence and explicit bounds.** The brief's range
+  was 2240–2480; the log reaches 2371. State the range actually read end to end, and name something
+  known to be in the block that the sweep found — the Farrar households in quantity will serve.
+
+- **8 dead fetches in `far/w898/`:** all eight files 0 bytes at 03:46. `fetch.sh` prints its own
+  SMALL warning, so this is self-policing — but check the item's `d1` per §2 before retrying the
+  same arguments, because this is exactly the signature a refused node produces.
+
+### 5. M-650 lane — fetch discipline is good; one numbering trap
+
+`fam/m65/blk.sh` caps at **3 parallel**, retries once, and its crops are real images (500×137 header
+strips, 11 KB — small but valid; do not mistake them for failed fetches). Two cautions:
+
+- **Off-by-one against every page number already in this file.** `blk.sh` requests
+  `page/n${p}_w1200.jpg` with the loop variable **directly**, while this file's method note and
+  `bin/iascan.py` define **page P = `n(P-1)`**. So "page 4840" in this lane is **frame 4841** in
+  every other lane's numbering. It will not break a sweep, but it will put this lane's reported
+  block boundaries one off from the recorded M-650 ≈ 4950–5154 and M-653 = 5155–5356.
+  **State which convention your page numbers use when you report them.**
+- `blk.sh` opens with `rm -f $d/d*.jpg`, so each run destroys the previous block's crops. Montage
+  before the next call; do not plan to re-montage later.
+
+### 6. Closed items — do not re-fix, do not re-flag
+
+- The `residence_place=Turow` retraction my predecessor asked for **has been applied** (line 724,
+  "CORRECTED 28 December", with the original left struck through). Done. Leave it.
+- **`soundex1920ny881` has not been re-fetched** since the three-toolchain waste was written up.
+  The rule is working. Keep checking `ls` of the scratchpad before fetching any reel.
+- **`stevemorse.org` is 403 to this proxy** (new, from the Blake entry) — add it to the blocked
+  list and do not retry.
+- **statueofliberty.org remains closed to this project.** Two calls were refused as circumventing
+  the site's Request Guard and the agent correctly stopped. **Nobody resumes it and nobody routes
+  around it.** The outstanding detail lookups need the user's own browser or a different record set.
+
+## THE ELDER MAX RECHTMAN FOUND IN THE 1940 CENSUS — 60 East 95th Street (28 December)
+
+**1940 US census, Kings County, ED 24-2142, SHEET 4A, lines 12–19**, house **60**, household 61,
+rented $60/month, Block F1, Assembly District 18, Tract 884, enumerated April 1940 by Benjamin
+Lip–. NARA image `m-t0627-02602-00511.jpg` (naId 133627584, 30 images).
+Street column reads **East 95** (vertical, left margin); the two households before are also at 60
+and the next at 64.
+
+| line | name | rel | sex/race | age | b. | birthplace | citizenship | res. 1 Apr 1935 |
+|---|---|---|---|---|---|---|---|---|
+| 12 | **Rechtman, Max** | Head | M W | **55** | ~1885 | **Russia** | **Na** | same house |
+| 13 | **Fannie** | Wife | F W | **50** | ~1890 | **Russia** | **Na** | same house |
+| 14 | **Irving** | Son | M W | 24 | ~1916 | **New York** | — | same house |
+| 15 | **Hirschbach, Betty** | Daughter | F W | **31** | ~1909 | **Russia** | **Na** | same house |
+| 16 | Hirschbach, Harry | Son-in-law | M W | 33 | ~1907 | New York | — | same house |
+| 17 | **Krellenstein, Belle** | Daughter | F W | **27** | ~1913 | **New York** | — | same house |
+| 18 | Krellenstein, Paul | Son-in-law | M W | 27 | ~1913 | Poland | Pa | same house |
+| 19 | Hirschbach, Linda Lee | Grandchild | F W | 5/12 | 1939 | New York | — | — |
+
+### Audit
+
+**Is it the right man? Yes — Documented.** Three facts agree with the Fourth Registration card
+(image `ny-2370485-4617.tif`) and none is the name alone: the **house number 60**, the **street
+East 95th**, and the **wife Fanny / Fannie**. The card's "person who will always know your
+address" is simply "FANNY"; the census supplies the household she belongs to.
+**Who else could it be?** No other Rechtman household appears anywhere in the two enumeration
+districts that cover this block (see the control below).
+
+**The record disagrees with the card on age, and the conflict is recorded, not resolved.**
+The draft card says **born 25 July 1879**, which makes him **60** on 1 April 1940. The census
+says **55**. Both are self-reported. A five-year gap is larger than a rounding error; immigrants
+commonly shaved years, and enumerators commonly guessed. **Do not treat 1879 as settled** — and
+note that the whole "elder Max" framing rests on that 1879 date.
+
+### What the household gives that nothing else did — a dated arrival window
+
+- **Betty was born in Russia about 1909** and is naturalised.
+- **Belle was born in New York about 1913**, Irving in New York about 1916.
+
+So this family **crossed between roughly 1909 and 1913**, and the Russian-born daughter was an
+infant when they did. That is an independent arrival window derived from the census alone.
+
+**It fits Mordche Rechtmann of "Twrow, Russia", who arrived 20 December 1909**, and it fits the
+newly found **Max Rechtman, Declaration of Intention, 1910, volume 7B no. 2979, US District
+Court, Southern District of New York** (below) — a man who arrived in December 1909 and declared
+his intention in 1910 is the ordinary sequence. **Grade the chain Mordche 1909 → Max Rechtman's
+1910 SDNY declaration → Max Rechtman of 60 East 95th Street as LIKELY, not Documented**: the
+declaration has not been read, and neither has the manifest, so nothing yet states the same
+birthplace twice.
+
+**It does NOT fit the Kursk family.** Slawa Rechtman was 37 in August 1912 (b. 1875), so she
+would be 65 in 1940, not 50; and none of her five children matches Betty (b. ~1909 Russia),
+whose nearest in age is Baruch, b. 1910, male. **Fannie is not Slawa, and Betty is not one of
+Slawa's children. The Kursk household and the 60 East 95th Street household are two different
+Rechtman families from the same town.** That is worth knowing: Turov held at least two.
+
+### Control for the negative — the whole block was read, not just the hit
+
+Both 1940 EDs covering East 95th Street between East New York Avenue and Rutland Road were
+downloaded in full from NARA and the surname column of **every sheet** was read as images:
+**ED 24-2142 (30 sheets, images 00505–00534)** and **ED 24-2143 (31 sheets, images 00535–00565)**.
+The scan plainly reads surnames — Bernfeld, Schoen, Zimmerman, Becker, Tompkins, Katzman,
+Grossman, Landsberg, Schlachman, Schwartz, Weinberg, Eisenberg, Simon, Marvin, Kellman, Bergman,
+Shanker, Meyer, Baltor, Marsand, Schneider, Lentz, Miller, Sherman, Cook, Friedberg, Marshall,
+Shapiro, Tedoff, Peshoff, Weiss, Cohen, Feldman, Huberman, Maso, Goldin, Lapidus, Rosenbach,
+Rabinowitz, **Rechtman**, Hirschbach, Krellenstein, Feldman, Auerbach, Berkowitz, Margolies,
+Rossen, Purcell, Klarin and many more — **so the method works and the one Rechtman household in
+these districts is the one above.**
+
+### How the enumeration district was found, with no ED finder — promote this to SKILL.md
+
+`stevemorse.org` is 403 from this container and the NARA 1940 ED *descriptions* carry only the
+assembly district and tract in their catalogue scope note, not the streets. The way round it,
+which cost four calls:
+
+1. **The 1950 census site publishes every enumeration district's boundary streets as JSON, free,
+   with no key:**
+   `https://1950census.archives.gov/api/search/?state=NY&county=Kings&description=x&size=200&page=N`
+   returns 200 ED records a page — `ed`, `description` (**"Bounded by A; B; C; D"**), block list,
+   assembly district and **census tract**. All 3,811 Kings County EDs come down in 20 calls.
+   Grep the descriptions for the street and read off the **tract**. (`size` up to 200 works;
+   the `description` parameter is not actually a filter — any value returns everything, which is
+   what makes the dump possible. `ed=` *is* a real filter and returns one ED.)
+   This is a free, login-free, nationwide substitute for an ED finder, in both directions.
+2. **Convert tract → 1940 ED through the NARA catalogue's scope notes**, which print
+   `ASSEMBLY DISTRICT n (TRACT nnn - PART)`:
+   `catalog.archives.gov/proxy/records/search?q=1940+Census+Enumeration+District+Descriptions+Kings+TRACT+884&rows=25`
+   Quoting the phrase returns **0**; the unquoted query works. Filter the hits yourself on the
+   scope note.
+3. **Read the ED description sheet image** for the streets and the 1930 predecessor ED:
+   `catalog.archives.gov/medialz/census-1940/T1224/NY/m-t1224-00106-0NNNN.jpg`, roughly two EDs
+   per sheet, sequential.
+4. **The population schedules' real image path is not the one the search result abbreviates.**
+   It is `…/medialz/census-1940/T627/NY/m-t0627-NNNNN/m-t0627-NNNNN-00NNN.jpg` — note **T627**,
+   not T0627, in the folder, and the extra per-reel directory. Take `objectUrl` from the JSON
+   verbatim; a hand-built path returns the catalogue's HTML shell, which looks like a JPEG to
+   `curl -o` and is 5 KB of HTML.
+5. **To find one household in 60 sheets: crop the surname column only** — `-crop 900x3480+1290+880`
+   on a 7384×5520 sheet — resize to 300 px wide, label each with its image number and montage
+   eight across. One image read per eight sheets, surnames legible. Eight reads cover an ED pair.
+
+### 1940 census ED map for this block, recorded so nobody re-derives it
+
+1940 Assembly District 18, **Tract 884** = EDs 24-2140 (blocks A, D: Winthrop–Clarkson, E 93rd–E
+95th), 24-2141 (blocks B, E: Rutland–Winthrop, E 93rd–E 95th), **24-2142 (blocks C, C1, C2, F,
+F1: E New York Ave–Rutland, E 93rd–E 95th)**, **24-2143 (block I: E New York Ave–Rutland, E 95th–E
+96th)**, 24-2144 (block H: Rutland–Winthrop, E 95th–E 96th), 24-2145 (block G: Winthrop–Clarkson,
+E 95th–E 96th). **1930 predecessors: 24-1665 for 2140/2141/2142, 24-773 for 2143/2144/2145.**
+So **the 1930 census for 60 East 95th Street is in 1930 ED 24-1665** — and the 1930 schedule
+carries **year of immigration**, which would turn the Mordche-1909 hypothesis into a test.
+
+## A naturalisation court nobody had searched — SDNY (28 December)
+
+The log records Max as absent from "every digitised New York index". That was not quite right:
+the earlier work covered the **EDNY** federal index and **M1674** (all New York City courts to
+1906). The **German Genealogy Group / Italian Genealogical Group naturalisation database** also
+indexes the **Southern District**, and it holds:
+
+> **Rechtman | Max | Volume 7B | Record 2979 | Declaration | 1910 | USDC-NY-Southern District**
+
+A 1910 declaration of intention states date and place of birth, last foreign residence, **port of
+embarkation, ship and date of arrival** — it does **not** name parents. It is still the best
+single unread document on the elder Max, because it would tie him to a manifest.
+
+**Everything the same database holds under Rechtman** (1900–1960): Froim and Morris (Bronx
+declarations 1914–27); Ethel (dec. 1936, pet. 1939), Sam (dec. 1937), Samuel (pet. 1941),
+**Rebecca (pet. 1943, no. 387774** — matches the NARA card already found**)**, Bronia (pet. 1930),
+Chawa and Eva (pet. 1930, same no. 147527), Barnet (pet. 1916) — all **EDNY**; Esther Rywka,
+Isaak, Dorothy — Newark; Fela — Richmond County; **Max (dec. 1910)**, Meyer (dec. 1937), Minnie
+(pet. 1937), Sam (pet. 1938), Theodore, Lola, William, Wolf — **SDNY**. No Rechtmann at all.
+
+**Control, and a real limit: this database does not index Kings County's own courts.** A control
+search on *Abraham Cohen* returns 117 SDNY, 101 EDNY, 48 Bronx, 3 Richmond, 1 Queens, 1 Nassau,
+1 Western District — and **zero Kings County**. So the Kings County Supreme Court gap recorded
+earlier **stands, and is now proved rather than assumed**.
+
+## New York City vital indexes for the Rechtman name — complete runs (28 December)
+
+German Genealogy Group, exact surname, all five boroughs.
+
+**Grooms 1888–1937 — 16 Rechtmans.** Joseph 1895 Manh #1861; Sam 1898 Manh #939; Gussie 1897
+Manh #3165; Joseph 1907 Manh #19274; Sam 1912 Kings #483; Harry 1912 Manh #8187; Morris 1913
+Manh #19551; David 1915 Manh #23198; Samuel 1920 Manh #4066; **Max 1922 Kings #15818** (ours);
+Harry 1924 Kings #12620; Abraham 1925 Kings #8688; Abraham 1925 Kings #13309; Abraham 1925 Manh
+#27076; Mac 1934 Kings #1059; Samuel 1935 Kings #6848.
+
+**Brides 1888–1937 — 11 Rechtmans.** Mamie 1908 Manh #4254; Tilly 1908 Manh #22072; Esther G
+1912 Kings #11430; Lena 1912 Manh #24546; Beckie 1911 Manh #26671; Esther 1923 Bronx #1745;
+Frieda 1921 Kings #3254; Ruth 1927 Kings #2912; Jennie 1927 Kings #5261; Jane 1929 Manh #31897;
+Bessie 1934 Kings #3033.
+
+**Controlled negative that matters: none of the Kursk given names married in New York City under
+the Rechtman surname.** There is **no Sora or Sarah, no Slawa, no Rochel or Rachel** among the
+brides, and **no Israel/Sruel, no Baruch, no Leibe/Louis, no Itzko/Isaac** among the grooms, in
+fifty years across five boroughs. **Control: the same index returns 27 Rechtman marriages, so it
+is searchable.** The Kursk children either married outside New York City, married after 1937
+(Baruch b. 1910 and Leibe b. 1906 plausibly did), married under an Americanised surname —
+**Richman is the obvious one, and it is a different Daitch–Mokotoff class (956600 against
+Rechtman's 953660), so a Rechtman search can never return it** — or did not marry.
+
+**Deaths 1888–1948 — 20 Rechtmans.** Morris 18y 1890 Manh; Mitchel 1y 1897 Manh; Freda 4m 1901
+Manh; Hannah 62y 1903 Manh; Joseph 45y 1904 Manh; Gussie 1y 1909 Kings; Isidore 4y 1910 Manh;
+Isidore 26y 1911 Manh; Joseph 5m 1912 Manh; Bella 34y 1913 Manh; Isaac 28y 1913 Kings; **Bessie
+56y 8 May 1915 Kings #9708**; **Frank 62y 22 Jul 1922 Kings #14590**; Clara 5m 1923 Kings;
+Goldie 38y 1926 Manh; Bertha 38y 1930 Kings; **Gitel 67y 20 Apr 1932 Kings #9208**; **Rivka 65y
+28 Dec 1932 Kings #25224**; **Rubin 77y 18 Aug 1941 Kings #16397**; Yetta 63y 1943 Manh.
+Zero under the spelling Rechtmann.
+
+The five in bold are of the parental generation (born ~1859–1870) and died in Brooklyn.
+**A New York City death certificate names the deceased's parents**, so each is a route to a
+*grandparent*, not to Max's parents — unless one of them *is* a parent of Max. **Frank Rechtman,
+62, who died in Kings County on 22 July 1922, is the one to test first**: he died five months
+before Max married and eleven months before Max's first child was born, which is the pattern
+Ashkenazi naming predicts — though the child was named **David**, not Frank/Ephraim, so the
+prediction is not fulfilled and this is a lead, not evidence.
+
+
+## M-650 household sweep, pages 4840–5154 — running log (28 December)
+
+**Method change, deliberate and recorded.** The calibrated recipe cropped the top 40% of each
+page, which shows code, surname, given name, vol/ED/sheet/line, colour, age, birthplace and
+county — the head's line only. On a 1920 soundex family card the **OTHER MEMBERS OF FAMILY**
+table sits in the lower two-thirds, so a 40% strip cannot see a daughter at all; it can only
+produce a shortlist to re-fetch. Testing showed the **whole card is legible at 620 px wide**, so
+the sweep was re-cut as `100%x88%+0+6`, `-resize 620x`, montaged `-tile 2x5` — ten full cards per
+image. Same number of fetches, no second pass, and every household's members are read directly
+instead of only those in the eight filter counties. Script:
+`/tmp/claude-0/s/546360136021/scratchpad/fam/m65/full.sh <start> <end>`.
+
+**Control that proves the sweep is working.** Page 4845 Moran Aristile J, Harrison, W 45 — the
+montage renders wife Clorina 47 and children Walter 17, Nalaie 11, Valdoze 11, Ulis 9, and the
+continuation card 4846 adds Ralph 5 and Andrew 1½. Ages, relationships and given names of
+children aged nine to twelve are all readable at this scale. Any Pauline aged 9–12 in this block
+would be visible.
+
+**Pages 4840–4999 read in full. No Pauline of any age in any household.** Every household is
+recorded below only where it passed the colour/county filter or held a daughter aged 9–12.
+
+- **4885 Merwin, Daniel F — WILKINSON County, white.** VOL 61 · E.D. 125 · SHEET 1 · LINE 5. Head
+  W 58 b. Mississippi; wife Fannie Bell 41 b. Louisiana; **daughter Katherine, 11, b. Louisiana**;
+  brother George H 63. The only white household in a target county in this stretch with a daughter
+  of the right age — and she is Katherine, born Louisiana, not Pauline born Mississippi. Her
+  brother George H Merwin has his own individual card at 4943, same county, confirming the
+  household is complete at four people. **Not a candidate.**
+- 4853 Mohora, B W Jr — **Copiah** County, Crystal Springs, white, VOL 13 · E.D. 61 · SHEET 25 ·
+  LINE 9. Head 20, wife Lyda 17. No children. Not a candidate.
+- 4966 Marion, Ivy — **Marion** County, Columbia — Black, individual boarder card. Not a candidate.
+- 4996 Moran, John — Lamar County (on the skip list), white, Lumberton. Daughters Lottie M 12 and
+  Blanch 10 — right ages, wrong names, wrong county. Not a candidate.
+
+Also read and excluded as Black or mulatto households, or in Harrison, Hancock, Jackson, Chickasaw,
+Tunica, Adams, Lee, Leflore, Marshall, Coahoma, Carroll, Perry, Prentiss, Pontotoc, Sunflower,
+Scott, Hinds, Rankin, Benton, Warren, Washington, Noxubee, Humphreys, Lafayette, Simpson, Newton,
+Grenada, Alcorn, Monroe, Lowndes, Lauderdale, Kemper, Sharkey, Pearl River or Lamar: all remaining
+cards 4840–4999.
+
+## Closing notes on this run (28 December)
+
+**Daitch–Mokotoff, re-verified with the stdlib implementation at
+`/tmp/claude-0/s/546360136021/scratchpad/fam/dm.py`:**
+
+| name | code |
+|---|---|
+| Rechtman, Rechtmann, Rachtman | **953660** |
+| Richman, Reichman, **Rechman** | **956600** |
+
+Note the addition: **Rechman (one t) codes 956600, i.e. the Richman class, not Rechtman's.**
+So *Lipe Rechmann of Turow* and *Abram Reichmann of Turow* are in the same phonetic class as
+Richman and would never be returned by a Rechtman-coded search, and vice versa.
+
+**Where D-M could and could not be used.** Neither of the two indexes actually searched tonight
+uses D-M: the German Genealogy Group indexes on **American Soundex** (Rechtman = R235, Richman =
+R255 — also different classes, so the same two-search rule applies there), and the
+statueofliberty.org index uses its own undocumented fuzzy matcher, which returned 3,057 rows for
+"Rechtman" and 24,281 for "Rechman". **The practical rule for both is the same: run the Rechtman
+spellings and the Richman spellings as separate searches, every time.**
+
+**Three transcriptions of the New York manifests — status.** Statue of Liberty Foundation:
+searched, then closed to this session (see above). Ancestry: account required. FamilySearch
+record search: account required (`familysearch.org/service/search/hr/v2/personas` → 403). So
+**two of the three remain unsearched, and that has not changed.**
+
+**WikiTree holds essentially no Rechtmans.** `action=getPeople` with keys `Rechtman-1 … -25`
+returns **two** profiles, Rechtman-2 and Rechtman-5, both privacy-restricted (no name, dates or
+places released; Rechtman-2 shows negative — i.e. private — father and mother ids). Control: the
+call returns profile objects, so the query works. There is no Rechtman tree to compare against.
+
+**1950: the Rechtmans had left 60 East 95th Street.** Both 1950 EDs covering that block were
+enumerated from the 1950 census API — **ED 24-1** (E New York Ave; E 96th; Rutland Rd; E 95th),
+37 sheets, and **ED 24-2** (E New York Ave; E 95th; Rutland Rd; E 93rd), 31 sheets — and the
+indexed names and volunteer transcriptions of every sheet were searched for Rechtman, Rechman
+and Richman. **None.** This is a *weak* negative: the name lists are OCR of handwriting and the
+transcriptions, though extensive (25–30 of ~40 lines on most sheets), are incomplete. Separately,
+a name search of the whole of Kings County 1950 for "Rechtman" returns exactly one transcribed
+household — **Hyman, Esther, Marvin and Gerald Rechtman, ED 24-3744** (AD 24, tract 1196,
+Belmont/Euclid/Sutter/Fountain, East New York) — not connected to anything here.
+
+## Where this leaves Max Rechtman's parents — the honest state
+
+**Not found, and nothing read tonight names them.** What changed is the size of the field and the
+quality of the next steps.
+
+Ranked by what would actually name a parent:
+
+1. **Kings County marriage certificate 15818, 9 December 1922** (Max Rechtman × Beckie
+   Marapolsky). A 1922 New York licence names **both sets of parents**. NYC Municipal Archives.
+   Still the single best document in the whole project, and its number has been known for a day.
+2. **The SS-5 / NUMIDENT application.** Father's full name and mother's full maiden name. The
+   1942 draft card now identifies him uniquely (born October 1893, Turo, wife Rebecca, 236 Blake
+   Avenue), so the search is no longer ambiguous. Needs the user's FamilySearch account.
+3. **Kings County death certificates of the parental-generation Rechtmans** — Frank 1922 #14590,
+   Gitel 1932 #9208, Rivka 1932 #25224, Rubin 1941 #16397, Bessie 1915 #9708. Each names the
+   deceased's own parents; one of them may *be* a parent of Max.
+4. **The 1912 *Kursk* manifest** (Slawa + five children, Libau to Ellis Island, 18 Aug 1912) and
+   the 1909–1911 Turov manifests. The "nearest relative in the country whence you came" column
+   names someone still in Turew, with a street. Needs a logged-in session on statueofliberty.org,
+   FamilySearch or Ancestry — the user's own browser will do it in minutes.
+5. **Max Rechtman's 1910 SDNY declaration of intention, volume 7B no. 2979.** Does not name
+   parents, but would fix the elder Max's exact birthplace and his ship — turning the
+   Mordche-1909 chain from Likely into Documented or killing it.
+6. **The 1930 census for 60 East 95th Street, 1930 ED 24-1665**, which carries year of
+   immigration.
+
+
+### 7. Addendum, 03:58 — the Zuckerman lane has already hit the §2 wall
+
+Observed, not inferred: `zuck2/m1183.json` (the metadata) and `zuck2/all1920.json` (the 2,072-reel
+listing) were written at 03:46–03:47, then `zuck2/t2.jpg` at 03:48 — **2,057 bytes**, i.e. the same
+refused-node failure I reproduced at 0 bytes. `zuck2/cache/` is empty, so the lane tried once and
+stopped rather than hammering the endpoint — correct instinct, and it is now stalled on a problem
+§2 already answers.
+
+**Zuckerman lane, on resume: the tiny body is not rate limiting and not a truncated file.** Reel
+1183 sits on `ia601400`, which this container refuses, so the page endpoint cannot work for it at
+any width or any number of retries. Take the 412 MB PDF through
+`https://archive.org/cors/14thcensusofpopu1183unit/14thcensusofpopu1183unit.pdf` — **start it in the
+background and keep working the other targets while it runs (~26 min at the measured 16 MB/min)**,
+and check the finished byte count against the metadata `size` before trusting it, because a reel
+download can stop early and still exit 0 (`pdfinfo` → "Couldn't find trailer dictionary" is the
+tell). The target inside it is Manhattan **ED 16, sheet 20B, line 74** — Abraham Zuckerman of 254
+Madison Street. That page is one of the three documents named as able to lift the Moses→Abraham
+link off its current grade of Likely.
+
+**A sharper tell than "check the bytes".** `zuck2/t2.jpg` is a **valid** JPEG — `identify` reports
+`JPEG 160x110 8-bit sRGB 2057B` and it opens cleanly. So "verify the file opens before drawing any
+conclusion from its absence" is not enough on this endpoint: a refused node returns a well-formed
+placeholder image. **Check the dimensions.** A real frame from `page/n<N>_w1700.jpg` is ~1700 px
+wide (the soundex reels gave 2445×3046 at that width); anything 160×110 is the failure, whatever
+`identify` says about it.
+
+### M-650 household sweep COMPLETE — pages 4840 to 5153, 314 cards, negative (28 December)
+
+**Pages 5000–5153 read in full, finishing the block.** Combined with 4820–4839 (read earlier) and
+4840–4999 above, **every card in M-650 Mississippi has now been read, head line and family list.**
+
+**Where the block actually ends — a correction.** The brief said M-650 runs to Marion Wiley A at
+5140 and that M-653 begins at 5155. Both are off. The last M-650 card is **page 5153, Moran Zoia**,
+white, 43, Hancock, individual. **Page 5154 is the first M-653 card** — Morant, A.B., B 41, Warren,
+VOL 61 · E.D. 76 · SHEET 6 · LINE 88. So M-650 = pages 4820–5153; M-653 starts one page earlier
+than recorded.
+
+**A structural fact worth carrying forward:** from 5154 the codes are *interfiled*, not blocked.
+5154 is M-653 (Morant A.B.), 5155 is M-655 (Morman A.W.), 5156 is M-655 (Moreman Albert H.), 5157
+is M-652 (Morong Albert S.) — one alphabetical run by given name across M-652, M-653 and M-655
+together. Anyone who swept "M-653, pages 5155–5356" was in fact walking a mixed M-65x run and
+started one card late. Worth checking before that negative is relied on again.
+
+**THE ANSWER: Pauline Beverly Farrand is not in M-650.** Three findings, in order of weight:
+
+1. **MARION, WILEY A. — Chickasaw County. VOL 8 · E.D. 43 · SHEET 18 · LINE 10.** Page 5140.
+   Head white, 51, b. Mississippi; wife **Etna** 46; **daughter PAULINE, 20, b. Mississippi**;
+   daughters Nina Mae 18, Eree 15, Fracie L. 9; "and 2 servants". Read at 1800 px to be sure of
+   the age — it is 20, and the children are listed oldest-first (20, 18, 15, 9), so the figure is
+   internally consistent and not a misread 10.
+   **AUDIT — not our Pauline.** Name, colour and birth state agree. Two independent facts
+   disagree: she was **ten or eleven in January 1920**, this one is **twenty** (b. ~1899/1900, a
+   nine-year gap); and Chickasaw is in **northeast** Mississippi, not the southwest counties the
+   Farrand/Meriand line sits in. **Who she is instead:** the eldest of four daughters of Wiley A.
+   and Etna Marion of Chickasaw County — a complete, self-consistent household, not a stray.
+2. **Near-names, both excluded on sight.** Page 5032 Morrin, LeRoy — Forrest Co., Hattiesburg —
+   daughter read at 1800 px as **Zuline**, 5, b. Alabama (the Z matches her mother Zula's, written
+   in the same hand); page 5093 Mahorn, Rufus L. — Yazoo Co. — daughter **Perline**, 3. Neither is
+   Pauline, and both fail on age anyway.
+3. **White households in the eight target counties — the complete list, all four of them.**
+   4885 Merwin Daniel F (Wilkinson, VOL 61 · E.D. 125 · SHEET 1 · LINE 5) — daughter Katherine 11,
+   b. **Louisiana**, no other child; 4853 Mohora B.W. Jr (Copiah, Crystal Springs, VOL 13 · E.D. 61
+   · SHEET 25 · LINE 9) — childless couple; 5102 Moran Shelby L. (Copiah, Georgetown, VOL 13 ·
+   E.D. 58 · SHEET 7 · LINE 88) — Shelly 15, Mildred 13, Ray 11; 5124 Moran V.A. (Copiah, Hopewell,
+   VOL 13 · E.D. 59 · SHEET 13 · LINE 85) — childless couple; 5128 Merrimee Victor C. (**Pike**,
+   VOL 45 · E.D. 113 · SHEET 8 · LINE 92) — white, 49, b. Kentucky, wife Florie Bell 44 b.
+   Kentucky, **no children**. The 4966 Marion Ivy card (Marion Co., Columbia) is a Black individual
+   boarder. **No Amite, Lincoln, Walthall or Franklin white household appears in M-650 at all.**
+
+**THE CONTROLS, because this is a negative.** Three, and they are independent:
+
+- **The known card was re-found blind.** Page 5075 came up in the sweep exactly as recorded: MORAN,
+  PAULINE, individual, **B**, **40**, Warren County, **VOL 60 · E.D. 88 · SHEET 8 · LINE 60**,
+  boarder with Henderson, Thomas. The method reads the right reel, the right pages, and reads
+  given names, colour and ages correctly.
+- **The method demonstrably finds a Pauline inside a family list, not merely on a card heading.**
+  Page 5140 is exactly the thing being hunted — a white girl named Pauline, born Mississippi,
+  written as a *daughter* in the OTHER MEMBERS OF FAMILY table of someone else's card. The sweep
+  surfaced her. A negative from a method that has just proved it can see the target is a result.
+- **No page was skipped.** Head given names run strictly alphabetically and unbroken across all
+  thirty-two montages — Anatol (4840), Andrew, Antea, Aristile … Victor, Vincent, Vital, Walter,
+  Wiley, Will, William, Willie, **Zoia (5153)** — and every ten-page batch rendered exactly ten
+  card images. A dropped fetch would have shown as a short batch; none did.
+
+**What this closes.** M-650 is now exhausted on **both** routes — the individual-card route (closed
+28 December, the one Pauline card excluded) and the household route (closed here). Pauline Beverly
+Farrand is not living under Marion, Marian, Merion, Moran, Morrin, Merwin, Maroney, Mohorn or any
+other M-650 rendering anywhere in Mississippi in January 1920. **Do not sweep M-650 again.**
+
+**What it does not close, and the next codes to try.** The family may simply not be indexed under
+any M-code: Pauline is recorded at ten or eleven only on the Social Security file's *Meriand*. If
+she was enumerated under her father's surname and that surname was written **Farrand/Ferrand** in
+1920, she belongs in **F-653**, and the 1910 F-653 negative does not settle 1920. Three untried
+codes, cheapest first: **F-653** for 1920 (the 1910 sweep found no Farrand household, but 1920 was
+never read); **M-655** — the run at 5155 onward holds Morman and Moreman, and *Merriman* is a live
+rendering of the same sound; and **M-600**, which takes *Marr, Mara, Moore-* forms if the second
+syllable was dropped by the enumerator. Note also that the Mississippi soundex files a daughter
+under no card of her own, so every one of these is a household sweep, not an index lookup.

@@ -58,6 +58,28 @@ Page images: take `iiifUrl`, drop `/info.json`, append
 `/pct:<x>,<y>,<w>,<h>/1500,/0/default.jpg`. Crop `x` 19–57% to get name through birthplace.
 Row positions in the OCR index are unreliable — crop the whole sheet in two halves and read.
 
+**The OCR index records about one name per household — the head — and drops wives and children.**
+So never reject a candidate sheet because the spouse or child is missing from `names`: match on the
+head's surname and given name, then open the image. Rejecting on the whole family cost this project
+a night of district-walking for a sheet that was already in the search result.
+
+`ed` and `name` combine: `?state=NY&county=Kings&ed=24-3578&name=Rechtman` tests one surname inside
+one district and returns the `image` path and `scheduleId`. There is no endpoint that lists a
+district's sheets (`/api/ed/`, `/api/sheets/` etc. all 405), and `name=*` is not a wildcard.
+
+With no `name`, the same endpoint returns **enumeration-district descriptions** with their boundary
+streets — 3,811 for Kings County at `size=200` a page. Two rules make them into a map:
+**the boundary streets are listed clockwise from the north (N, E, S, W)**, so
+`Bounded by <E-W st>; A; <E-W st>; B` means B is west of A — chain those pairs and you have the
+street order of a whole borough; and **a district's sheets live in one folder, and folders run
+consecutively with the district number** (within one run the offset is constant — e.g. folder =
+ED + 50294 — but each run has its own offset, so verify by reading the ED number printed on
+sheet 0003: crop `pct:0,3,34,12`). Read a district's addresses with `pct:4,12,16,78/420,` and
+montage six sheets at a time; the street name is written vertically in column 1 and can be struck
+out and corrected mid-sheet, so read the margin of the next sheet before trusting it.
+**Fetch at most three crops at a time with a short pause between batches** — six concurrent
+requests return empty bodies or 502.
+
 ### Social Security Death Master File
 Archive.org item `DeathMasterFile`, three zips, ~1.7 GB, all US deaths reported from 1962.
 Fixed-width, lines start with a **leading space**:
@@ -421,7 +443,8 @@ and say plainly what was blocked and why.
 
 Find a Grave, Ancestry, MyHeritage, FamilySearch record images and `ark:` pages (401/403),
 `api.familysearch.org`, NARA AAD, Arizona genealogy and the Maricopa and Pima county recorders
-(Cloudflare), `us-census.org`, rootsweb, usgwarchives, archive.org lending books.
+(Cloudflare), `us-census.org`, rootsweb, usgwarchives, archive.org lending books, `stevemorse.org`
+(403 — so the Unified 1950 ED Finder by street address is not available; walk the ED descriptions).
 
 ## Fetching images without breaking the source
 
@@ -439,6 +462,18 @@ Every archive here serves page images, and the failure modes repeat. These cost 
 - **Fetch single pages, not whole reels.** `https://archive.org/download/<id>/page/n<N>_w<WIDTH>.jpg`
   gives one page of a book or film without pulling a 250 MB PDF. This turned a half-hour download
   into a two-second request, repeatedly.
+- **...but if the reel PDF is ALREADY on disk, render from it instead — it is ~100x cheaper again
+  and needs no network.** `pdftoppm -f P -l P -r 300 -gray -png reel.pdf out`, then crop and
+  `montage`. Twelve soundex cards render in about four seconds. First run `pdfimages -list -f P -l P`
+  to learn the native pixel size: a census soundex page is a 2047x1275 JBIG2 **smask** over a nearly
+  empty greyscale layer, so **300 dpi is native and a higher -r only upsamples**. `pdfimages -png`
+  pulls that bilevel mask out on its own (`-negate` it); it is crisper than the composite render and
+  is the best you can do on a faint word. Check the downloaded byte count against the metadata
+  `size`, and `pdfinfo` for "Couldn't find trailer dictionary", before trusting a reel.
+- **archive.org node hosts are allowed piecemeal, and they differ per item.** The `/page/` endpoint
+  and `/cors/` both 302 to the item's own `d1`/`d2` node; if that node is not allowed the item is
+  simply unreachable, however well a neighbouring reel worked. Get the node from
+  `https://archive.org/metadata/<id>` (`d1`, `d2`) and ask for it by name rather than probing.
 - **Crop before you look.** Render at a useful width, crop to the column that matters — a card's
   header, a schedule's address column — and montage six to eighteen at a time. Reading a full page
   when a 16% strip carries the answer wastes the budget that finding the next record needs.
