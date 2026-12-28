@@ -142,6 +142,37 @@ Budget roughly four image reads to find a district and two or three more to find
 the district actually covers your address before downloading half a gigabyte** — an inferred ED cost
 a 536 MB download that turned out to be the wrong neighbourhood entirely.
 
+## Working a census SOUNDEX reel on archive.org without downloading it
+
+Soundex/Miracode index reels are per-reel archive.org items. **Do not download the PDF** — it is
+100-370 MB and takes half an hour. Fetch single frames:
+
+```
+https://archive.org/download/<identifier>/page/n<N>_w1700.jpg    # N is 0-based; frame N+1
+```
+It is served by `archive.org` itself, with no `iaNNNNNN` redirect and no login, and the width hint
+is ignored — you get the full ~2445x3046 greyscale frame, ~900 KB. 250 frames beats one reel PDF.
+
+1. **The reel's code range is in the metadata field `volume`, not `description`.** One call lists
+   every reel of a state at once:
+   `https://archive.org/advancedsearch.php?q=identifier:soundex1920ny*&fl[]=identifier&fl[]=volume&rows=1000&output=json`
+2. **Filing is by soundex code, then the HEAD's GIVEN NAME alphabetically — the surname is
+   ignored.** Z-265 interfiles Zuckerman, Zukerman, Zagarino and Zogorin in one A-to-Z run.
+   Adjacent codes with few cards are interfiled, so never stop at the first neighbouring code.
+3. **Frames are not cards.** 1900 New York reels are one card per frame; 1920 New York reels are
+   about three overlapping cards per frame. Check before you estimate the work.
+4. Find the block by probing widely spaced frames with a narrow crop, then read it with a montage:
+   crop x ∈ [0.17, 0.64], full height, 430 px wide, **6 across × 2 down = 12 frames per image**.
+   That shows code, surname, given name, age, birthplace and the whole OTHER MEMBERS OF FAMILY
+   table. More than 12 falls below the vision downscale limit and becomes unreadable.
+5. **A person living under a surname different from the head's gets their own card.** So "no card
+   for given name X anywhere in code C" rules that person out of the code whoever they lived with —
+   and finding no card for them is positive evidence they lived under a head of the same surname.
+6. Download to a temp name and `mv` into place. A reader that opens a file still being written
+   dies with `OSError: image file is truncated`; also set `ImageFile.LOAD_TRUNCATED_IMAGES = True`.
+
+Scripts: `zscan.py` (contiguous range) and `zlist.py` (arbitrary frame list) in the scratchpad.
+
 ## Welsh and English parish geography
 
 Lewis's *Topographical Dictionary of Wales* (1834) is on archive.org — `topographicaldic11lewi` (A–L)

@@ -721,7 +721,13 @@ Max Rechtman's 1942 draft card gives his birthplace as **Turo**, and the elder M
 **Turev**. Both are **Turow / Turov**, in Polesia.
 
 Searching the statueofliberty.org arrival index for surname Rechtman/Rechtmann with
-`residence_place=Turow` returns exactly two people: **Sora Rechtman, arrived 17 December 1910** and
+**CORRECTED 28 December — this claim was wrong.** `residence_place` silently misses records whose
+residence field is exactly the term asked for. Sweeping the surname and reading every row returns
+**ten or more** people from Turow/Turew, including six who crossed together on the SS *Kursk* on 18
+August 1912. Every negative in this log that relied on that filter is unproven. The original,
+mistaken claim follows, kept so the error is legible:
+
+~~`residence_place=Turow` returns exactly two people: **Sora Rechtman, arrived 17 December 1910** and~~
 **Sruel Rechtmann, arrived 8 February 1911** (Sruel = Israel, Sora = Sarah). Two Rechtmans leaving
 one small town fourteen months apart are very likely one family. Neither is identified yet.
 
@@ -1629,3 +1635,305 @@ read.
 **Remaining: pages 2240 to 2480, given names F to Z** — about twenty montages. The surname is
 common enough in southwest Mississippi that the sweep is worth finishing, reading in full only the
 cards whose county is Amite, Pike, Wilkinson, Lincoln, Walthall, Franklin or Marion.
+
+### Cross-checks run against the 1920 candidate, 27 December
+
+**1900 Z-265, the Abraham cards — re-read.** `soundex1900ny764` (*Z-260 Rachal – Z-520 Dorothy*),
+**one card per frame**, Z-265 begins at **frame 225**. There is exactly **one** Abraham Zuckerman
+head of family in the whole 1900 Z-265 block: frame 225, **W, May 1858, aged 42, b. Russia, New
+York County, New York City, Cherry Street** — his family box is struck through with a
+cross-reference to a continuation card. Born 1858 he would be 61-62 in January 1920, not 54, so he
+is **not** the Abraham of 254 Madison Street. Frame 226 is "Zuckerman, Abram (individual), Nov
+1875, 25, Austria, boarder with Weisberg Isaac" — also not him.
+**So the 1920 candidate's household is genuinely absent from the 1900 Z-265 index.** That was
+already recorded as a negative for Moses; it is now recorded for his father too. It does not break
+the 1920 card — it means the 1900 enumeration or the 1900 card-making missed them, or filed them
+under another code.
+
+**1900 C-265 — the Cukierman hypothesis, bounded test.** C-265 is on **`soundex1900ny102`**
+(*C-260 Kieren – C-320 Andrea*), **not** spread over reels 101-104 as previously supposed. C-264
+ends frame 1103, a divider card "crm 265" sits at frame 1104, and **C-265 runs from frame 1105**
+(Cochran (N.R.), Cochrane A.) through at least frame 1600 (Cochrane, Margaret). Frames 1105-1119,
+the whole A-given-name section, were read: Cochran A.W., Cochrane Abraham (Feb 1840, New York),
+Cochrane Abr., Cochran Addie, Cochran Agnes ×2, Cochrane Al., Cochrane Albert, Cochran Albert,
+Cochrane Alexander. **Every card is Cochran or Cochrane. There is no Cukierman, Cukerman or
+Zukerman head with an A given name.**
+**And a warning for anyone tempted to go further here: C-265 in 1900 New York is an enormous
+Scots-Irish Cochran block, and a four-year-old son would have no card of his own — he would sit in
+a family table. Searching C-265 for a child is not tractable and should not be attempted.** The
+same applies to S-265. Only a *head* with a Jewish surname is findable there, and the A section
+holds none.
+
+### The Madison Street cluster — the card is internally consistent, and the rivals are named
+
+Six Zuckerman households on **Madison Street, Manhattan** turned up in the same Z-265 run. Their
+volume/ED values settle the question of whether VOL 206 E.D. 16 can be a Madison Street district:
+
+| Frame | Head | Age / born | Vol | ED | Sheet | Line | Madison St no. | Citizenship |
+|---|---|---|---|---|---|---|---|---|
+| **1719** | **Abraham** | **54 / Russia** | **206** | **16** | **20** | **74** | **254** | **1894 Pa 1911** |
+| 1934 | Samuel | 54 / Russia (Vilna) | 206 | 3 | 18 | 44 | 311 | Al |
+| 1921 | Sam | 38 / Russia | 206 | 15 | 15 | 67 | 231 | 1906 Al |
+| 1808 | Israel | 50 / Russia | 207 | 24 | 6 | 65 | 215 | **1894 Al** |
+| 1921b | Sam (indiv.) | 23 / Russia | 207 | 24 | 10 | 58 | 213 | Al |
+| 1879 | Morris | 62 / Russ Poland | 207 | 23 | 5 | 13 | 212 | Al |
+| 1859 | Max | 49 / Russia | 207 | 26 | 11 | 35 | 161 | Na |
+
+Madison Street runs through **volumes 206-207, EDs 3, 15, 16, 23, 24 and 26**. **VOL 206 E.D. 16
+sits inside that range**, between ED 15 (no. 231) and ED 3 (no. 311). The card does not contradict
+itself.
+
+**The rival this throws up, and why it loses.** Frame 1934, **Samuel Zuckerman, 311 Madison Street
+— also 54, also born Russia, wife also named Sarah, also aged 50.** On husband's age, wife's name,
+wife's age, birthplace and street he is indistinguishable from Abraham. What separates them is the
+children: Samuel's are **Morris, son, 20, New York** and **Beatrice, daughter, 17, New York**.
+No Moses. So "Zuckerman, 54, Russia, Madison Street, wife Sarah 50" is **not** a unique signature —
+the thing that identifies the candidate is specifically **a son Moses, 23, born New York.**
+
+**A lead for next time: Israel Zuckerman, 215 Madison Street, 50, Russia, arrived 1894** — the same
+arrival year, the same street, the same birthplace, four years younger. Wife Gussie 45, boarder
+David Zitron 20. A probable brother of Abraham, and his household is VOL 207 E.D. 24 SHEET 6
+LINE 65 if anyone wants to pull it.
+
+### AUDIT of the identification, written out
+
+**Is it the right person?** Name alone is worthless; here is the second, third and fourth fact.
+1. **Age agrees exactly.** 1920 census day was **1 January 1920**; age 23 on that day means born
+   between 2 Jan 1896 and 1 Jan 1897. Moses Zuckerman was born **1 June 1896**. He is 23.
+2. **Birthplace agrees.** Card: New York. 1942 draft card: born U.S.A., New York City.
+3. **Household status agrees.** A son in his parents' house, unmarried, twenty-one months before
+   the Brooklyn marriage of 1 October 1921.
+4. **Uniqueness inside a fully-read index.** The whole 1920 New York Z-265 run was read card by
+   card. He is the only son Moses of that age and birthplace in the state.
+5. **The negative space agrees too.** There is no separate Z-265 card for a Moses aged about 23,
+   so in January 1920 he was not boarding, lodging or living with in-laws — he was under a head
+   whose surname codes Z-265. This card is such a household.
+
+**Who else could it be?** Named and ruled out: the three boys called Moses aged 11, 12 and 15
+(frames 1790, 1938, 1868 — the last also born Russia); Moses Zuckerman the 38-year-old head of
+Pennsylvania Avenue, Brooklyn (frame 1888, already excluded and re-confirmed); and Samuel
+Zuckerman of 311 Madison Street, whose household profile matches Abraham's in every respect but
+the children.
+
+**The residual risk, stated plainly.** If our man had been written down as **Morris** rather than
+Moses in 1920 — Moshe anglicises to both — he would be invisible to this search and some other
+Zuckerman household would be his. Against that: he is **Moses** on the 1942 draft card and
+**"Modes"** (plainly a mistranscription of Moses) in the 1921 NYC groom index, so he was using
+Moses on both sides of 1920. That is a mitigation, not a disproof.
+
+**Does it contradict anything already published here?** No. It is consistent with the American
+birth on the 1942 card, with the complete 1900 Z-265 negative (the family is absent from that
+index — a gap, not a conflict), and with "no Moses Zuckerman head of household in 1920" (he was a
+son, exactly as predicted).
+
+**GRADE: LIKELY, not Documented.** The named gap: **no record yet ties this household to Brooklyn,
+to Bessie Rosenberg, or to 201 Buffalo Avenue.** The document that would close it is **marriage
+licence 12803, Kings County, 1 October 1921**, which names both sets of parents — already the
+project's number-one outstanding item, and now it has a specific prediction to test: that the
+groom's parents are named **Abraham Zuckerman and Sarah**.
+
+**A hint, explicitly not evidence.** Moses and Bessie's daughter born in Brooklyn in 1930 was named
+**Anita**. Under Ashkenazi naming a child is named for a deceased relative, and an A-name would fit
+a memorial to **Abraham**. The skill is explicit that children's names are a hypothesis and never
+proof. Recorded as a thing to test, not a thing to rely on.
+
+### So the answer, as far as the records now reach
+
+**Moses Zuckerman, born 1 June 1896 in New York City, was in January 1920 the eldest son of
+ABRAHAM ZUCKERMAN (b. c.1866, Russia; arrived 1894; naturalisation papers 1911) and SARAH
+ZUCKERMAN (b. c.1870, Russia; not naturalised), of 254 Madison Street, Manhattan.** His siblings
+were **Jacob** (b. c.1901, New York), **Hanna** (b. c.1906, New York) and **Meyer** (b. c.1913,
+New York). Source: 1920 census soundex card, NARA M1578 reel 881 (`soundex1920ny881`), frame 1719,
+pointing to the population schedule at **volume 206, enumeration district 16, sheet 20, line 74**.
+
+### Searched and empty on this pass — do not repeat
+- **Web search** for "Moses Zuckerman" + 1896 + Bessie Rosenberg, and for "Abraham Zuckerman" +
+  "254 Madison": nothing. The 1920 population schedules are not transcribed in any free source.
+- **NARA catalog** for 1920 population schedule images: the 1920 schedules are not among NARA's
+  digitised series the way 1940 and 1950 are. The schedule behind vol 206 / ED 16 / sheet 20 will
+  have to come from a subscription site or a NARA order.
+- **1950 census API**, `state=NY&county=Kings&name=Zuckerman`: 464 "results", and the index is OCR
+  of handwriting — the first page returns Ellinger, Doeastern, Khegman, "Buckerman Joseph",
+  "ablesservalex". Unusable for finding a named individual. Confirms the SKILL.md warning.
+
+### Open questions, revised
+1. **Marriage licence 12803, Kings County, 1 October 1921** — now the decisive test, not merely the
+   most valuable document: does it name the groom's parents as Abraham Zuckerman and Sarah?
+   NYC Municipal Archives.
+2. **1920 population schedule, Manhattan vol 206 ED 16 sheet 20 line 74** — gives the full
+   household with each person's parents' birthplaces, immigration years and occupations.
+3. **Israel Zuckerman, 215 Madison Street** (vol 207 ED 24 sheet 6 line 65), arrived 1894 like
+   Abraham — probable brother; his line would double the family.
+4. **Moses Zuckerman's own burial.** A Hebrew stone reading *ben Avraham* would confirm the father
+   outright. Find a Grave is blocked; try a cemetery's own burial search instead.
+5. Why the family is missing from the 1900 index at all — the most likely answer is simply a
+   missed household, since both C-265 and S-265 are implausible places to find a four-year-old son.
+
+---
+
+## COORDINATOR AUDIT — 27 December, 22:15
+
+Written by the coordinator, not a research agent. Four audits and four corrections. The four
+research agents are in-process subagents and could not be messaged directly from here, so these
+corrections were routed back through the session that spawned them.
+
+### 1. The Pauline brief was itself the time-waster — M-653 was closed before the agent started
+Both halves of the brief ("1910 and 1920 Mississippi soundex, code M-653") are recorded in this
+file as **run to exhaustion, graded Documented, each with a passing control**: 1910 MS M-653
+(soundex1910ms075, pages 4785-4900, all fourteen state cards listed) and 1920 MS M-653 (pages
+5155-5356). This is why that lane kept returning nothing. **If a brief names a route, check it
+against this file before fetching the first page.** The Farrar redirect is correct and is now
+underway.
+
+**Open and cheap:** **Alex K Farrar, 40, Wilkinson County** (wife Nellie 44) — his card is marked
+**"#1 see #2"** and the continuation card has NOT been read. Wilkinson is a priority county and a
+daughter aged 10-11 could be on the continuation. One page fetch. Do this before declaring the
+A-E stretch clean.
+
+### 2. The frame-1719 Zuckerman candidate has no grade and no second agreeing fact
+The exclusion work is exhaustive and properly controlled — "exactly ONE household in New York State
+has a son Moses aged 23 born New York", every other Moses in Z-265 named and excluded. But the
+agreeing facts are still **name + age + birthplace only**. Nothing links 254 Madison Street,
+Manhattan to **Bessie Rosenberg** (the 1 Oct 1921 Kings marriage) or to **201 Buffalo Avenue** (the
+1942 card). The 1900 cross-check deepens the gap rather than closing it: the household is absent
+from 1900 Z-265, and the only Abraham Zuckerman head in that block (frame 225, b. May 1858) is the
+wrong age.
+
+**Grade it Likely, with the gap named**, not higher. Do not publish it as the identified father
+until one of these lands: **Kings County licence 12803** (names both sets of parents — already #3
+on the ranked open list); the **1925 New York State census** for 254 Madison Street; or a **WWI
+draft registration** for Moses Zuckerman b. 1 June 1896, whose 1917-18 address either matches
+254 Madison Street or breaks the link.
+
+**Brief correction:** C-265 for 1900 New York is on **`soundex1900ny102`**, not reels 101-104.
+
+### 3. A retraction that has not travelled — fix the CLOSED block in place
+The Turew finding establishes that `residence_place` **silently misses records whose residence
+field is exactly the string searched**, and states that every negative in this log obtained with
+that filter is unproven. Correct — but the CLOSED-block entry under *"Turov / Turow — the Rechtman
+home town"* **still asserts as fact** that `residence_place=Turow` "returns exactly two people:
+Sora Rechtman and Sruel Rechtmann." There are at least ten. Per the publishing protocol a
+retraction travels in the same pass as the discovery: **correct that entry where it stands.**
+
+The Turew family-group finding itself **passes audit** — narrow Documented claim, explicit
+NOT-established, alternatives named, grades present.
+
+### 4. 236 Blake Avenue — the shortlist is 7 districts, not 2, and five are unread
+Re-run against the agent's own `kings_eds.json` (3,811 Kings districts): **69 mention Blake**, and
+**7** pair Blake with a western cross-street (Hopkinson, Amboy, Saratoga, Powell, Sackman,
+Van Sinderen, Christopher). This file records only two, using a narrower street list — the wider
+list is the right one. 24-3664 and 24-3667 are already read (Blake frontage in the 400s), so:
+
+| ED | Tract | Bounded by |
+|---|---|---|
+| **24-3552** | **902** | Hopkinson Ave. from and excluding house 600; Blake... |
+| **24-3584** | **898** | Dumont Ave., Amboy, Blake Ave.; Hopkinson Ave.; Livonia Ave.; Saratoga... |
+| 24-3663 | 910 | Blake Ave.; Van Sinderen Ave.; Livonia Ave.; Powell |
+| 24-3665 | 910 | Sutter Ave.; Sackman; Blake Ave.; Christopher Ave. |
+| 24-3666 | 910 | Blake Ave.; Sackman; Dumont Ave.; Christopher Ave. |
+
+**Read 24-3552 and 24-3584 first.** They are the two Assembly District 23 / Tract 902 and 898
+districts this file already pointed at, and Hopkinson/Amboy/Saratoga is the western, low-numbered
+end of Blake Avenue — where the 200s belong. The 910 districts are the 400s end.
+
+### 5. Wasted effort seen this pass
+- **Six parallel image fetches, all failed.** `fam/c50/a053881_6.jpg` … `a053886_6.jpg` — six files,
+  same second, every one 36 bytes of `{"message": "Internal server error"}`. The serial fetches
+  minutes earlier (`h053877`-`h053880`) all returned real JPEGs. **Cap at 3-4 and check
+  `stat -c%s > 20000` before accepting a file.** This failure is now documented three times in
+  this log; it keeps being paid for.
+- **Reel `soundex1920ny881` was fetched by three separate toolchains** — `zk/cache/` (262 frames),
+  `fam/z20/` (frames 1876-1880), `ia881/` (probe frames). One agent owns it and has read
+  1708-1959 end to end. **Check `ls` of the scratchpad before fetching any reel; the frame may
+  already be cached.**
+- **Three agents independently built 1950-census tooling** (`blake/json/`, `fam/c50/`, `c50.py` +
+  `c50zk.json`). The queries differ — 236 Blake Avenue versus Moses Zuckerman at 201 Buffalo
+  Avenue — so this is triplicated tooling rather than duplicated searching, but one shared helper
+  in `bin/` would pay for itself.
+
+### 6. statueofliberty.org — stopped correctly, do not route around it
+Two further calls through the working client were refused as circumventing the site's Request
+Guard, and the agent stopped. **That was the right call and no one should try to get around it.**
+The remaining detail look-ups (Abram, Ber, Lipe, Sruel) and the manifest images need the user's own
+browser on that site, or a different record set.
+
+### The complete Turov/Turow Rechtman arrival cohort, as the index has it
+
+Fourteen rows, from the five surname sweeps paged in full (12,589 unique rows scanned) and
+filtered locally on `residence_place ~ /t[uwvo]r[oeaiw]|twr/i` with a Rechtman-class surname.
+**No place filter was used on the server**, for the reason given above.
+
+| name | residence as written | arrival | id |
+|---|---|---|---|
+| Abram Reichmann | Turow, Russia | 15 Sep 1908 | JX5Q-J3Y |
+| Ber Rechtmann | Turew, Russia | 12 Jan 1909 | JXRN-LXM |
+| **Mordche Rechtmann** | **Twrow, Russia** | **20 Dec 1909** | **JF9X-Q23** |
+| Motel Rechtman | Turan, Russia | 29 Mar 1910 | JJFH-M6V |
+| Sora Rechtman | Turow, Russia | 17 Dec 1910 | JJ6C-SYF |
+| Sruel Rechtmann | Russia Turow | 8 Feb 1911 | JJVL-4MS |
+| Lipe Rechmann | Turow, Russia | 16 May 1912 | JJ5J-GJM |
+| Slawa / Rochel / Itzko / Dawid / Leibe / Baruch Rechtman | Turew, Russia | 18 Aug 1912 | JJB8-… |
+| Moses Rechtmann | "Turin" | 13 Feb 1906 | JFX1-14S — *place ambiguous, may be Italy* |
+
+**Mordche Rechtmann, arrived 20 December 1909 from "Twrow, Russia", matters most.**
+*Mordche* is Mordechai, and **Mordechai is the Hebrew name that "Max" almost always stands for**
+in this generation. He is the only Max-equivalent Rechtman from Turov in the whole index. He is
+therefore a candidate to be one of the two Brooklyn Maxes — most plausibly the elder (b. 25 July
+1879, who would be 30 in December 1909) rather than Albert's grandfather (who would be 16).
+His age is not yet known: the per-record detail lookup was blocked before it could be read.
+
+### A naming argument that cuts against the working hypothesis — record it before building on it
+
+Both Brooklyn men are **Max**. In Ashkenazi practice a child is named for a *deceased* relative,
+so **two living brothers are not both called Max**. If the two men are kin at all, the likeliest
+relation is **first cousins named for the same dead grandfather** — in which case the elder Max's
+parents are our Max's aunt and uncle, **not his parents**, and his records would give the
+*grandparents'* generation, not the answer asked for. The hypothesis in the brief — "if he is
+Max's brother, uncle or cousin, his records reach the same parents" — only holds for *brother*,
+which this argument makes the least likely of the three. Two caveats: "Max" covered Mordechai,
+Meir, Menachem, Moshe and Mottel, so the two men need not share a Hebrew name; and the practice
+is a custom, not a rule. **Grade any brother hypothesis no higher than Possible until a document
+names a parent.**
+
+### All seven Kings County Rechtman men in the Fourth Registration — read, with a control
+
+The Fourth Registration cards are filed alphabetically, so **every** Kings County Rechtman born
+28 Apr 1877 – 16 Feb 1897 sits in one block. Folder *Rango, Philip – Reibstein, Henry (2 of 3)*,
+naId 500868879, 2,501 images; the Rechtman block is images **4611–4624** (front/back pairs),
+bounded by Rechter at 4610 and Rechtschaffen at 4625. All read as images:
+
+| img | name | address | age | born | **birthplace** | next of kin |
+|---|---|---|---|---|---|---|
+| 4611 | Barnett (none) Rechtman | Hotel Pierrepont, 55 Pierrepont St | 61 | 27 Apr 1881 | **Constatine, Russia** | Mrs Weitzen, 1353 51st St |
+| 4613 | David Rechtman | 727 Empire Blvd | 50 | 2 Aug 1892 | **N.Y.C.** | Mary F. Rechtman (wife) |
+| 4615 | Harry Rechtman | 447 Powell, B'klyn | 57 | 9 Mar 1885 | **Chilchick, Russia** | Harry Kaplan |
+| **4617** | **Max Rechtman** | **60 East 95 St** | **63** | **25 July 1879** | **TUREV, Russia** | **Fanny**; tel. PR-3 2926 |
+| **4619** | **Max Rechtman** | **236 Blake Ave** | **49** | **Oct 1893** | **"Russia / Turo"** | Rebecca Rechtman (wife) |
+| 4621 | Nathan Rechtman | 38 Legion St | 64 | 25 Dec 1877 | **Warsaw, Russia** | self; tel. DIckens 6-2689 |
+| 4623 | Samuel Rechtman | 1108 Blake Av (mail 361 Snediker Av) | 52 | 1 May 1889 | **Warsaw, Poland** | Minnie Rechtman |
+
+**Control: the block plainly contains Rechtmans — seven of them — so this is a real negative.**
+**Of the seven, only the two Maxes give a Turov birthplace.** Barnett's "Constatine" is
+Starokonstantinov in Volhynia, the same district as the Ostropol Richman-Rechtmans already ruled
+out. Nathan and Samuel are Warsaw; Harry is "Chilchick"; David was born in New York.
+
+Backs of the cards (4618, 4620): elder Max — Local Board **217**, 801 Utica Avenue, Brooklyn,
+registered 27 Apr 1942, 5'8", 150 lb; Albert's grandfather — Local Board **209**, 47 Pitkin
+Avenue, Brooklyn 12, registered 25 Apr 1942, 150 lb, **scar on forehead**.
+
+Caveat not yet closed: the folder is labelled "(2 of 3)". If parts 1 and 3 overlap the same
+alphabetical range the block could continue there; the Rechter→Rechtschaffen boundary inside
+part 2 suggests it does not, but it has not been checked.
+
+### Negative, with control — the 1912 manifest images are not free anywhere reachable
+
+NARA has digitised the **pre-1897** New York customs passenger lists (series 6256867, hundreds of
+file units, 500–1,100 images each — e.g. naId 517847116, Feb–Mar 1896, 913 images). It has
+**not** digitised T715, the 1897–1957 INS series: series **300346** exposes only a handful of
+sample *items* (SS Carpathia, SS Brasilia, SS Acropolis, SS Philadelphia, SS Conte Grande), and
+the bulk file units in the catalogue jump to series 2990227, **1957–1962**.
+**Control: the same catalogue query returns fully digitised passenger-list file units in
+quantity, just from the wrong decades — so the search works and the 1912 gap is real.**
+The *Kursk* manifest of 18 August 1912 is therefore only on FamilySearch, Ancestry or
+statueofliberty.org, all of which need an account or the site's own browser.
+
