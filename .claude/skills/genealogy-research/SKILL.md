@@ -442,3 +442,40 @@ Every archive here serves page images, and the failure modes repeat. These cost 
 - **Crop before you look.** Render at a useful width, crop to the column that matters — a card's
   header, a schedule's address column — and montage six to eighteen at a time. Reading a full page
   when a 16% strip carries the answer wastes the budget that finding the next record needs.
+
+## Agents get upgraded, not merely restarted
+
+An agent's brief is written before the work is done, so it is the most out-of-date thing in the
+project the moment it starts. **Never resume an agent on its original brief.** Every resume, and
+every new agent on a lane someone has already worked, carries the corrections earned since.
+
+This is a standing rule, not a courtesy. Tonight each of these changed what an agent did next:
+
+- **A disproof is worth more than a find, and it must travel.** When the Wilkinson County
+  hypothesis died, every agent that might have chased Francis C. Farrand needed to know *why* —
+  eight children born, two living, both daughters — so none of them re-derived it.
+- **A structural insight reshapes the search.** "In January 1920 he was 23 and unmarried, so he is
+  a son on his father's card, not a head" turned a failed hunt into a found family in one montage.
+  That belonged in the brief, not in a report afterwards.
+- **A tool's bug invalidates work already filed.** The arrival index's residence filter silently
+  misses exact matches. The moment that was known, every negative taken with it became unproven —
+  including ones already written into the log as closed.
+- **A narrowed target saves a sweep.** Reading one district down to "Blake Avenue 170 to 194" cut
+  a seven-district shortlist to one.
+- **A cost lesson repeats until it is written down.** Six parallel image fetches return error JSON
+  that reads as a truncated file. That cost time three separate times before it became a rule.
+
+**How a resume message should be built.** Name what changed since the brief and why it matters;
+name what is now closed so it is not redone; name the single best next step rather than the whole
+lane; and restate the audit standard. Keep the agent's own good work visible to it — an agent told
+only what it got wrong will discard the method that was working.
+
+**Corrections flow through the log, not between agents.** In-process agents cannot message each
+other. A coordinator that tries will fail; a coordinator that writes its audit into `findings.md`
+and has every agent re-read that file on resume will not. So: audits are appended to the log, and
+**re-reading the log is the first instruction in every resume.**
+
+**Retractions travel at the same speed as findings.** When an audit kills something already
+published, correct it in the artifact *and* strike it through in the log where it stands, leaving
+the error legible with its correction attached. A claim silently deleted is a claim that will be
+rediscovered and believed again.
