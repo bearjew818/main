@@ -109,3 +109,19 @@ because the error it catches was published once and had to be corrected in front
    her twenty-first birthday" shipped when the answer was one week — arithmetic no tool had checked.
 
 The check is cheap and it is not optional. It runs before the publish, not after the complaint.
+
+## A service saying it did something is not evidence that it did
+
+DPLA's key endpoint returns `200` and the sentence *"Your API key has been sent to <address>."*
+That sentence was relayed to the user as a delivered result. **The mail never arrived** — a search
+of the account found nothing in the inbox, in spam or in trash, and a second request returned the
+same confident sentence.
+
+The rule, which is the same one this project applies to records: **a claim is not a fact until
+something independent agrees.** A `200` means the request was accepted, not that the work happened.
+
+- When a service reports an action it took somewhere else — sent an email, queued a job, filed a
+  request — **say what it claimed, not what it did**, until there is confirmation.
+- Where the result is checkable, check it before reporting. Here the check took one search.
+- This is the same failure as trusting an index instead of opening the record, and it has the same
+  fix: **open the record.**
