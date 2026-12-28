@@ -2939,3 +2939,83 @@ Street**: *Zukerman*, head, M 50, arrived **1903**, alien, illiterate, **tailor*
 overwritten, and is not legible** — which is a plausible reason the household is missing from the
 soundex list, since the soundex card is filed by the head's given name. No Moses in it; arrival
 1903 puts it in a different migration cohort from Abraham. Recorded for completeness, not pursued.
+
+
+---
+
+## Rebecca Marapolsky's and Bessie Rosenberg's parents — the M614 index runs (28 December)
+
+Lane: the four empty slots at 18/19 (Becky's parents) and 22/23 (Bessie's parents).
+
+### The NYC Municipal Archives' own free image portal — HOST ALLOWED, SITE REFUSES US
+
+`a860-historicalvitalrecords.nyc.gov` is the Department of Records' **Historical Vital Records**
+site, which serves **free, login-free scans** of NYC birth, death and marriage certificates. It is
+the natural home of the two documents this whole lane wants — **Kings marriage certificate 15818
+(1922, Max Rechtman × Beckie Marapolsky)** and **Kings licence 12803 (1921, Moses Zuckerman ×
+Bessie Rosenberg)** — each of which names **both sets of parents**.
+
+The host was blocked by this container's network policy; it has now been **allowed** (the user
+approved the change). It still cannot be used: **Akamai returns HTTP 403 "Access Denied" with an
+`errors.edgesuite.net` reference to any automated client**, on `/` and on `/search`. Per the
+standing rule I stopped rather than disguising the client.
+
+**This is the cheapest remaining action in the whole project and it is a two-minute job for the
+user in their own browser:** open `https://a860-historicalvitalrecords.nyc.gov`, search Marriage,
+Kings County, 1922, certificate 15818 — and Kings 1921, 12803. If the images are there, four
+great-grandparents and two more come off that page. Do not spend agent time trying to get past the
+edge block.
+
+### German Genealogy Group, soundex M614 (= Marapolsky, Miropolsky, Maropolsky, Mirapolsky),
+### complete runs, all five boroughs
+
+Every index was run on `Surname=Marapolsky, Surname_srchtype=soundex`. M614 interfiles a mass of
+Italian (Mirabella, Mirabile) and old-American (Marble, Marvel, Merrifield) names; only the
+Miropol-family spellings are listed here. Row counts: grooms 389, brides 353, births 314,
+deaths 501 (**capped — the index returns at most 500 rows, so the death run needs splitting by
+year**), naturalisations 501 (**same cap**).
+
+**Brides (1888–1937) — every Miropol-family woman in fifty years:**
+Miropolsky Klara (27 Dec 1907 Manh #491); Meropol Sara (18 Dec 1908 Manh #23405);
+**Marapolsky BECKY (21 Apr 1909 Manhattan #8395)**; Meropol Clara (6 Mar 1909 Manh #5256);
+Mirapolski Sara (12 Nov 1909 Manh #23877); Miropolsky Vely (13 Jan 1910 Bronx #123);
+Meropol Esther (7 Jan 1912 Manh #1710); Miropol Fannie (15 May 1915 Manh #10807);
+Miropolsky Dora (13 Mar 1916 Bronx #905); Miropolsky Jennie (11 Jun 1916 Bronx #1786);
+Miropolsky Matilda (7 Feb 1929 Bronx #1252); Meropol Gertrude (24 Dec 1933 Bronx #9405);
+and **Marapolsky BECKIE (9 Dec 1922 Kings #15818)** — ours.
+
+**The spelling "Marapolsky" occurs exactly twice in the whole bride index, and both times the
+given name is Becky/Beckie.** The 1909 Manhattan bride cannot be our Becky (ours was nine years
+old in 1909 and 43 in January 1944). She is a near-certain relative — an aunt or an older cousin —
+and her groom is the next thing to look up.
+
+**Grooms (1888–1937):** Miropolsky Abraham (25 Jun 1904 Manh #13134); Miropolsky Sam (27 May 1907
+Manh #13415); Miropolsky Meyer (19 Jun 1910 Manh #14576); Miropolsky Hymen (11 Sep 1915 Manh
+#20147); Meropol Louis (14 Dec 1913 Bronx #2758); Miropolsky Muacham (20 Oct 1919 Bronx #4373);
+**Miropolsky Morris J (7 Jun 1925 Kings #7782)**; Miropolsky Abraham (14 Apr 1935 Bronx #3294).
+Morris J is the only Brooklyn groom of the name and the only one in Becky's borough and decade.
+
+**Deaths (1888–1948, capped at 500 rows — treat as indicative, not complete):**
+Meropolsky Frani 43y (24 Sep 1904 Manh #32601); Mirapol Gussie 63y (13 Apr 1918 Manh #12886);
+Miropol Malka C 85y (4 Jun 1920 Bronx #4458); Miropolsky Samuel 74y (12 Sep 1929 Queens #5696);
+**Marapolsky Louis 54y (7 Nov 1932 Kings #21546)**; Miropol Simon 71y (28 Mar 1935 Kings #6987);
+**Marpolsky Louis 54y (1 Mar 1937 Bronx #2392)**; Miropolsky Abraham 59y (23 Aug 1939 Bronx #7924).
+**Caution for the next agent: there are TWO Louis Marapolsky/Marpolsky deaths, both aged 54** —
+Kings 1932 and Bronx 1937. They are different men. Do not merge them, and do not assume a web hit
+for "Louis Marapolsky" is the Brooklyn one.
+
+**Births (to 1909) — no Rebecca.** The only Miropol-family births in the whole NYC index are
+Mirapolske Bonne (28 Jan 1902 Manh #5451) and Mirapolsky, male (31 Jan 1908 Bronx #1049).
+**This is a consistency check that passes:** the 1950 census gives Becky's birthplace as Russia and
+she naturalised in 1944, so no New York birth record should exist for her, and none does.
+
+**Naturalisations:** Miropolsky Louis, **petition 1912, EDNY vol 34 no. 8255**; Miropolsky Jacob
+and Miropol Morris Jack, petition 1928 EDNY vol 386 no. 119787 (same number — filed together);
+Miropol Ida, dec. 1925 / pet. 1927 EDNY; Miropolsky Max, dec. 1938 EDNY no. 266805; Miropolsky
+Bernard, pet. 1938 EDNY vol 888 no. 250696; Miropolsky Goldie and Moses, declarations 1914–27
+Bronx; Miropolsky Morris, dec. 1914 SDNY vol 65B no. 31766; Mirapolsky Muacham, dec. 1914 SDNY
+vol 70B no. 34532; Maropol/Meropol John, SDNY.
+**Louis Miropolsky's 1912 EDNY petition is the interesting one** — a post-1906 petition names the
+petitioner's wife **and every child with birth date and birthplace**. If the Louis who petitioned
+in Brooklyn in 1912 is the Louis who died in Brooklyn in 1932 aged 54, and if he is Becky's father
+rather than her brother, that petition names her. Not digitised; NARA New York.
