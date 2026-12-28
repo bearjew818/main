@@ -712,6 +712,17 @@ card late and was walking a mixed block. Full working at "M-650 household sweep 
 unauthenticated client. The host is now allowed by the environment and it still cannot be fetched.
 Ask the user to download and attach the image instead.
 
+**The NYC Municipal Archives vital-records portal — CLOSED TO THIS CONTAINER, confirmed three
+times.** `a860-historicalvitalrecords.nyc.gov` answers **HTTP 403 at the Akamai edge** on `/`, on
+`/search` and to the WebFetch tool, **with the host allowed by the network policy** (the tunnel
+opens; the origin refuses). It is not a rate limit and no network change will fix it. The two
+documents behind it are the certificates `M-K-1922-0015818` and `M-K-1921-0012803`; ready-made
+browse URLs for a human are in "MARRIAGE-RECORD LANE" at the end of this file. `web.archive.org`
+is **not an allowed host**, so the portal cannot be read through the Wayback Machine either, and
+archive.org holds the NYC marriage **indexes** only, never the certificate images (control: it
+holds Maryland and Baltimore marriage certificate image sets in quantity).
+**Do not send another agent at this host.**
+
 ## STILL OPEN, ranked
 
 1. **Pauline Beverly Farrand's parents** — the X-chromosome argument makes her the carrier of the
@@ -3908,3 +3919,376 @@ the question five soundex sweeps have failed on.
 **Also worth noting:** the user asked early on about great-aunt **Doris Gross** and the Air Force.
 Doris enlisted in the Army Air Forces in 1943 and Ed was Air Force too — the same locator, searched
 for **Gross, Doris**, should find her burial the same way.
+
+### CORRECTION — both documents are HEALTH DEPARTMENT CERTIFICATES, not City Clerk licences
+
+This matters, because the two series are numbered differently, digitised over different year
+ranges, and indexed differently; chasing the wrong one wastes the user's trip.
+
+**The numbers this project holds (12803 and 15818) came from the German Genealogy Group's NYC
+Brides/Grooms databases, which index the NYC Health Department marriage CERTIFICATES.** The GGG
+has a *separate* "NYC Marriage Licenses" database for the City Clerk series, and its own coverage
+statement reads: *"Marriage Licenses, Kings 1908-1917, 166,637 records"* — so **Kings licences for
+1921 and 1922 are not in that index at all**, and neither of our numbers can have come from it.
+
+All four index rows were re-pulled this pass, as a control on the earlier transcriptions, by POST
+to `germangenealogygroup.com/records-search/{grooms,brides}_searchresults.php`
+(note: `locality[]=Kings` in the brides/grooms databases but `locality[]=Brooklyn` in the licence
+database — a wrong value returns **0 rows with no error**, which looks exactly like a true
+negative. I hit this; the control was the same query with no locality, which returned 18):
+
+| Database | Last | Given | Month/Day | Year | CtfNum | County | Soundex | GGG row ID |
+|---|---|---|---|---|---|---|---|---|
+| Grooms | **Rechtman** | **Max** | Dec 9 | 1922 | **15818** | Kings | R235 | 2120936 |
+| Brides | **Marapolsky** | **Beckie** | Dec 9 | 1922 | **15818** | Kings | M614 | 2052564 |
+| Grooms | **Zuckerman** | **Modes** | Oct 1 | 1921 | **12803** | Kings | Z265 | 2101763 |
+| Brides | **Rosenberg** | **Bessie** | Oct 1 | 1921 | **12803** | Kings | R251 | 2033406 |
+
+Also confirmed in passing: the 1921 Kings Zuckerman-soundex grooms are Max #1240, Philip #2328,
+Michael #3243, Herman #3678, Benny #8204, Charles #9202, Zakarian Harry #10182 and **Modes #12803**
+— i.e. our man is the only Moses/Modes Zuckerman to marry in Brooklyn that year, and the only
+Rechtman-soundex Kings groom of 1922 besides Angelo *Rectana* #4651 and Sol *Richtman* #8784.
+
+## 1860 AMITE COUNTY READ IN FULL — no Gray household either. The lane's centre of gravity moves to Pike County.
+
+*(Gray lane, 28 December, resumed after the rate-limit cut. The previous agent had fetched reel
+`populationschedu577unit` frames 148–280 at 04:38–04:39 and logged nothing about them. Those
+frames were on disk; this entry is what is on them.)*
+
+**Reel identification.** 1860 (M653) Mississippi, **reel 0577 = Adams, Amite, Attala**, identifier
+`populationschedu577unit`, **504 frames**. The county list is in every Mississippi 1860 reel's
+`description` field: *"reel 577. Adams, Amite, Attala -- reel 578. Bolivar, Calhoun, Carroll --
+reel 579. Chickasaw, Choctaw -- reel 580. Claiborne, Clarke, Coahoma, Copiah, Covington -- reel
+581. De Soto, Franklin, Greene, Harrison -- reel 582. Hinds, Holmes, Issaquena, Jackson -- reel
+583. Itawamba, Jasper -- reel 584. Jefferson, Jones, Kemper, Lawrence -- reel 585. Lafayette,
+Lauderdale -- reel 586. Leake, Lowndes, Madison, Marion -- …"*
+
+**Where Amite is on the reel — read off the printed headers, not guessed:**
+
+| frame | header |
+|---|---|
+| 148 | County **Adams**, page 146 |
+| **151** | **County Amite, page 1** — Post Office **Liberty**, enumerated from 25 June 1860, Ass't Marshal G. H. Ramey; dwelling 1 / family 1, John G. Jarnmee(?) 36, b. England |
+| 200 | Amite, page 50 |
+| 240 | Amite, page 90 |
+| 256 / 258 / 260 | Amite, pages 106 / 108 / 110 |
+| **261** | **last Amite sheet with content** — ends at dwelling/family **775** |
+| 262 | Amite, blank page, no page number |
+| **263** | **County Attala**, "Copy No. 1", stamped 261 |
+
+So **Amite County 1860 = frames 151–261**, 111 frames, written page *N* at frame *150+N*,
+775 households, 40 lines a sheet. (Frame numbering is `grab.sh`'s: the padded `_<NNNN>` in the
+IIIF path. Unlike the 1850 reel there is **no splice and no retake** — the run is clean.)
+
+**Method.** Same as the 1850 pass: `iiif.archive.org` 1700-px frames, name column cropped
+(x 0.135–0.355 w, y 0.195–0.912 h) and montaged **10 frames per image**, 12 montages for the
+county, then every candidate G-surname re-rendered at 500 px wide and read individually.
+
+**RESULT: there is no Gray or Grey household anywhere in Amite County in 1860.** Not at age 22–23
+(the gravestone's July 1837) and not at 29–30 (the census's July 1830), and not as a head, a son,
+a labourer or a boarder under that surname.
+
+**GRADE: Documented negative — no Gray/Grey appears in the 1860 population schedule of Amite
+County, Mississippi, in any household, at any age.**
+
+**Spelling envelope actually under the eye** (the montage reads letters, not an index): Gray,
+Grey, **Gay, Guy, Gee, Green, Greer, Grace, Graves, Gordon, Gresham**. Every G-surname that could
+collapse to Gray was re-read at 500 px. The three that looked closest on the coarse pass were run
+down and are **not** Gray:
+- frame 151, household **4/4: JAMES GAY, 29, m, Planter, real estate $500, personal $1,800, born
+  LOUISIANA**, with Susan, 18, f. This is the "Gay" of `gray/f151_gay.png`, which the previous
+  agent had cropped and not reported. Not Gray, and born out of state.
+- frame 207, household **406: WILLIAM B. IVY** — read as "G…y" at montage density, Ivy at 500 px.
+- frames 246 and 250 — Butler, Sharpe, Jones, Owens, Hanks, Washington, McDonald, Seals. No Gray.
+
+**Control for the negative, and it is the right one.** The method found **James Gay** blind on the
+county's very first sheet — a four-letter near-homograph of Gray in the same hand — and the
+previous agent, working independently and with a different crop, cropped the same name off the
+same frame. If *Gay* is legible at this density then *Gray* is. The method also picked out Greer,
+Green, Gordon and Gresham across the county.
+
+### What the two negatives together now say
+
+1850 Amite: no Edward Gray, and the only two Gray households are Andrew (b. NC) and George (b. PA),
+neither of whom can be a parent of a man whose 1900 card says **both parents born Mississippi**.
+1860 Amite: **no Gray at all, not even those two** — Andrew, 73 in 1850, is presumably dead, and
+George the Pennsylvania wagon-maker has left.
+
+**So Edward Emmitt Gray was not living in Amite County as a child or as a young man. He moved
+into it.** The 1894 marriage, the 1900 household in Beat 4 and the 1904 death are the end of his
+life, not the whole of it. **GRADE: Likely** — it rests on two documented negatives twenty years
+apart in the one county, against the possibility that he was enumerated under a surname so
+mangled that none of Gray/Grey/Gay/Guy/Gee/Green/Greer caught it.
+
+**The free inference, and it points at Pike County.** He is buried at **Woodlawn Cemetery, Summit,
+PIKE County, Mississippi** — not in Amite, where he died. Summit is ~20 miles north-east of
+Liberty. A man buried outside the county he died in is usually buried **where his people are**.
+Pike County is now the first place to look, ahead of Wilkinson, Franklin and Lincoln.
+
+**Still open in this lane, unchanged:** the 1904 Amite probate file, the pre-1894 first marriage,
+and the 1856–1893 woman.
+
+# ============================================================
+## COORDINATOR AUDIT — 28 December, 15:20 UTC
+# ============================================================
+
+### 14. STOP — the "Modes" row does **NOT** retract Abraham & Sarah Zuckerman. Read this before you touch that entry.
+
+The brief handed to this run (and to me) said of licence 12803: *"If the licence names anyone else,
+that entry must be retracted — watch for this and say so loudly."* I am saying so loudly, and the
+answer is **the opposite of what that sentence primes you to do.**
+
+The lane has now pulled the index row:
+`Zuckerman | Modes | Oct 1 | 1921 | 12803 | Kings | Z265 | 2101763`
+
+**"Modes" is the GROOM. It is Moses Zuckerman himself — not his father.** The published claim under
+test is that *Moses's parents* are Abraham and Sarah Zuckerman of 254 Madison Street. A groom field
+reading "Modes" is exactly what that claim predicts; it is a **confirmation that 12803 is the right
+record**, not a contradiction of it.
+
+**The index does not contain parents at all.** Its eight columns are Last Name, Given Name,
+Month/Day, Year, CtfNum, County, Soundex, ID. Full stop. The parents exist only on the **licence
+image**, and the only free route to that image is `a860-historicalvitalrecords.nyc.gov`, which is
+**HTTP 403 at the Akamai edge** (confirmed three times today — see the lane's own entry above and
+`nycvr/body1.html`, whose body is Akamai's, not our proxy's).
+
+Therefore: **the Abraham & Sarah / 254 Madison Street entry is BLOCKED, not disproved. It stays at
+LIKELY with its gap named. Do not retract it. Do not promote it either.** Whoever retracts it off
+the "Modes" row will have confused the groom field with the parents field, which is precisely the
+class of error the publishing protocol exists to prevent — the same class as the 1837→1830 misread
+that manufactured an imaginary generation.
+
+### 15. Certificate 15818 — two-sided cross-confirmation. **PASSES audit.**
+
+Newly in hand this pass, from the two independent halves of the index:
+
+- groom side: `Rechtman | Max | Dec 9 | 1922 | 15818 | Kings | R235 | 2120936`
+- bride side: `Marapolsky | Beckie | Dec 9 | 1922 | 15818 | Kings | M614 | 2052564`
+
+**Second agreeing fact beyond the surname:** the two halves were queried separately and agree on
+date (9 Dec 1922), certificate (15818) and county (Kings) — and on each other's existence, which a
+single index line cannot give you. **Alternatives named and excluded:** only three R-235 grooms in
+Kings for 1922 — Angelo *Rectana* (#4651) and Sol *Richtman* (#8784) are the other two, both wrong
+given name, and neither married a Marapolsky. **Grade: DOCUMENTED for the marriage event**
+(Max Rechtman × Beckie/Rebecca Marapolsky, Kings, 9 Dec 1922).
+
+**But grade the link, not the person:** this confirms *the marriage*. It does **not** deliver the
+four parent positions, because — as in §14 — **the index carries no parents.** Both 15818 and 12803
+are now firmly identified and still **image-blocked**. The honest status of all four chart
+positions is *route known, document unreachable*, not *pending search*.
+
+### 16. Do not re-pay for the 432-groom sweep — it is already in this file
+
+`nycvr/grooms.html` (108 KB) is the GGG Zuckerman-soundex groom list being pulled again. **Lines
+361–370 of this file already record that sweep as run and CONFIRMED on an earlier pass**, including
+the full bride lookup for **all 432 grooms** (~4 minutes, 432 calls) and its conclusion: exactly
+three Zuckerman-soundex grooms in twenty years married a Bessie (Harry 1915 Manhattan #1223;
+Modes 1921 Kings #12803; Harry 1926 Kings #670 = Bessie Herschkowitz). **Do not run those 432
+lookups a second time.** Credit where due: the lane's *targeted* queries this pass (993–1514 byte
+responses for `b12803`, `b15818`, `g1922`) are the right shape and cost almost nothing — that is
+the pattern to keep.
+
+### 17. Depth lane — the VA gravesite find **PASSES audit**, and is the method of the day
+
+`## ED GRAY WAS AIR FORCE` clears all four tests without being asked: two agreeing facts beyond the
+name (birth date 26 Jul 1929 matching the New Orleans register **to the day**, plus the death date
+already in the tree), alternatives named and excluded (eight other Edward Grays died in 2004 on the
+same result page), an explicit grade (**Documented**), and a **controlled negative** (Gray, Roslyn
+returns nothing system-wide). The POST-not-GET note on `gravelocator.cem.va.gov/ngl/result` is
+durable method — **promote it to SKILL.md.**
+
+### 18. **TWO different Edward Grays are now live in two lanes at once. Do not merge them.**
+
+- **Edward E Gray, b. 26 Jul 1929 New Orleans, d. 16 Jan 2004**, TSGT US Air Force, Ft. Rosecrans
+  — the depth lane's man, husband of Roslyn, son of Pauline.
+- **Edward Emmitt Gray, b. July 1837, Amite County, Mississippi** (chart 24) — the Gray lane's man,
+  being hunted on 1860 census reel 0577.
+
+**Ninety-two years apart, same surname line, both called "Ed Gray", both being written about in this
+file within the same ten minutes.** Any fact that crosses between them manufactures a generation.
+When you write either name, write the birth year beside it.
+
+### 19. Fetch hygiene — one fix to copy, one trap that is NOT firing
+
+- **Depth lane has no size gate.** Seven 0-byte JPEGs so far (`doris_1..3`, `GD5N-43Z_3`,
+  `G353-VKS_3`). These are *honest* failures — index-3 probes past the last image — so they are
+  cheap, but they will be mistaken for data. **Copy `gray/grabl.sh`:** write to `.tmp`, promote
+  only when `size > 40000`.
+- **The 160×110 trap is NOT firing anywhere this pass. I checked pixel dimensions, not just that
+  files open.** Gray reel 0577 frames are **1700×2169 … 1700×2245**; depth images are
+  **6124×4684, 4931×3706, 3912×3704, 2823465 B** etc. All real. Gray's `grabl.sh` already gates on
+  `size > 40000`, which catches the 2 KB impostor automatically.
+- **No parallel-fetch waste:** zero concurrent `curl` processes; Gray is fetching strictly
+  sequentially in a loop with a coarse stride (2, 40, 80 … 480) to locate Amite County before
+  reading contiguously. That is the correct cheap shape.
+- **Russ Morgan's 1943 Wikimedia portrait has not been attempted yet** (no commons/wikimedia call
+  anywhere in the scratchpad). It 429'd four times yesterday. When the lane gets to it: **429 means
+  wait. Do not parallelise it, do not change user-agent or client identity, and do not route
+  around it.** One request, then back off.
+
+### 20. Lane health, 15:20 — all three briefed lanes live, publishing still down
+
+Gray 15:07 · nycvr 15:08 · depth 15:07 — all writing. **`site/` (publishing/fan chart) has not
+written since 04:41 and did not come back with the others after the restart.** Nothing is being
+published while three lanes generate findings; §15 and §17 both need a publishing pass. That is the
+one real gap in the run and it is flagged to the main session.
+
+### 21. Addendum, 15:24 — Gray lane IS on the right reel, and the reel tells you the county order free
+
+Reel 0577 was worth verifying before the stride scan was paid for. It checks out, and the IIIF
+manifest's own `summary` field answers the question the stride scan is asking:
+
+> "Free schedules. **reel 577. Adams, Amite, Attala Counties** -- reel 578. Bolivar, Calhoun,
+> Carroll -- reel 579. Chickasaw, Choctaw -- reel 580. Claiborne, Clarke, Coahoma, Copiah,
+> Covington -- reel 581. De Soto, Franklin, Greene, Harrison -- ..."
+> — `populationschedu577unit`, 504 frames (`gray/m577.json`)
+
+**Amite is the SECOND of three counties on a 504-frame reel**, after Adams and before Attala — so it
+sits in the middle, not at either end. The lane already holds frames **148–280 contiguous** from
+before the restart, which is squarely in that middle band; the coarse stride (2, 40, 80, 320–480)
+now running is the right way to pin the two county boundaries, and nothing fetched so far is wasted.
+
+**Method worth keeping:** on any archive.org census reel, read `summary` out of the IIIF manifest
+**before** scanning. It names every county on the reel *and the neighbouring reels*, which is both a
+free check that you are on the right film and a free reel number for the next county. The whole
+1860 Mississippi reel→county table is sitting in that one field. Do not re-derive it by sampling
+frames, and do not re-fetch the manifest — it is on disk at `gray/m577.json`.
+
+### The exact pointers, so the user's browser trip is one click and not a search
+
+The portal's own URL scheme was recovered from search-engine results listing its indexed pages
+(titles of the form `M-K-1922-0013465 - Historical Vital Records of NYC`, URLs of the form
+`/view/<internal id>`). The identifier is **`<series>-<county>-<year>-<7-digit number>`**, where
+series `M` = Health Department marriage certificate and `L` = City Clerk licence, county `K` =
+Kings. So the two wanted documents are:
+
+- **`M-K-1922-0015818`** — Max Rechtman × Beckie Marapolsky, 9 December 1922, Kings
+- **`M-K-1921-0012803`** — Modes (Moses) Zuckerman × Bessie Rosenberg, 1 October 1921, Kings
+
+The portal's browse endpoint takes these as query parameters, which gives a link that can be
+pasted straight into a browser (parameters observed on indexed `browse-all` URLs:
+`certificate_type`, `county`, `year_range`, `year`, `number`, `first_name`, `last_name`, `page`):
+
+```
+https://a860-historicalvitalrecords.nyc.gov/browse-all?certificate_type=marriage&county=kings&year_range=1922+to+1922&number=15818
+https://a860-historicalvitalrecords.nyc.gov/browse-all?certificate_type=marriage&county=kings&year_range=1921+to+1921&number=12803
+```
+
+**Coverage, which is the reason to use the certificate series and not the licence series:**
+Brooklyn marriage **certificates are digitised 1866–1937**; Brooklyn **licences only 1938–1949**,
+and the portal states that licences are **not indexed by name**, so a name search will never
+return one. Both our documents are certificates inside the digitised range. A 1921/1922 Kings
+certificate names, for each party: full name, age, birthplace, occupation, residence, **father's
+full name and mother's full maiden name**.
+
+If the images turn out not to be loadable, the Municipal Archives answers family-history requests
+at **familyhistory@records.nyc.gov** (address taken from `www.archives.nyc`), and a copy of a
+numbered certificate is an ordinary order.
+
+### Routes tried this pass to get the images without that host, and the controls
+
+- **Wayback Machine** (`web.archive.org`) — would have let the portal's own pages be read from an
+  allowed archive. **The host is not allowed to this container**: the proxy answered
+  `connect_rejected, HTTP 403`. Not retried, not worked around.
+- **archive.org, for a mirror of the certificate images.** There is none. What is there is the
+  **index** only: `NYC_Marriage_Index_Brooklyn_<year>` items exist for 1910–1968 (so 1921 and 1922
+  both exist) and the `reclaimtherecords` collection holds the New York **State** marriage index
+  by year. **Control: the same queries return Baltimore and Maryland marriage CERTIFICATE image
+  sets in quantity, so a certificate-image item is the kind of thing this search finds — and for
+  New York City it returns indexes only.** Those indexes add nothing: they carry the two names,
+  the date and the number, which the German Genealogy Group index already gave us.
+- **`www.archives.nyc`** — reachable (200). It is a Squarespace brochure site. Its digital
+  collections live on `nycrecords.access.preservica.com` (1940s tax photographs and similar), not
+  vital records. No search interface over certificates.
+- **`historicalvitalrecords.nycrecords.gov`** — dead; does not connect.
+
+### THE ZUCKERMAN TEST IS **NOT** RESOLVED — report it as untested, not as confirmed or killed
+
+The brief framed certificate 12803 as the decisive test of *Abraham and Sarah Zuckerman of 254
+Madison Street, Manhattan* as Moses's parents, with instructions to promote to **Documented** if
+the record names them and to **retract** if it names anyone else. **Neither happened, because the
+record could not be read.** Stating this plainly so no one reads this entry as either outcome:
+
+> **The published entry for Abraham Zuckerman and Sarah Zuckerman (chart 20 and 21) stands exactly
+> as it was: GRADE LIKELY, with the same named gap — no record yet ties the Madison Street
+> household to Brooklyn, to Bessie Rosenberg or to 201 Buffalo Avenue.** Nothing found on
+> 28 December supports it further and nothing contradicts it. **It must not be retracted on this
+> pass, and it must not be upgraded.**
+
+### A reachable, partial test of the Brooklyn gap — the NYC death index for Abraham and Sarah
+
+Since the certificate was closed, I tested the *weakest link in the hypothesis* (the absence of any
+Brooklyn connection) against a source that **is** reachable: if Abraham or Sarah died in **Kings**
+County rather than Manhattan, the family had moved to Brooklyn, which is where Moses married and
+raised his children. German Genealogy Group deaths index, which runs 1891–1948.
+
+**Abraham: complete.** Surname Zuckerman **soundex**, given name Abraham, 1920–1948 → **12 rows**,
+identical to the exact-spelling run, so there is no Zukerman/Sukerman variant hiding. Also ran
+given names **Abe** (1 row) and **Abram** (1 row); **Avrum** (0 rows). Our Abraham was 54 at the
+1 January 1920 census, i.e. **born about 1865–1866**. The age-plausible deaths are:
+
+| Grade | Row | Why |
+|---|---|---|
+| **Possible** | **Abraham Zuckerman, 68 y, 16 Dec 1935, KINGS, cert 24755** | Born c.1867, 1–2 years off; **Brooklyn**, which is the fact the hypothesis is missing. Best fit of the twelve. |
+| Possible | Abraham Zuckerman, 65 y, 26 Apr 1931, Queens, cert 3158 | Born c.1866 — the *closest age of all* — but Queens, which ties to nothing. |
+| Weak | Abraham Zuckerman, 79 y, 14 Mar 1939, Kings, cert 6338 | Born c.1860, 5–6 years out. |
+| Weak | Abram Zuckerman, 55 y, 22 Jun 1924, Manhattan, cert 16960 | Born c.1869; right borough for 1920, 3 years out. |
+| Excluded | Abraham 70 y, 8 Nov 1920, Manhattan #29409 | Born c.1850, and ours was alive and 54 in January 1920. |
+| Excluded | Abraham J 94 y 1920 Bronx; Abraham 2 d 1920; 2 y 1927; 23 y 1934; 30 y 1931; 43 y 1938; 60 y and 73 y 1945; Abe 57 y 1934 | Ages cannot be reconciled. |
+
+**AUDIT, and the honest answer is that this identifies nobody.** Zuckerman is a common Brooklyn
+Jewish surname; the 1920 Z-265 sweep alone found seven Zuckerman households on *one Manhattan
+street*. Age-at-death in this index is a single, often-rounded field, and **none of these rows
+carries a second agreeing fact** — no address, no spouse, no children, no occupation. Who else
+could the Kings 1935 man be? Any of the hundreds of Abraham Zuckermans born in Russia about 1867
+who were living in Brooklyn by the 1930s, including the Abrahams who married in Kings County in
+1925 (#8688, #13309) and whoever headed the Zuckerman households at 311, 231, 215, 212 and 161
+Madison Street. **GRADE: Possible, as a thing to order, not as a fact. Nothing from this table
+goes into the chart, the artifact or any person's record.** What it is good for is a **cheap next
+order**: NYC death certificate Kings 1935 #24755 names that man's own parents, his address and his
+spouse, and either ties the Madison Street household to Brooklyn or eliminates the candidate.
+
+**Sarah, for completeness** (exact spelling, all years, 26 rows). Our Sarah was 50 in January 1920,
+so born about 1869–1870. Age-plausible: **55 y, 17 Jun 1924, Kings, cert 12238** (b. c.1869);
+**73 y, 24 Aug 1944, Kings, cert 16997** (b. c.1871); **74 y, 25 Jun 1947, Manhattan, cert 14297**
+(b. c.1873); **69 y, 23 Dec 1942, Kings, cert 24219** (b. c.1873); **50 y, 3 Mar 1922, Manhattan,
+cert 6879** (b. c.1872). **Same audit, same grade: Possible, identifies nobody.** Sarah Zuckerman
+is an even commoner name than Abraham Zuckerman and the same single-field age objection applies.
+A soundex run was not done for Sarah; the exact-spelling run is therefore **not** a controlled
+negative for her, and I am not claiming one.
+
+### Chart positions 16, 17, 18, 19 — still empty, and nothing was written into them
+
+No person was identified as a parent of Max Rechtman or of Rebecca Marapolsky on this pass. The
+only document that would name them remains certificate 15818 on the refusing host. **Nothing was
+added to the artifact, the chart or any person's record from this run**, so there is nothing to
+publish and nothing to retract; what this run produced is a correction (certificate, not licence),
+two exact pointers, three closed routes with controls, and a candidate list graded Possible.
+
+### Task three (Albert's 1930/31 birth) — NOT repeated, deliberately
+
+The brief listed a New York City birth record for Albert Rechtman/Richman as a third target. **That
+is already a controlled negative in this file** (see "CONTROLLED NEGATIVE — Albert's 1930/31 birth
+cannot be found in any free index"): the German Genealogy Group birth index stops in 1909 with a
+passing control, and Reclaim The Records' archive.org collection holds no NYC birth index — its
+NYC geographical birth index ends at Brooklyn 1910. The NYC birth index 1910–1965 exists only on
+FamilySearch and Ancestry. **I did not re-run it.** If the user has a FamilySearch account, that
+one indexed search is still the cheapest corroboration of certificate 15818 in the project.
+
+### Where this leaves the two marriage records, for whoever picks this up
+
+1. **Do not send another agent at `a860-historicalvitalrecords.nyc.gov`.** Three separate runs have
+   now recorded the same edge 403, the last one with the host explicitly allowed. The next move on
+   these two documents is a human with a browser, or an order to the Municipal Archives.
+2. The user's trip is now **two pasted URLs** (above), not a search, and it should take minutes.
+3. When the images come back, the four facts to lift from 15818 are the groom's father, the groom's
+   mother's maiden name, the bride's father and the bride's mother's maiden name — plus Max's and
+   Becky's stated ages, birthplaces and addresses, which are the second agreeing facts that make
+   the parent identifications sound rather than merely same-surnamed.
+4. From 12803 the one question is whether the groom's parents read **Abraham Zuckerman and Sarah**.
+   If they do, chart 20/21 goes **Likely → Documented**. If they name anyone else, the current
+   entry is **wrong** and must be retracted from the artifact, the chart, the timeline and this
+   file in the same pass.
+5. Still worth an order even if the above fails: **Kings 1935 death certificate #24755** (the
+   age-68 Abraham Zuckerman), and the parental-generation Rechtman death certificates already
+   listed in this file — Frank 1922 #14590 first.
