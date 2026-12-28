@@ -62,3 +62,28 @@ Mapping the ahnentafel to GEDCOM is mechanical: person *n* is `@I<n>@`, their pa
 2n+1, and every person with a known parent gets a `FAM` record with `HUSB` 2n, `WIFE` 2n+1 and
 `CHIL` n. Carry each fact across as a `NOTE` with its grade in brackets, so the evidence travels
 with the name instead of being left behind.
+
+## When more than one writer publishes the same page
+
+This project publishes from a build of several files, and both the main session and its agents
+write to them. That makes a whole class of error possible, and it has now happened:
+
+**The main session rebuilt `index.html` from its local sources and tried to publish. The live page
+was fourteen lines longer** — three Artifacts cards an agent had added and the local copy had never
+seen. Publishing would have deleted them silently, and nothing in the build would have complained.
+
+The rules that follow:
+
+- **Before publishing, compare against what is live.** `get_artifact` gives the live version id; if
+  it is not the one your last publish returned, somebody else has published since.
+- **When the live page has changed, do not overwrite it.** Use `edit_version` with targeted
+  replacements: it applies your change to the live document and keeps everything you have not seen.
+  Rebuilding from local sources is only safe when you are certain you are the only writer.
+- **A publish refused with a conflict is the system working.** Read the live document, find what is
+  different, then decide. The refusal that stopped this overwrite is the only reason those cards
+  still exist.
+- **After an `edit_version`, the local copy is stale.** Treat it as stale until it is rebuilt from
+  the live document, or the next local publish will undo the edit.
+
+The same discipline that applies to evidence applies here: **do not overwrite what you have not
+read.**
