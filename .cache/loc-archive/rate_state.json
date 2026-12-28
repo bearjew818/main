@@ -1,0 +1,27 @@
+{
+  "hosts": {
+    "archive.org": {
+      "last_ts": 1798471921.6158943
+    },
+    "chroniclingamerica.loc.gov": {
+      "breaker_reason": "Cloudflare challenge (HTTP 403)",
+      "breaker_until": 1798475370.7006955,
+      "last_ts": 1798471770.7006977
+    },
+    "data.labs.loc.gov": {
+      "last_ts": 1798471789.5214949
+    },
+    "id.loc.gov": {
+      "last_ts": 1798471789.666652
+    },
+    "loc-sanborn-maps.s3.us-west-2.amazonaws.com": {
+      "last_ts": 1798471789.2179902
+    },
+    "lx2.loc.gov": {
+      "last_ts": 1798471789.5308323
+    },
+    "panewsarchive.psu.edu": {
+      "last_ts": 1798471778.5129836
+    }
+  }
+}

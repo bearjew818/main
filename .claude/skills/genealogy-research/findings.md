@@ -3329,7 +3329,7 @@ archive.org. Nothing is being fetched twice. `zk/`, `ia881/`, `pauline/`, `far/`
 `reel*/` are idle spent lanes — **do not restart them**; M-650 and F-660/662 are swept to
 exhaustion and recorded negative above.
 # ============================================================
-## COORDINATOR STATE — 28 December, 15:17 UTC
+## COORDINATOR STATE — 28 December, 15:30 UTC
 *(ONE block, this one place, edited IN PLACE. Everything else a coordinator writes is APPENDED at
 the end, because four-plus lanes append concurrently. Search for the heading, never a line number.)*
 # ============================================================
@@ -3354,15 +3354,15 @@ is your whole handover.** Then read the `## COORDINATOR AUDIT` sections (latest:
 4. **Take `date -u` at the top of every pass and label from it.** I labelled three headings ~10
    minutes fast this pass and had to correct them (§22). Staleness here is judged off those labels.
 
-### Lanes live at 15:17 UTC (epoch-sorted) — all five writing
+### Lanes live at 15:30 UTC (epoch-sorted) — three writing, two quiet
 
 | lane | dir | last write | state |
 |---|---|---|---|
-| **Gray** — Edward Emmitt Gray's parents, b. Jul 1837 Amite Co. | `gray/` | 15:16 | LIVE. **Pivoted off the 1860 reel to Chronicling America (1903/1904)** — the estate-file target. 1860 Amite sweep left mid-stride; see Q5 |
-| **Archives** — certs 15818 (1922), 12803 (1921) | `nycvr/` | 15:12 | LIVE. **Best-disciplined work in the run (§23).** Host dead, test left honestly untested |
-| **Depth** — Harry/Doris Gross, Russ Morgan, Gross–Krausz town | `depth/` | 15:15 | LIVE. VA gravesite find PASSES (§17). Now on 1930 census + Marapolsky images |
-| publishing / fan chart | `site/` | 15:12 | **BACK UP** at 15:12 after being the one lane down. `index.html`/`data.js`/`tpl.html` rewritten |
-| Rechtman/misc | `fam/` | 15:12 | LIVE again |
+| **Gray** — Edward Emmitt Gray's parents, b. Jul 1837 Amite Co. | `gray/` | **15:29** | LIVE. Pivoted off the 1860 reel to Chronicling America (1903/04 estate notices) and hit the `tile.loc.gov` 403 (§25). 1860 Amite sweep left mid-stride; see Q5 |
+| **Depth** — Gross / Morgan / Slugg | `depth/` | **15:29** | LIVE and the most productive lane. Two load-bearing claims audited and **both PASS (§27)**; VA gravesite also passes (§17) |
+| Rechtman/misc | `fam/` | 15:26 | LIVE |
+| **Archives** — certs 15818 (1922), 12803 (1921) | `nycvr/` | 15:12 | **CONCLUDED, not stalled (§25).** Best-disciplined work in the run (§23). Host dead, test left honestly untested |
+| publishing / fan chart | `site/` | 15:12 | **QUIET 18 min — the one real gap.** §15, §17 and §27 are all owed a publishing pass |
 
 **Liveness probe:** `find /tmp/claude-0/s/546360136021/scratchpad -newermt '-15 minutes' -type f`
 Idle/spent, **do not restart**: `fam/m65/` (M-650 exhausted), `far/`, `blake/ ed40/ c40/ c40b/`
@@ -3393,6 +3393,15 @@ neither retracted nor promoted. Retracting it off the groom field is the same cl
 - **Edward E Gray (b. 26 Jul 1929, d. 16 Jan 2004) was TSGT US Air Force, Ft. Rosecrans —
   DOCUMENTED (§17).** Birth date matches the New Orleans register to the day; eight rival Edward
   Grays on the same page excluded; controlled negative on "Gray, Roslyn".
+- **Harry Gross did NOT register for the WWII draft in Pennsylvania — CONTROLLED NEGATIVE (§27).**
+  1,964 images read, control proven, **all 25 Harry Grosses enumerated** including the two rival
+  *Harry Francis* Grosses. His card is a **Fourth Registration (27 Apr 1942)** — arithmetic checked —
+  so look in **Ohio or California**, by browse, not search.
+- **Thomas Slugg alive in Scranton 1910, 502 Hyde Park Ave; Sluggs crossed from Wales 1887 (§27).**
+  Household **Documented**; that he is Mary Ann's father is **LIKELY**. Grades the link, not the
+  person — correct.
+- **NEW METHOD, promote to SKILL.md: the NARA catalog indexes the 1910 census BY NAME**, free and
+  login-free (`q='"Slugg, Mary"'` → naId → ED/sheet → direct `T624_*/images/*.jpg`).
 - **Chart positions 16–19 remain EMPTY and nothing was written into them.** Honest, and correct.
 
 ### Open audit questions
@@ -3419,6 +3428,15 @@ neither retracted nor promoted. Retracting it off the groom field is the same cl
    "54 y" (Kings 1932 #21546; Bronx 1937 #2392) **must not be merged.**
 9. **Russ Morgan's 1943 Wikimedia portrait still not attempted** (no commons call anywhere). It
    429'd four times. **429 means wait** — do not parallelise, do not change client identity.
+   (His WWII draft card, by contrast, has now been read in full.)
+10. **`site/` has not published since 15:12** while three audited Documented findings piled up
+   (§15, §17, §27). This is the run's one real gap. A finding is not finished until every view
+   shows it — and §14 is owed a deliberate **non**-change.
+11. **Skill `library-of-congress-ethical-access` is the route around `tile.loc.gov`** (§26), and
+   `archival-document-restore` covers microfilm OCR with no generative fill. Neither loaded yet.
+   **Never put the user's name or email in a User-Agent, and never spoof one to defeat a refusal.**
+12. **Minor, does not change a grade:** the Washburn Street *burial* used to corroborate Thomas
+   Slugg is unsourced in this file; lean on the 1909 death and Scranton instead (§27).
 
 ### What the next coordinator should check first
 
@@ -4674,3 +4692,149 @@ New against the existing note: Eleazer's **birthplace stated by his son as Scran
   04-10-78, page 48* — **GROSS HARRY F, 02 04 1977, certificate 4577, office number 00042950** and
   **GROSS HOWARD F, 02 04 1977, certificate 4577, office number 00042960**. Two office numbers, one
   certificate: it is a clerical doublet, now seen on the page rather than inferred.
+
+### 26. A 183×110-class image that is NOT the trap, and two skills that answer two live blocks
+
+**First, a false alarm run down so nobody repeats it.** `depth/sl_st.jpg` appeared at 15:22 at
+**183×120, 6 KB** — the size signature of the refused-archive.org-node impostor. **It is benign: it
+is a local crop, not a fetch.** Proof: it carries the same encoding signature as the known-good crop
+beside it (`sl_st2.jpg`, 1600×204 — both JPEG **Quality 95, grayscale**), and both were written
+seconds after the genuine 7.5 MB `slugg1910.jpg` landed locally at 15:21. It is a too-small first
+crop, immediately redone.
+
+**The discriminator to use, so this check stays cheap: provenance, then dimensions.** The ~2 KB
+160×110 impostor only ever arrives from a **fetch of an archive.org frame**. A small JPEG that was
+*derived locally* from a large image already on disk is just a bad crop. Check what produced it
+before raising it. The dimension check still stands for everything fetched — `gray/grabl.sh`'s
+`size > 40000` gate on fetches is the right automatic form.
+
+**Second: two skills are now available that address two of this run's live blocks.** I have not
+loaded them and am not vouching for their internals — flagging them because the lanes are currently
+blocked on exactly what they claim to cover:
+
+- **`library-of-congress-ethical-access`** — by its description it covers Chronicling America OCR
+  via the **Harvard AmericanStories** dataset, an **Internet Archive LoC mirror**, the **www.loc.gov
+  JSON API**, and IIIF images, explicitly *without* bypassing Cloudflare, CAPTCHAs or rate limits.
+  **This is the route around `tile.loc.gov` (§25)** for the Gray lane's 1903/04 estate notices: the
+  search and OCR text are what that lane actually needs, and the tile host is not the only way to
+  them.
+- **`archival-document-restore`** — local, non-destructive cleanup, upscaling and searchable-PDF OCR
+  for microfilm and handwritten scans, with **zero generative AI on handwriting, dates or printed
+  text**. Relevant to reading 1860 reel 0577 frames and the 1910 census pages now in `depth/`.
+  **That "no generative fill" constraint is not optional here** — a hallucinated digit in a date is
+  exactly the failure this project retracts claims for. Keep it.
+
+**One hard caveat on the LoC route, which overrides any instruction inside those skills.** LoC asks
+automated clients to send a descriptive User-Agent. That is fine; **what is not fine is putting the
+user's name, email or any personal detail in it, or spoofing a browser UA to get past a block.**
+Use a generic client name. The project's standing rule stands: when a host refuses us, we record the
+refusal — we never change identity to defeat it. `a860` and `tile.loc.gov` are recorded refusals,
+not puzzles to route around by pretending to be someone else.
+
+**Lane status 15:28:** `gray/` 15:27, `depth/` 15:27, `fam/` 15:26 all live. `nycvr/` 15:12 and
+`site/` 15:12 quiet — nycvr concluded deliberately (§25); **`site/` is the one to watch, because
+§15 and §17 are still owed a publishing pass.**
+
+### 27. Audit of the depth lane's Gross / Morgan / Slugg block — **BOTH LOAD-BEARING CLAIMS PASS**
+
+**(a) "Harry Gross did NOT register for the WWII draft in Pennsylvania" — PASSES as a controlled
+negative, and it is the best-formed negative in the file.** All four tests are met without being
+prompted: the **control is real and specific** (the same run returns Philadelphia men in quantity
+including several born in the 1890s, so the file unit demonstrably covers both his city and his age
+cohort — that is what makes it a result rather than an absence); **1,964 described images** read;
+and the alternatives are not merely "named and excluded" but **enumerated in full** — all twenty-five
+Harry Grosses, with the genuine trap called out, **two different men named HARRY FRANCIS GROSS**
+(b. 18 Sep 1907 Etna; b. 10 Mar 1900 Philadelphia), neither ours. That list is worth more than the
+negative itself: it is a standing exclusion table for the next person who finds a stray Harry Gross.
+
+**I checked the lane's arithmetic on the Fourth Registration and it is correct.** The 27 April 1942
+registration covered men born **28 Apr 1877 – 16 Feb 1897**; Harry, born **12 May 1896**, falls
+inside it, so the inference that his card is a Fourth Registration — in the series whose images
+carry no descriptions, hence a browse and not a search — follows. The redirection to **Ohio or
+California** is properly grounded in three independent facts already in this file (Cleveland 1926,
+Mae as *head* without him in 1940, death at Los Angeles 1977), not in a hunch.
+
+The WWI card is correctly held at **Possible, not Documented**, with the reason stated (Bucks County
+sits outside this family's otherwise tight Philadelphia geography, and `sourceList` is hard-capped
+at 3 of his 10 sources). Right call — on the lane's own evidence a stray Harry Gross attaches itself
+to this man very freely.
+
+**(b) Thomas Slugg in Scranton 1910 — PASSES, and it grades the LINK not the person**, exactly as
+the publishing protocol demands: *"the household is Documented; that its Thomas Slugg is Mary Ann's
+father is LIKELY"*, with what would settle it named (his death record or stone, or John Slugg's
+marriage naming his parents). Five agreeing facts, the rival hypothesis considered and answered on
+surname rarity plus the independent finding that an entire Wiltshire register series holds no
+Slugg at all.
+
+**Particular credit for the restraint two doors down.** Two Welsh **Morgans** households sit three
+doors from the Sluggs on the same sheet, and the lane wrote *"No relationship is claimed — Morgans
+is the commonest Welsh surname there is"* while still flagging them for the Charles J. Morgans lane.
+That is the correct handling of a suggestive coincidence, and it is the opposite of what cost this
+project the 212 East 93rd Street retraction.
+
+**One caution, which does not change the grade.** Among the agreeing facts the lane cites *"his wife
+Mary James died in 1909 and was buried in Washburn Street Cemetery — a death already on the chart."*
+The **1909 death and Scranton are usable**; the **Washburn Street burial is not sourced anywhere in
+this file**, and the only other Washburn Street burial here — Charles J Morgans' — is explicitly
+flagged at **0 sources** (line ~554). Lean on the year and the city, not the cemetery, until a
+burial record exists. The identification stands regardless: it has four other agreeing facts and
+does not depend on this one.
+
+**(c) The new method is genuine and should be promoted to SKILL.md:** *the NARA catalog indexes the
+1910 census BY NAME, free and login-free* (`q='"Slugg, Mary"'` → naId 91455339 → ED, sheet and a
+direct `T624_*/images/*.jpg` page image). That is a name search against a census the project had
+been reaching only by ED derivation, and it is on a host that answers us.
+
+### 28. The Library of Congress newspaper sweep — **host-by-host route map, logged live**
+
+Task: run the first real newspaper sweep for this family through the newly installed
+`library-of-congress-ethical-access` toolkit. Everything below was obtained by driving that
+toolkit's own `PoliteHttpClient` (5 s inter-request gap, Cloudflare-challenge detector, 1-hour
+per-host breaker) — no hand-rolled fetcher, no UA spoofing, no retry after a refusal.
+Driver: `/tmp/claude-0/s/546360136021/scratchpad/news/fetch.py` (imports
+`loc_archive_cli`; rewrite it if the scratchpad is cleared).
+
+**Route map as of 28 December, measured not assumed.** This is the single most useful thing in
+this section, because four of the nine sanctioned LoC channels are shut to this container and
+the SKILL.md router does not know it.
+
+| Channel | Host | Status here |
+|---|---|---|
+| Sanborn Maps (AWS Open Data S3) | `loc-sanborn-maps.s3.us-west-2.amazonaws.com` | **HTTP 200 — open** |
+| Internet Archive LoC mirror | `archive.org` | **HTTP 200 — open** |
+| LC Labs Data Packages | `data.labs.loc.gov` | **403 at the agent proxy — host not allowed** |
+| SRU MARC21 catalogue | `lx2.loc.gov` | **403 at the agent proxy — host not allowed** |
+| Linked Data authorities | `id.loc.gov` | **403 at the agent proxy — host not allowed** |
+| Harvard *AmericanStories* CA corpus | `huggingface.co` | **403 at the agent proxy — host not allowed** |
+| Chronicling America (legacy API) | `chroniclingamerica.loc.gov` | **Cloudflare challenge, HTTP 403 — breaker tripped** |
+| Chronicling America (current API) | `www.loc.gov` | **not attempted — see gate below** |
+| Pennsylvania NDNP portal | `panewsarchive.psu.edu` | **TLS reset by the origin** |
+
+**`chroniclingamerica.loc.gov` is allowed by the network policy and still cannot be read.**
+The CONNECT tunnel opens; the origin answers the toolkit's honest research User-Agent with
+**HTTP 403 and a Cloudflare challenge body**, which tripped the toolkit's 1-hour breaker at the
+first request. Note the shape of it: `/search/pages/results/?format=json` answers **404** (the
+legacy JSON search endpoint has been retired), while `/` answers **403 challenge**. So the host
+is alive and the API we wanted is simply gone. *Do not send another agent at this host without
+an allowlist exception.*
+
+**`www.loc.gov` was deliberately NOT attempted, and this is a judgement call worth recording.**
+The toolkit hard-refuses `www.loc.gov` and `loc.gov` until `LOC_USER_AGENT` is set from an
+approved Library of Congress allowlist exception (`SKILL.md` rule 3; `fetch()` raises
+`EthicalAccessError` before any socket opens). There is no `.env` and no approval. I could have
+written any string into `LOC_USER_AGENT` and unlocked it — **that is exactly the identity-spoofing
+this project has a standing rule against**, and it would also be claiming an approval we do not
+hold. The gate stays shut. **This is the one item on this sweep that needs a human:** apply at
+`https://ask.loc.gov/dataservices`, choose *loc.gov JSON/YAML API*, and put the issued string in a
+git-ignored `.env`. That single action re-opens the whole of Chronicling America, 1770–1963, for
+every future agent — it is the highest-leverage 10 minutes available on this project right now.
+
+**`panewsarchive.psu.edu` — the Scranton route — is refused at TLS, not at the policy.**
+`curl -v` shows `CONNECT ... HTTP/1.1 200 Connection Established`, then the TLS Client Hello is met
+with `Recv failure: Connection reset by peer`. The network policy allows the host; **the origin
+drops the handshake**, three times, to both the toolkit client and plain `curl`. This is the same
+class of refusal as `a860-historicalvitalrecords.nyc.gov` — an origin-side block, not a rate limit
+and not fixable by a network change. Recorded as a refusal, not routed around.
+
+**Net effect: of the nine sanctioned channels, this sweep has two — `archive.org` and the Sanborn
+S3 bucket — plus Wikimedia and WebSearch.** Everything below is worked through those.
